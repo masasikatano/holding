@@ -74,7 +74,49 @@ function renderFunds(data) {
   }
   el.innerHTML = data.funds.map(f =>
     '<div class="card"><h3>' + f.name + '</h3><span class="tag">' + (CATEGORY_LABEL[f.category] || f.category) +
-    "</span><p>" + (f.note || "") + "</p><p>CIK: " + (f.cik || "未確定") + "</p></div>").join("");
+    "</span><p>" + (f.note || "") + "</p><p>CIK: " + (f.cik || "未確定") + "</p>" +
+    '<p><a href="#" data-slug="' + f.slug + '" class="fund-detail-link">13F 詳細</a></p></div>').join("");
+  el.querySelectorAll(".fund-detail-link").forEach(a => {
+    a.addEventListener("click", ev => { ev.preventDefault(); loadFundDetail(a.dataset.slug); });
+  });
+}
+
+function renderConsensus(data) {
+  const el = document.getElementById("consensus");
+  if (!data.items || data.items.length === 0) {
+    el.innerHTML = '<p class="empty">データなし（13F 差分データが未収集、または該当銘柄なし）。対象四半期: ' + (data.period || "—") + "。</p>";
+    return;
+  }
+  const rows = data.items.map(i =>
+    "<tr><td>" + (i.ticker || i.name || "—") + "</td><td>" + (i.name || "—") + "</td><td>" +
+    (i.sector || "未分類") + "</td><td>" + i.fund_count + "</td><td>" + i.funds.join(", ") + "</td></tr>").join("");
+  el.innerHTML = "<p>対象四半期: " + (data.period || "—") + "</p><table><tr><th>銘柄</th><th>会社名</th><th>セクター</th><th>ファンド数</th><th>ファンド</th></tr>" + rows + "</table>";
+}
+
+function renderSectorFlow(data) {
+  const el = document.getElementById("sector-flow");
+  if (!data.items || data.items.length === 0) {
+    el.innerHTML = '<p class="empty">データなし（13F 差分データが未収集）。</p>';
+    return;
+  }
+  const rows = data.items.map(i =>
+    "<tr><td>" + i.sector + "</td><td>" + i.total_value + "</td><td>" + (i.change_value == null ? "—" : i.change_value) +
+    "</td><td>" + (i.change_rate == null ? "—" : i.change_rate) + "</td><td>" + i.buying_fund_count + "</td></tr>").join("");
+  el.innerHTML = "<p>対象四半期: " + (data.period || "—") + "</p><table><tr><th>セクター</th><th>保有金額合計</th><th>前期比増減額</th><th>増減率</th><th>New・Add ファンド数</th></tr>" + rows + "</table>";
+}
+
+async function loadFundDetail(slug) {
+  const el = document.getElementById("fund-detail");
+  try {
+    const d = await loadJson("data/funds/" + slug + ".json");
+    const sec = k => (d.changes && d.changes[k] && d.changes[k].length)
+      ? d.changes[k].map(h => (h.ticker || h.name || h.cusip)).join(", ") : "—";
+    el.innerHTML = "<h3>" + d.fund + "</h3><p>保有時点: " + (d.period || "—") + " / 公開日: " + (d.filed_at || "—") +
+      " / 様式: " + (d.form || "—") + ' / <a href="' + d.edgar_url + '">EDGAR</a></p>' +
+      "<p>New: " + sec("new") + "</p><p>Add: " + sec("add") + "</p><p>Reduce: " + sec("reduce") + "</p><p>Exit: " + sec("exit") + "</p>";
+  } catch (e) {
+    el.innerHTML = '<p class="empty">13F データなし（未収集）。</p>';
+  }
 }
 
 (async () => {
