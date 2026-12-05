@@ -30,10 +30,13 @@
 <div id="feed-13d"><p class="empty">読み込み中…</p></div>
 
 <h2>コンセンサス（複数ファンドが New / Add）</h2>
-<div id="consensus"><p class="empty">Phase 3 で実装予定です。</p></div>
+<div id="consensus"><p class="empty">読み込み中…</p></div>
 
 <h2>セクターフロー</h2>
-<div id="sector-flow"><p class="empty">Phase 3 で実装予定です。</p></div>
+<div id="sector-flow"><p class="empty">読み込み中…</p></div>
+
+<h2>ファンド別 13F 詳細</h2>
+<div id="fund-detail"><p class="empty">ファンドカードの「13F 詳細」を選択すると表示されます。</p></div>
 
 <h2>対象ファンド</h2>
 <div class="cards" id="funds"><p class="empty">読み込み中…</p></div>
@@ -131,6 +134,16 @@ async function loadFundDetail(slug) {
     renderFunds(await loadJson("data/funds.json"));
   } catch (e) {
     document.getElementById("funds").innerHTML = '<p class="empty">読み込みに失敗しました。</p>';
+  }
+  try {
+    renderConsensus(await loadJson("data/consensus.json"));
+  } catch (e) {
+    document.getElementById("consensus").innerHTML = '<p class="empty">読み込みに失敗しました。</p>';
+  }
+  try {
+    renderSectorFlow(await loadJson("data/sector_flow.json"));
+  } catch (e) {
+    document.getElementById("sector-flow").innerHTML = '<p class="empty">読み込みに失敗しました。</p>';
   }
 })();
 </script>

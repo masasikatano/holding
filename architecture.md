@@ -58,19 +58,92 @@ S&P 500 構成銘柄のスイングトレード（数日〜数ヶ月）におい
 }
 ```
 
-注: 13D の提出者名・対象会社・保有比率は提出書類本文側の情報であり、submissions API だけでは保有比率は取れない。Phase 1 では提出一覧までを出し、比率のパースは後続フェーズで本文 XML/HTML から行う。
+注: 対象会社名・CIK は完全提出物 .txt の SEC ヘッダ SUBJECT COMPANY セクションから取得する（本文 HTML の表パースより優先）。保有比率は Schedule 13D/13G 表紙の「Percent of Class Represented by Amount in Row (11)」相当の行からのみ取り、書式ゆれで確実に取れない提出は null のままにする。13F に空売りは含まれない前提を集計・表示に反映し、Put / Call は現物と分離する。
 
 ### funds.json
 
 watchlist の写し + ファンド別最終更新日時。表示側のファンドカード生成に使う。
 
-### consensus.json（Phase 3）
+### consensus.json（Phase 3: scripts/build_consensus.py が生成）
+
+```json
+{
+  "generated_at": "ISO 8601",
+  "period": "YYYY-MM-DD（対象四半期、なければ null）",
+  "items": [
+    {
+      "cusip": "CUSIP",
+      "ticker": "ティッカー（未解決は null）",
+      "name": "nameOfIssuer",
+      "sector": "GICS セクター名（不明は「未分類」）",
+      "fund_count": 2,
+      "funds": ["ファンド表示名"],
+      "total_value": 0,
+      "value_increase": 0,
+      "period": "YYYY-MM-DD"
+    }
+  ]
+}
+```
 
 同一四半期に2つ以上の対象ファンドが New / Add した銘柄の一覧。CUSIP → ティッカー解決が前提。
+並び順: ファンド数 desc → 金額増加 desc。
+注: Add の金額増加は当期保有全額で合算する（前期金額の近似をしない）。
 
-### sector_flow.json（Phase 3）
+### sector_flow.json（Phase 3: scripts/build_consensus.py が生成）
 
-セクター別の保有金額と前期比。
+```json
+{
+  "generated_at": "ISO 8601",
+  "period": "YYYY-MM-DD（対象四半期、なければ null）",
+  "items": [
+    {
+      "sector": "セクター名（不明は「未分類」として金額を開示）",
+      "total_value": 0,
+      "change_value": "前期比増減額（未算出は null）",
+      "change_rate": "前期比増減率（未算出は null）",
+      "buying_funds": ["New/Add したファンド表示名"],
+      "buying_fund_count": 0
+    }
+  ],
+  "gics_source": "scripts/sp500_gics.json（無ければ null）",
+  "unclassified_value": 0,
+  "unclassified_ratio": "未分類の金額割合（合計 0 のとき null）"
+}
+```
+
+セクター分類は `scripts/sp500_gics.json`（`{ticker: sector}`、取得元と取得日を完了報告に明記）の GICS 分類を使う。
+同ファイルが無い場合は全て「未分類」として金額を開示し、黙って除外しない。
+
+### docs/data/funds/\<slug\>.json（Phase 2: scripts/fetch_13f.py が生成）
+
+```json
+{
+  "fund": "ファンド表示名",
+  "slug": "watchlist の slug",
+  "cik": "CIK",
+  "period": "YYYY-MM-DD（保有時点 period of report）",
+  "filed_at": "YYYY-MM-DD（公開日 filed date）",
+  "form": "13F-HR | 13F-HR/A",
+  "accession_number": "提出番号",
+  "edgar_url": "提出へのリンク",
+  "value_unit": "USD（13F-HR の <value> はドル単位前提）",
+  "total_value": 0,
+  "prev_period": "YYYY-MM-DD（前期スナップショット、なければ null）",
+  "top_holdings": [{"cusip": "...", "ticker": "…|null", "name": "…", "value": 0, "shares": 0}],
+  "changes": {"new": [...], "exit": [...], "add": [...], "reduce": [...]},
+  "options_count": 0,
+  "generated_at": "ISO 8601"
+}
+```
+
+保有時点（period）と公開日（filed_at）を必ず併記する。Put / Call 行は現物集計から除外し件数のみ保持する。
+
+### data/snapshots/（Phase 2: Pages 配信対象外）
+
+`data/snapshots/<cik>_<YYYYMMDD>.json` に四半期ごとの 13F 明細スナップショット（holdings + options）を蓄積する。
+差分は CUSIP 単位で判定する（前期なし→New、前期あり・当期なし→Exit、株数増減→Add / Reduce）。
+CUSIP → ティッカー解決表は `scripts/cusip_map.json` に蓄積し、未解決分のみ OpenFIGI 無料 API（キーなし）で補い必ずキャッシュする。解決できない CUSIP は `ticker: null` のまま名称で表示する。
 
 ## CUSIP 問題
 
