@@ -1,1 +1,2720 @@
-{"generated_at":null,"items":[],"status":"not_implemented_phase_3"}
+{
+  "generated_at": "2026-12-05T13:34:48+00:00",
+  "period": "2026-09-30",
+  "items": [
+    {
+      "cusip": "874039100",
+      "ticker": null,
+      "name": "TAIWAN SEMICONDUCTOR MANUFAC",
+      "funds": [
+        "Appaloosa Management",
+        "Coatue Management",
+        "Duquesne Family Office",
+        "Lone Pine Capital",
+        "Point72 Asset Management",
+        "Third Point",
+        "Tiger Global Management",
+        "Viking Global Investors"
+      ],
+      "total_value": 9453030360,
+      "value_increase": 9453030360,
+      "fund_count": 8,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "023135106",
+      "ticker": null,
+      "name": "AMAZON COM INC",
+      "funds": [
+        "Appaloosa Management",
+        "Coatue Management",
+        "Duquesne Family Office",
+        "Lone Pine Capital",
+        "Point72 Asset Management",
+        "Tiger Global Management",
+        "Viking Global Investors"
+      ],
+      "total_value": 9532162231,
+      "value_increase": 9532162231,
+      "fund_count": 7,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "30303M102",
+      "ticker": null,
+      "name": "META PLATFORMS INC",
+      "funds": [
+        "Appaloosa Management",
+        "Coatue Management",
+        "Lone Pine Capital",
+        "Point72 Asset Management",
+        "Third Point",
+        "Tiger Global Management",
+        "Viking Global Investors"
+      ],
+      "total_value": 7753805857,
+      "value_increase": 7753805857,
+      "fund_count": 7,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "84615Q103",
+      "ticker": null,
+      "name": "SPACE EXPLORATION TECHN CORP",
+      "funds": [
+        "Appaloosa Management",
+        "Coatue Management",
+        "Duquesne Family Office",
+        "Point72 Asset Management",
+        "Third Point",
+        "Tiger Global Management"
+      ],
+      "total_value": 3751303719,
+      "value_increase": 3751303719,
+      "fund_count": 6,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "81141R100",
+      "ticker": null,
+      "name": "SEA LTD",
+      "funds": [
+        "Coatue Management",
+        "Duquesne Family Office",
+        "Lone Pine Capital",
+        "Point72 Asset Management",
+        "Tiger Global Management",
+        "Viking Global Investors"
+      ],
+      "total_value": 2109848232,
+      "value_increase": 2109848232,
+      "fund_count": 6,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "67066G104",
+      "ticker": null,
+      "name": "NVIDIA CORPORATION",
+      "funds": [
+        "Appaloosa Management",
+        "Coatue Management",
+        "Point72 Asset Management",
+        "Third Point",
+        "Tiger Global Management"
+      ],
+      "total_value": 5368732831,
+      "value_increase": 5368732831,
+      "fund_count": 5,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "02079K305",
+      "ticker": null,
+      "name": "ALPHABET INC",
+      "funds": [
+        "Coatue Management",
+        "Lone Pine Capital",
+        "Third Point",
+        "Tiger Global Management",
+        "Viking Global Investors"
+      ],
+      "total_value": 4025580820,
+      "value_increase": 4025580820,
+      "fund_count": 5,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "038222105",
+      "ticker": null,
+      "name": "APPLIED MATLS INC",
+      "funds": [
+        "Appaloosa Management",
+        "Coatue Management",
+        "Lone Pine Capital",
+        "Point72 Asset Management",
+        "Tiger Global Management"
+      ],
+      "total_value": 3374346043,
+      "value_increase": 3374346043,
+      "fund_count": 5,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "594918104",
+      "ticker": null,
+      "name": "MICROSOFT CORP",
+      "funds": [
+        "Coatue Management",
+        "Point72 Asset Management",
+        "Third Point",
+        "Tiger Global Management"
+      ],
+      "total_value": 5760179869,
+      "value_increase": 5760179869,
+      "fund_count": 4,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "458140100",
+      "ticker": null,
+      "name": "INTEL CORP",
+      "funds": [
+        "Coatue Management",
+        "Lone Pine Capital",
+        "Point72 Asset Management",
+        "Tiger Global Management"
+      ],
+      "total_value": 4001072731,
+      "value_increase": 4001072731,
+      "fund_count": 4,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "92826C839",
+      "ticker": null,
+      "name": "VISA INC",
+      "funds": [
+        "Coatue Management",
+        "Lone Pine Capital",
+        "Tiger Global Management",
+        "Viking Global Investors"
+      ],
+      "total_value": 3562349110,
+      "value_increase": 3562349110,
+      "fund_count": 4,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "N07059210",
+      "ticker": null,
+      "name": "ASML HLDG NV",
+      "funds": [
+        "Appaloosa Management",
+        "Coatue Management",
+        "Lone Pine Capital",
+        "Point72 Asset Management"
+      ],
+      "total_value": 1601864120,
+      "value_increase": 1601864120,
+      "fund_count": 4,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "146869102",
+      "ticker": null,
+      "name": "CARVANA CO",
+      "funds": [
+        "Coatue Management",
+        "Lone Pine Capital",
+        "Point72 Asset Management",
+        "Viking Global Investors"
+      ],
+      "total_value": 1321077575,
+      "value_increase": 1321077575,
+      "fund_count": 4,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "44812J104",
+      "ticker": null,
+      "name": "HUT 8 CORP",
+      "funds": [
+        "Coatue Management",
+        "Lone Pine Capital",
+        "Point72 Asset Management",
+        "Third Point"
+      ],
+      "total_value": 1201335589,
+      "value_increase": 1201335589,
+      "fund_count": 4,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "G6683N103",
+      "ticker": null,
+      "name": "NU HLDGS LTD",
+      "funds": [
+        "Coatue Management",
+        "Lone Pine Capital",
+        "Point72 Asset Management",
+        "Tiger Global Management"
+      ],
+      "total_value": 1136729079,
+      "value_increase": 1136729079,
+      "fund_count": 4,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "01609W102",
+      "ticker": null,
+      "name": "ALIBABA GROUP HLDG LTD",
+      "funds": [
+        "Appaloosa Management",
+        "Coatue Management",
+        "Point72 Asset Management",
+        "Viking Global Investors"
+      ],
+      "total_value": 724476978,
+      "value_increase": 724476978,
+      "fund_count": 4,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "767292105",
+      "ticker": null,
+      "name": "Riot Platforms Inc",
+      "funds": [
+        "Duquesne Family Office",
+        "Point72 Asset Management",
+        "Starboard Value",
+        "Third Point"
+      ],
+      "total_value": 252087937,
+      "value_increase": 252087937,
+      "fund_count": 4,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "595112103",
+      "ticker": null,
+      "name": "MICRON TECHNOLOGY INC",
+      "funds": [
+        "Appaloosa Management",
+        "Coatue Management",
+        "Point72 Asset Management"
+      ],
+      "total_value": 4969994980,
+      "value_increase": 4969994980,
+      "fund_count": 3,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "512807306",
+      "ticker": null,
+      "name": "LAM RESEARCH CORP",
+      "funds": [
+        "Appaloosa Management",
+        "Coatue Management",
+        "Tiger Global Management"
+      ],
+      "total_value": 4186652660,
+      "value_increase": 4186652660,
+      "fund_count": 3,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "11135F101",
+      "ticker": null,
+      "name": "BROADCOM INC",
+      "funds": [
+        "Coatue Management",
+        "Point72 Asset Management",
+        "Tiger Global Management"
+      ],
+      "total_value": 3115410703,
+      "value_increase": 3115410703,
+      "fund_count": 3,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "57636Q104",
+      "ticker": null,
+      "name": "MASTERCARD INCORPORATED",
+      "funds": [
+        "Coatue Management",
+        "Point72 Asset Management",
+        "Viking Global Investors"
+      ],
+      "total_value": 2217941201,
+      "value_increase": 2217941201,
+      "fund_count": 3,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "29444U700",
+      "ticker": null,
+      "name": "EQUINIX INC",
+      "funds": [
+        "Coatue Management",
+        "Elliott Investment Management",
+        "Point72 Asset Management"
+      ],
+      "total_value": 2079554574,
+      "value_increase": 2079554574,
+      "fund_count": 3,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "235851102",
+      "ticker": null,
+      "name": "DANAHER CORP DEL",
+      "funds": [
+        "Lone Pine Capital",
+        "Tiger Global Management",
+        "Viking Global Investors"
+      ],
+      "total_value": 1607473971,
+      "value_increase": 1607473971,
+      "fund_count": 3,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "883556102",
+      "ticker": null,
+      "name": "THERMO FISHER SCIENTIFIC INC",
+      "funds": [
+        "Lone Pine Capital",
+        "Point72 Asset Management",
+        "Viking Global Investors"
+      ],
+      "total_value": 1540680115,
+      "value_increase": 1540680115,
+      "fund_count": 3,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "82509L107",
+      "ticker": null,
+      "name": "SHOPIFY INC",
+      "funds": [
+        "Coatue Management",
+        "Point72 Asset Management",
+        "Viking Global Investors"
+      ],
+      "total_value": 1325168314,
+      "value_increase": 1325168314,
+      "fund_count": 3,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "824348106",
+      "ticker": null,
+      "name": "SHERWIN WILLIAMS CO",
+      "funds": [
+        "Point72 Asset Management",
+        "Tiger Global Management",
+        "Viking Global Investors"
+      ],
+      "total_value": 1074730511,
+      "value_increase": 1074730511,
+      "fund_count": 3,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "097023105",
+      "ticker": null,
+      "name": "BOEING CO",
+      "funds": [
+        "Appaloosa Management",
+        "Point72 Asset Management",
+        "Viking Global Investors"
+      ],
+      "total_value": 1070947708,
+      "value_increase": 1070947708,
+      "fund_count": 3,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "88160R101",
+      "ticker": null,
+      "name": "TESLA INC",
+      "funds": [
+        "Coatue Management",
+        "Point72 Asset Management",
+        "Viking Global Investors"
+      ],
+      "total_value": 895999564,
+      "value_increase": 895999564,
+      "fund_count": 3,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "N3167Y103",
+      "ticker": null,
+      "name": "FERRARI N V",
+      "funds": [
+        "Point72 Asset Management",
+        "Tiger Global Management",
+        "Viking Global Investors"
+      ],
+      "total_value": 856560643,
+      "value_increase": 856560643,
+      "fund_count": 3,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "852234103",
+      "ticker": null,
+      "name": "BLOCK INC",
+      "funds": [
+        "Point72 Asset Management",
+        "Third Point",
+        "Tiger Global Management"
+      ],
+      "total_value": 851612401,
+      "value_increase": 851612401,
+      "fund_count": 3,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "22266T109",
+      "ticker": null,
+      "name": "Coupang Inc",
+      "funds": [
+        "Duquesne Family Office",
+        "Point72 Asset Management",
+        "Tiger Global Management"
+      ],
+      "total_value": 809559021,
+      "value_increase": 809559021,
+      "fund_count": 3,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "L8681T102",
+      "ticker": null,
+      "name": "SPOTIFY TECHNOLOGY S A",
+      "funds": [
+        "Coatue Management",
+        "Point72 Asset Management",
+        "Tiger Global Management"
+      ],
+      "total_value": 784809494,
+      "value_increase": 784809494,
+      "fund_count": 3,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "14040H105",
+      "ticker": null,
+      "name": "CAPITAL ONE FINL CORP",
+      "funds": [
+        "Point72 Asset Management",
+        "Third Point",
+        "Viking Global Investors"
+      ],
+      "total_value": 746477159,
+      "value_increase": 746477159,
+      "fund_count": 3,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "58733R102",
+      "ticker": null,
+      "name": "MERCADOLIBRE INC",
+      "funds": [
+        "Coatue Management",
+        "Lone Pine Capital",
+        "Tiger Global Management"
+      ],
+      "total_value": 719396901,
+      "value_increase": 719396901,
+      "fund_count": 3,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "531229755",
+      "ticker": null,
+      "name": "LIBERTY MEDIA CORP DEL",
+      "funds": [
+        "Point72 Asset Management",
+        "Third Point",
+        "Tiger Global Management"
+      ],
+      "total_value": 672268489,
+      "value_increase": 672268489,
+      "fund_count": 3,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "G7997R103",
+      "ticker": null,
+      "name": "Seagate Technology Hldngs Pl",
+      "funds": [
+        "Duquesne Family Office",
+        "Point72 Asset Management",
+        "Tiger Global Management"
+      ],
+      "total_value": 592570975,
+      "value_increase": 592570975,
+      "fund_count": 3,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "874054109",
+      "ticker": null,
+      "name": "TAKE-TWO INTERACTIVE SOFTWAR",
+      "funds": [
+        "Point72 Asset Management",
+        "Tiger Global Management",
+        "Viking Global Investors"
+      ],
+      "total_value": 585854048,
+      "value_increase": 585854048,
+      "fund_count": 3,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "72352L106",
+      "ticker": null,
+      "name": "PINTEREST INC",
+      "funds": [
+        "Coatue Management",
+        "Elliott Investment Management",
+        "Point72 Asset Management"
+      ],
+      "total_value": 579964142,
+      "value_increase": 579964142,
+      "fund_count": 3,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "90353T100",
+      "ticker": null,
+      "name": "UBER TECHNOLOGIES INC",
+      "funds": [
+        "Appaloosa Management",
+        "Coatue Management",
+        "Tiger Global Management"
+      ],
+      "total_value": 511912681,
+      "value_increase": 511912681,
+      "fund_count": 3,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "71377A103",
+      "ticker": null,
+      "name": "PERFORMANCE FOOD GROUP CO",
+      "funds": [
+        "Lone Pine Capital",
+        "Point72 Asset Management",
+        "Third Point"
+      ],
+      "total_value": 509910101,
+      "value_increase": 509910101,
+      "fund_count": 3,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "88080T104",
+      "ticker": null,
+      "name": "TERAWULF INC",
+      "funds": [
+        "Lone Pine Capital",
+        "Point72 Asset Management",
+        "Viking Global Investors"
+      ],
+      "total_value": 423603336,
+      "value_increase": 423603336,
+      "fund_count": 3,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "G25508105",
+      "ticker": null,
+      "name": "Crh Plc",
+      "funds": [
+        "Duquesne Family Office",
+        "Point72 Asset Management",
+        "Third Point"
+      ],
+      "total_value": 323576551,
+      "value_increase": 323576551,
+      "fund_count": 3,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "88023U101",
+      "ticker": null,
+      "name": "Somnigroup International Inc",
+      "funds": [
+        "Duquesne Family Office",
+        "Point72 Asset Management",
+        "Third Point"
+      ],
+      "total_value": 246037622,
+      "value_increase": 246037622,
+      "fund_count": 3,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "576323109",
+      "ticker": null,
+      "name": "MASTEC INC",
+      "funds": [
+        "Coatue Management",
+        "Point72 Asset Management",
+        "Third Point"
+      ],
+      "total_value": 209147865,
+      "value_increase": 209147865,
+      "fund_count": 3,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "25809K105",
+      "ticker": null,
+      "name": "DOORDASH INC",
+      "funds": [
+        "Coatue Management",
+        "Point72 Asset Management",
+        "Tiger Global Management"
+      ],
+      "total_value": 173408863,
+      "value_increase": 173408863,
+      "fund_count": 3,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "759916109",
+      "ticker": null,
+      "name": "Repligen Corp",
+      "funds": [
+        "Duquesne Family Office",
+        "Point72 Asset Management",
+        "Viking Global Investors"
+      ],
+      "total_value": 148648845,
+      "value_increase": 148648845,
+      "fund_count": 3,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "343412102",
+      "ticker": null,
+      "name": "Fluor Corp",
+      "funds": [
+        "Duquesne Family Office",
+        "Point72 Asset Management",
+        "Starboard Value"
+      ],
+      "total_value": 98330533,
+      "value_increase": 98330533,
+      "fund_count": 3,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "89679M104",
+      "ticker": null,
+      "name": "TRIPLE FLAG PRECIOUS METAL",
+      "funds": [
+        "Elliott Investment Management",
+        "Point72 Asset Management"
+      ],
+      "total_value": 4106780227,
+      "value_increase": 4106780227,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "36828A101",
+      "ticker": null,
+      "name": "GE VERNOVA INC",
+      "funds": [
+        "Coatue Management",
+        "Tiger Global Management"
+      ],
+      "total_value": 2890409675,
+      "value_increase": 2890409675,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "867224107",
+      "ticker": null,
+      "name": "SUNCOR ENERGY INC NEW",
+      "funds": [
+        "Elliott Investment Management",
+        "Point72 Asset Management"
+      ],
+      "total_value": 2085330497,
+      "value_increase": 2085330497,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "78392B206",
+      "ticker": null,
+      "name": "SK HYNIX INC",
+      "funds": [
+        "Coatue Management",
+        "Viking Global Investors"
+      ],
+      "total_value": 1984093053,
+      "value_increase": 1984093053,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "42824C109",
+      "ticker": null,
+      "name": "HEWLETT PACKARD ENTERPRISE C",
+      "funds": [
+        "Elliott Investment Management",
+        "Point72 Asset Management"
+      ],
+      "total_value": 1858992060,
+      "value_increase": 1858992060,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "G29183103",
+      "ticker": null,
+      "name": "EATON CORP PLC",
+      "funds": [
+        "Coatue Management",
+        "Point72 Asset Management"
+      ],
+      "total_value": 1625388389,
+      "value_increase": 1625388389,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "009158106",
+      "ticker": null,
+      "name": "AIR PRODUCTS AND CHEMICALS I",
+      "funds": [
+        "Point72 Asset Management",
+        "Viking Global Investors"
+      ],
+      "total_value": 1474278725,
+      "value_increase": 1474278725,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "15675D103",
+      "ticker": null,
+      "name": "CEREBRAS SYSTEMS INC",
+      "funds": [
+        "Coatue Management",
+        "Tiger Global Management"
+      ],
+      "total_value": 1368286593,
+      "value_increase": 1368286593,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "844741108",
+      "ticker": null,
+      "name": "SOUTHWEST AIRLS CO",
+      "funds": [
+        "Elliott Investment Management",
+        "Point72 Asset Management"
+      ],
+      "total_value": 1039547638,
+      "value_increase": 1039547638,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "632307104",
+      "ticker": null,
+      "name": "NATERA INC",
+      "funds": [
+        "Coatue Management",
+        "Duquesne Family Office"
+      ],
+      "total_value": 1005365279,
+      "value_increase": 1005365279,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "00650F109",
+      "ticker": null,
+      "name": "ADAPTIVE BIOTECHNOLOGIES COR",
+      "funds": [
+        "Point72 Asset Management",
+        "Viking Global Investors"
+      ],
+      "total_value": 885033340,
+      "value_increase": 885033340,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "55354G100",
+      "ticker": null,
+      "name": "MSCI INC",
+      "funds": [
+        "Point72 Asset Management",
+        "Viking Global Investors"
+      ],
+      "total_value": 853738933,
+      "value_increase": 853738933,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "219948106",
+      "ticker": null,
+      "name": "CORPAY INC",
+      "funds": [
+        "Point72 Asset Management",
+        "Tiger Global Management"
+      ],
+      "total_value": 842001770,
+      "value_increase": 842001770,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "43849R105",
+      "ticker": null,
+      "name": "HONEYWELL AEROSPACE INC",
+      "funds": [
+        "Point72 Asset Management",
+        "Viking Global Investors"
+      ],
+      "total_value": 815146694,
+      "value_increase": 815146694,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "253868103",
+      "ticker": null,
+      "name": "DIGITAL RLTY TR INC",
+      "funds": [
+        "Point72 Asset Management",
+        "Viking Global Investors"
+      ],
+      "total_value": 730693651,
+      "value_increase": 730693651,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "59522J103",
+      "ticker": null,
+      "name": "MID-AMER APT CMNTYS INC",
+      "funds": [
+        "Point72 Asset Management",
+        "Viking Global Investors"
+      ],
+      "total_value": 725307835,
+      "value_increase": 725307835,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "75734B100",
+      "ticker": null,
+      "name": "REDDIT INC",
+      "funds": [
+        "Coatue Management",
+        "Tiger Global Management"
+      ],
+      "total_value": 721207621,
+      "value_increase": 721207621,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "G93A5A101",
+      "ticker": null,
+      "name": "VIKING HOLDINGS LTD",
+      "funds": [
+        "Point72 Asset Management",
+        "Viking Global Investors"
+      ],
+      "total_value": 714454510,
+      "value_increase": 714454510,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "10806X102",
+      "ticker": null,
+      "name": "BRIDGEBIO PHARMA INC",
+      "funds": [
+        "Point72 Asset Management",
+        "Viking Global Investors"
+      ],
+      "total_value": 683964219,
+      "value_increase": 683964219,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "48251W104",
+      "ticker": null,
+      "name": "KKR & CO INC",
+      "funds": [
+        "Lone Pine Capital",
+        "Point72 Asset Management"
+      ],
+      "total_value": 674146600,
+      "value_increase": 674146600,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "50212V100",
+      "ticker": null,
+      "name": "LPL FINL HLDGS INC",
+      "funds": [
+        "Lone Pine Capital",
+        "Point72 Asset Management"
+      ],
+      "total_value": 671730983,
+      "value_increase": 671730983,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "758750103",
+      "ticker": null,
+      "name": "REGAL REXNORD CORPORATION",
+      "funds": [
+        "Point72 Asset Management",
+        "Viking Global Investors"
+      ],
+      "total_value": 649350022,
+      "value_increase": 649350022,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "02079K107",
+      "ticker": null,
+      "name": "ALPHABET INC",
+      "funds": [
+        "Appaloosa Management",
+        "Coatue Management"
+      ],
+      "total_value": 608490426,
+      "value_increase": 608490426,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "418056107",
+      "ticker": null,
+      "name": "HASBRO INC",
+      "funds": [
+        "Point72 Asset Management",
+        "Viking Global Investors"
+      ],
+      "total_value": 601184057,
+      "value_increase": 601184057,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "254687106",
+      "ticker": null,
+      "name": "DISNEY WALT CO",
+      "funds": [
+        "Point72 Asset Management",
+        "Viking Global Investors"
+      ],
+      "total_value": 590279223,
+      "value_increase": 590279223,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "H5919C104",
+      "ticker": null,
+      "name": "ON HLDG AG",
+      "funds": [
+        "Lone Pine Capital",
+        "Viking Global Investors"
+      ],
+      "total_value": 589049526,
+      "value_increase": 589049526,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "617446448",
+      "ticker": null,
+      "name": "MORGAN STANLEY",
+      "funds": [
+        "Point72 Asset Management",
+        "Viking Global Investors"
+      ],
+      "total_value": 573167593,
+      "value_increase": 573167593,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "912932100",
+      "ticker": null,
+      "name": "UNITI GROUP LLC",
+      "funds": [
+        "Elliott Investment Management",
+        "Point72 Asset Management"
+      ],
+      "total_value": 507844852,
+      "value_increase": 507844852,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "91529Y106",
+      "ticker": null,
+      "name": "UNUM GROUP",
+      "funds": [
+        "Point72 Asset Management",
+        "Third Point"
+      ],
+      "total_value": 504520140,
+      "value_increase": 504520140,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "09061G101",
+      "ticker": null,
+      "name": "BIOMARIN PHARMACEUTICAL INC",
+      "funds": [
+        "Point72 Asset Management",
+        "Viking Global Investors"
+      ],
+      "total_value": 483126240,
+      "value_increase": 483126240,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "133131102",
+      "ticker": null,
+      "name": "CAMDEN PPTY TR",
+      "funds": [
+        "Point72 Asset Management",
+        "Viking Global Investors"
+      ],
+      "total_value": 465186080,
+      "value_increase": 465186080,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "314352105",
+      "ticker": null,
+      "name": "FEDEX FGHT HLDG CO INC",
+      "funds": [
+        "Point72 Asset Management",
+        "Viking Global Investors"
+      ],
+      "total_value": 453646659,
+      "value_increase": 453646659,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "G0403H108",
+      "ticker": null,
+      "name": "AON PLC",
+      "funds": [
+        "Point72 Asset Management",
+        "Viking Global Investors"
+      ],
+      "total_value": 452886500,
+      "value_increase": 452886500,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "880770102",
+      "ticker": null,
+      "name": "TERADYNE INC",
+      "funds": [
+        "Lone Pine Capital",
+        "Point72 Asset Management"
+      ],
+      "total_value": 451696878,
+      "value_increase": 451696878,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "464286772",
+      "ticker": null,
+      "name": "ISHARES INC",
+      "funds": [
+        "Appaloosa Management",
+        "Point72 Asset Management"
+      ],
+      "total_value": 429836597,
+      "value_increase": 429836597,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "G76279101",
+      "ticker": null,
+      "name": "ROIVANT SCIENCES LTD",
+      "funds": [
+        "Point72 Asset Management",
+        "Viking Global Investors"
+      ],
+      "total_value": 423206435,
+      "value_increase": 423206435,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "007903107",
+      "ticker": null,
+      "name": "ADVANCED MICRO DEVICES INC",
+      "funds": [
+        "Point72 Asset Management",
+        "Tiger Global Management"
+      ],
+      "total_value": 420898222,
+      "value_increase": 420898222,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "268150109",
+      "ticker": null,
+      "name": "DYNATRACE INC",
+      "funds": [
+        "Point72 Asset Management",
+        "Starboard Value"
+      ],
+      "total_value": 397308652,
+      "value_increase": 397308652,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "29452E101",
+      "ticker": null,
+      "name": "EQUITABLE HLDGS INC",
+      "funds": [
+        "Point72 Asset Management",
+        "Viking Global Investors"
+      ],
+      "total_value": 390814035,
+      "value_increase": 390814035,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "184496107",
+      "ticker": null,
+      "name": "CLEAN HARBORS INC",
+      "funds": [
+        "Lone Pine Capital",
+        "Point72 Asset Management"
+      ],
+      "total_value": 377230373,
+      "value_increase": 377230373,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "941848103",
+      "ticker": null,
+      "name": "WATERS CORP",
+      "funds": [
+        "Point72 Asset Management",
+        "Viking Global Investors"
+      ],
+      "total_value": 347414248,
+      "value_increase": 347414248,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "49338L103",
+      "ticker": null,
+      "name": "KEYSIGHT TECHNOLOGIES INC",
+      "funds": [
+        "Point72 Asset Management",
+        "Third Point"
+      ],
+      "total_value": 340407615,
+      "value_increase": 340407615,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "03831W108",
+      "ticker": null,
+      "name": "APPLOVIN CORP",
+      "funds": [
+        "Coatue Management",
+        "Duquesne Family Office"
+      ],
+      "total_value": 340180211,
+      "value_increase": 340180211,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "679295105",
+      "ticker": null,
+      "name": "OKTA INC",
+      "funds": [
+        "Coatue Management",
+        "Point72 Asset Management"
+      ],
+      "total_value": 327081288,
+      "value_increase": 327081288,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "55306N104",
+      "ticker": null,
+      "name": "Mks Inc.",
+      "funds": [
+        "Duquesne Family Office",
+        "Point72 Asset Management"
+      ],
+      "total_value": 317913200,
+      "value_increase": 317913200,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "00510N102",
+      "ticker": null,
+      "name": "TIC SOLUTIONS INC",
+      "funds": [
+        "Point72 Asset Management",
+        "Viking Global Investors"
+      ],
+      "total_value": 311442227,
+      "value_increase": 311442227,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "01741R102",
+      "ticker": null,
+      "name": "ATI INC",
+      "funds": [
+        "Point72 Asset Management",
+        "Viking Global Investors"
+      ],
+      "total_value": 298401405,
+      "value_increase": 298401405,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "34354P105",
+      "ticker": null,
+      "name": "FLOWSERVE CORP",
+      "funds": [
+        "Point72 Asset Management",
+        "Starboard Value"
+      ],
+      "total_value": 292643643,
+      "value_increase": 292643643,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "69331C108",
+      "ticker": null,
+      "name": "PG&E CORP",
+      "funds": [
+        "Appaloosa Management",
+        "Point72 Asset Management"
+      ],
+      "total_value": 290228850,
+      "value_increase": 290228850,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "015857105",
+      "ticker": null,
+      "name": "ALGONQUIN POWER & UTILITIES",
+      "funds": [
+        "Point72 Asset Management",
+        "Starboard Value"
+      ],
+      "total_value": 287900221,
+      "value_increase": 287900221,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "743315103",
+      "ticker": null,
+      "name": "PROGRESSIVE CORP",
+      "funds": [
+        "Point72 Asset Management",
+        "Viking Global Investors"
+      ],
+      "total_value": 287833351,
+      "value_increase": 287833351,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "77311W101",
+      "ticker": null,
+      "name": "Rocket Cos Inc",
+      "funds": [
+        "Duquesne Family Office",
+        "Viking Global Investors"
+      ],
+      "total_value": 283817220,
+      "value_increase": 283817220,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "57667L107",
+      "ticker": null,
+      "name": "MATCH GROUP INC NEW",
+      "funds": [
+        "Point72 Asset Management",
+        "Starboard Value"
+      ],
+      "total_value": 283594748,
+      "value_increase": 283594748,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "538034109",
+      "ticker": null,
+      "name": "LIVE NATION ENTERTAINMENT IN",
+      "funds": [
+        "Point72 Asset Management",
+        "Third Point"
+      ],
+      "total_value": 281568925,
+      "value_increase": 281568925,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "46120E602",
+      "ticker": null,
+      "name": "INTUITIVE SURGICAL INC",
+      "funds": [
+        "Coatue Management",
+        "Point72 Asset Management"
+      ],
+      "total_value": 278577740,
+      "value_increase": 278577740,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "038169207",
+      "ticker": null,
+      "name": "APPLIED DIGITAL CORP",
+      "funds": [
+        "Point72 Asset Management",
+        "Viking Global Investors"
+      ],
+      "total_value": 265964749,
+      "value_increase": 265964749,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "81762P102",
+      "ticker": null,
+      "name": "SERVICENOW INC",
+      "funds": [
+        "Point72 Asset Management",
+        "Tiger Global Management"
+      ],
+      "total_value": 257184086,
+      "value_increase": 257184086,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "74762E102",
+      "ticker": null,
+      "name": "QUANTA SVCS INC",
+      "funds": [
+        "Coatue Management",
+        "Point72 Asset Management"
+      ],
+      "total_value": 238247849,
+      "value_increase": 238247849,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "629377508",
+      "ticker": null,
+      "name": "NRG ENERGY INC",
+      "funds": [
+        "Appaloosa Management",
+        "Point72 Asset Management"
+      ],
+      "total_value": 225552169,
+      "value_increase": 225552169,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "H8817H100",
+      "ticker": null,
+      "name": "TRANSOCEAN LTD",
+      "funds": [
+        "Elliott Investment Management",
+        "Point72 Asset Management"
+      ],
+      "total_value": 223780598,
+      "value_increase": 223780598,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "03769M106",
+      "ticker": null,
+      "name": "APOLLO GLOBAL MGMT INC",
+      "funds": [
+        "Point72 Asset Management",
+        "Tiger Global Management"
+      ],
+      "total_value": 219526097,
+      "value_increase": 219526097,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "68389X105",
+      "ticker": null,
+      "name": "ORACLE CORP",
+      "funds": [
+        "Appaloosa Management",
+        "Point72 Asset Management"
+      ],
+      "total_value": 206966158,
+      "value_increase": 206966158,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "91324P102",
+      "ticker": null,
+      "name": "UNITEDHEALTH GROUP INC",
+      "funds": [
+        "Point72 Asset Management",
+        "Tiger Global Management"
+      ],
+      "total_value": 202395797,
+      "value_increase": 202395797,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "17253J106",
+      "ticker": null,
+      "name": "CIPHER DIGITAL INC",
+      "funds": [
+        "Lone Pine Capital",
+        "Viking Global Investors"
+      ],
+      "total_value": 197623787,
+      "value_increase": 197623787,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "713448108",
+      "ticker": null,
+      "name": "PEPSICO INC",
+      "funds": [
+        "Elliott Investment Management",
+        "Point72 Asset Management"
+      ],
+      "total_value": 197079126,
+      "value_increase": 197079126,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "47215P106",
+      "ticker": null,
+      "name": "JD.COM INC",
+      "funds": [
+        "Point72 Asset Management",
+        "Tiger Global Management"
+      ],
+      "total_value": 195885087,
+      "value_increase": 195885087,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "65249B109",
+      "ticker": null,
+      "name": "NEWS CORP NEW",
+      "funds": [
+        "Point72 Asset Management",
+        "Starboard Value"
+      ],
+      "total_value": 188218811,
+      "value_increase": 188218811,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "N69605108",
+      "ticker": null,
+      "name": "PHARVARIS N V",
+      "funds": [
+        "Point72 Asset Management",
+        "Viking Global Investors"
+      ],
+      "total_value": 185025202,
+      "value_increase": 185025202,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "91332U101",
+      "ticker": null,
+      "name": "Unity Software Inc",
+      "funds": [
+        "Duquesne Family Office",
+        "Point72 Asset Management"
+      ],
+      "total_value": 169956643,
+      "value_increase": 169956643,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "09290D101",
+      "ticker": null,
+      "name": "BLACKROCK INC",
+      "funds": [
+        "Point72 Asset Management",
+        "Viking Global Investors"
+      ],
+      "total_value": 167242627,
+      "value_increase": 167242627,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "513272104",
+      "ticker": null,
+      "name": "LAMB WESTON HLDGS INC",
+      "funds": [
+        "Point72 Asset Management",
+        "Starboard Value"
+      ],
+      "total_value": 164156210,
+      "value_increase": 164156210,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "607828100",
+      "ticker": null,
+      "name": "MODINE MFG CO",
+      "funds": [
+        "Appaloosa Management",
+        "Point72 Asset Management"
+      ],
+      "total_value": 159846149,
+      "value_increase": 159846149,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "12504L109",
+      "ticker": null,
+      "name": "CBRE GROUP INC",
+      "funds": [
+        "Point72 Asset Management",
+        "Viking Global Investors"
+      ],
+      "total_value": 156239947,
+      "value_increase": 156239947,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "879433829",
+      "ticker": null,
+      "name": "TELEPHONE & DATA SYS INC",
+      "funds": [
+        "Point72 Asset Management",
+        "Third Point"
+      ],
+      "total_value": 155072776,
+      "value_increase": 155072776,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "958102105",
+      "ticker": null,
+      "name": "Western Digital Corp",
+      "funds": [
+        "Duquesne Family Office",
+        "Point72 Asset Management"
+      ],
+      "total_value": 146719666,
+      "value_increase": 146719666,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "871607107",
+      "ticker": null,
+      "name": "SYNOPSYS INC",
+      "funds": [
+        "Coatue Management",
+        "Point72 Asset Management"
+      ],
+      "total_value": 142268874,
+      "value_increase": 142268874,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "90138F102",
+      "ticker": null,
+      "name": "TWILIO INC",
+      "funds": [
+        "Point72 Asset Management",
+        "Viking Global Investors"
+      ],
+      "total_value": 136785589,
+      "value_increase": 136785589,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "099502106",
+      "ticker": null,
+      "name": "BOOZ ALLEN HAMILTON HLDG COR",
+      "funds": [
+        "Coatue Management",
+        "Point72 Asset Management"
+      ],
+      "total_value": 135251958,
+      "value_increase": 135251958,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "532457108",
+      "ticker": null,
+      "name": "Eli Lilly & Co",
+      "funds": [
+        "Duquesne Family Office",
+        "Point72 Asset Management"
+      ],
+      "total_value": 133785987,
+      "value_increase": 133785987,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "819047101",
+      "ticker": null,
+      "name": "SHAKE SHACK INC",
+      "funds": [
+        "Point72 Asset Management",
+        "Starboard Value"
+      ],
+      "total_value": 121127373,
+      "value_increase": 121127373,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "45720N103",
+      "ticker": null,
+      "name": "INHIBRX BIOSCIENCES INC",
+      "funds": [
+        "Point72 Asset Management",
+        "Viking Global Investors"
+      ],
+      "total_value": 112558075,
+      "value_increase": 112558075,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "21873S108",
+      "ticker": null,
+      "name": "COREWEAVE INC",
+      "funds": [
+        "Appaloosa Management",
+        "Point72 Asset Management"
+      ],
+      "total_value": 111740548,
+      "value_increase": 111740548,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "06849F108",
+      "ticker": null,
+      "name": "Barrick Mng Corp",
+      "funds": [
+        "Duquesne Family Office",
+        "Point72 Asset Management"
+      ],
+      "total_value": 111145466,
+      "value_increase": 111145466,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "056752108",
+      "ticker": null,
+      "name": "BAIDU INC",
+      "funds": [
+        "Appaloosa Management",
+        "Point72 Asset Management"
+      ],
+      "total_value": 109826440,
+      "value_increase": 109826440,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "02079K404",
+      "ticker": null,
+      "name": "ALPHABET INC",
+      "funds": [
+        "Point72 Asset Management",
+        "Third Point"
+      ],
+      "total_value": 97396175,
+      "value_increase": 97396175,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "65249B208",
+      "ticker": null,
+      "name": "NEWS CORP NEW",
+      "funds": [
+        "Point72 Asset Management",
+        "Starboard Value"
+      ],
+      "total_value": 86831025,
+      "value_increase": 86831025,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "10950A106",
+      "ticker": null,
+      "name": "BRIGHTSPRING HEALTH SVCS INC",
+      "funds": [
+        "Point72 Asset Management",
+        "Viking Global Investors"
+      ],
+      "total_value": 83959299,
+      "value_increase": 83959299,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "444859102",
+      "ticker": null,
+      "name": "Humana Inc",
+      "funds": [
+        "Duquesne Family Office",
+        "Point72 Asset Management"
+      ],
+      "total_value": 79129307,
+      "value_increase": 79129307,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "830830105",
+      "ticker": null,
+      "name": "Champion Homes Inc",
+      "funds": [
+        "Duquesne Family Office",
+        "Point72 Asset Management"
+      ],
+      "total_value": 74446579,
+      "value_increase": 74446579,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "88025U109",
+      "ticker": null,
+      "name": "10X GENOMICS INC",
+      "funds": [
+        "Point72 Asset Management",
+        "Viking Global Investors"
+      ],
+      "total_value": 74248631,
+      "value_increase": 74248631,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "038169AB4",
+      "ticker": null,
+      "name": "APPLIED DIGITAL CORP",
+      "funds": [
+        "Point72 Asset Management",
+        "Third Point"
+      ],
+      "total_value": 70051077,
+      "value_increase": 70051077,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "76243J105",
+      "ticker": null,
+      "name": "Rhythm Pharmaceuticals Inc",
+      "funds": [
+        "Duquesne Family Office",
+        "Point72 Asset Management"
+      ],
+      "total_value": 69199303,
+      "value_increase": 69199303,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "69608A108",
+      "ticker": null,
+      "name": "Palantir Technologies Inc",
+      "funds": [
+        "Duquesne Family Office",
+        "Point72 Asset Management"
+      ],
+      "total_value": 68141960,
+      "value_increase": 68141960,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "861012102",
+      "ticker": null,
+      "name": "Stmicroelectronics N V",
+      "funds": [
+        "Duquesne Family Office",
+        "Point72 Asset Management"
+      ],
+      "total_value": 63844033,
+      "value_increase": 63844033,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "N62509109",
+      "ticker": null,
+      "name": "Newamsterdam Pharma Company",
+      "funds": [
+        "Duquesne Family Office",
+        "Viking Global Investors"
+      ],
+      "total_value": 60003962,
+      "value_increase": 60003962,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "87162W100",
+      "ticker": null,
+      "name": "Td Synnex Corporation",
+      "funds": [
+        "Duquesne Family Office",
+        "Point72 Asset Management"
+      ],
+      "total_value": 55459694,
+      "value_increase": 55459694,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "149568107",
+      "ticker": null,
+      "name": "Cavco Inds Inc Del",
+      "funds": [
+        "Duquesne Family Office",
+        "Point72 Asset Management"
+      ],
+      "total_value": 54417281,
+      "value_increase": 54417281,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "778920306",
+      "ticker": null,
+      "name": "SHARONAI HOLDINGS INC",
+      "funds": [
+        "Lone Pine Capital",
+        "Point72 Asset Management"
+      ],
+      "total_value": 51898720,
+      "value_increase": 51898720,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "87305R109",
+      "ticker": null,
+      "name": "Ttm Technologies Inc",
+      "funds": [
+        "Duquesne Family Office",
+        "Point72 Asset Management"
+      ],
+      "total_value": 51647526,
+      "value_increase": 51647526,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "02079K602",
+      "ticker": null,
+      "name": "ALPHABET INC",
+      "funds": [
+        "Point72 Asset Management",
+        "Third Point"
+      ],
+      "total_value": 49282420,
+      "value_increase": 49282420,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "896945201",
+      "ticker": null,
+      "name": "TRIPADVISOR INC",
+      "funds": [
+        "Point72 Asset Management",
+        "Starboard Value"
+      ],
+      "total_value": 48831150,
+      "value_increase": 48831150,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "76680R206",
+      "ticker": null,
+      "name": "RINGCENTRAL INC",
+      "funds": [
+        "Coatue Management",
+        "Point72 Asset Management"
+      ],
+      "total_value": 48253511,
+      "value_increase": 48253511,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "50012A108",
+      "ticker": null,
+      "name": "KODIAK GAS SVCS INC",
+      "funds": [
+        "Lone Pine Capital",
+        "Point72 Asset Management"
+      ],
+      "total_value": 47331238,
+      "value_increase": 47331238,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "278768106",
+      "ticker": null,
+      "name": "ECHOSTAR CORP",
+      "funds": [
+        "Point72 Asset Management",
+        "Third Point"
+      ],
+      "total_value": 45042612,
+      "value_increase": 45042612,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "76155X100",
+      "ticker": null,
+      "name": "Revolution Medicines Inc",
+      "funds": [
+        "Duquesne Family Office",
+        "Point72 Asset Management"
+      ],
+      "total_value": 43803979,
+      "value_increase": 43803979,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "34385P108",
+      "ticker": null,
+      "name": "STANDARD BIOTOOLS INC",
+      "funds": [
+        "Point72 Asset Management",
+        "Viking Global Investors"
+      ],
+      "total_value": 43514581,
+      "value_increase": 43514581,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "98954M200",
+      "ticker": null,
+      "name": "ZILLOW GROUP INC",
+      "funds": [
+        "Coatue Management",
+        "Point72 Asset Management"
+      ],
+      "total_value": 43492293,
+      "value_increase": 43492293,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "687604108",
+      "ticker": null,
+      "name": "ORUKA THERAPEUTICS INC",
+      "funds": [
+        "Point72 Asset Management",
+        "Viking Global Investors"
+      ],
+      "total_value": 35935887,
+      "value_increase": 35935887,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "094235108",
+      "ticker": null,
+      "name": "BLOOMIN BRANDS INC",
+      "funds": [
+        "Point72 Asset Management",
+        "Starboard Value"
+      ],
+      "total_value": 32398201,
+      "value_increase": 32398201,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "91680M107",
+      "ticker": null,
+      "name": "UPSTART HLDGS INC",
+      "funds": [
+        "Coatue Management",
+        "Point72 Asset Management"
+      ],
+      "total_value": 27251519,
+      "value_increase": 27251519,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "19240Q201",
+      "ticker": null,
+      "name": "Cogent Biosciences Inc",
+      "funds": [
+        "Duquesne Family Office",
+        "Point72 Asset Management"
+      ],
+      "total_value": 25318698,
+      "value_increase": 25318698,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "02155H200",
+      "ticker": null,
+      "name": "ALTIMMUNE INC",
+      "funds": [
+        "Point72 Asset Management",
+        "Viking Global Investors"
+      ],
+      "total_value": 23334474,
+      "value_increase": 23334474,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "98954M101",
+      "ticker": null,
+      "name": "ZILLOW GROUP INC",
+      "funds": [
+        "Coatue Management",
+        "Point72 Asset Management"
+      ],
+      "total_value": 21041640,
+      "value_increase": 21041640,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "45765U103",
+      "ticker": null,
+      "name": "Insight Enterprises Inc",
+      "funds": [
+        "Duquesne Family Office",
+        "Point72 Asset Management"
+      ],
+      "total_value": 21036936,
+      "value_increase": 21036936,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "70614W100",
+      "ticker": null,
+      "name": "PELOTON INTERACTIVE INC",
+      "funds": [
+        "Coatue Management",
+        "Point72 Asset Management"
+      ],
+      "total_value": 20331456,
+      "value_increase": 20331456,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "829401108",
+      "ticker": null,
+      "name": "SIONNA THERAPEUTICS INC",
+      "funds": [
+        "Point72 Asset Management",
+        "Viking Global Investors"
+      ],
+      "total_value": 18192141,
+      "value_increase": 18192141,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "74768A104",
+      "ticker": null,
+      "name": "QUANTINUUM INC",
+      "funds": [
+        "Elliott Investment Management",
+        "Point72 Asset Management"
+      ],
+      "total_value": 15682555,
+      "value_increase": 15682555,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "83056P715",
+      "ticker": null,
+      "name": "Skeena Res Ltd New",
+      "funds": [
+        "Duquesne Family Office",
+        "Point72 Asset Management"
+      ],
+      "total_value": 13658342,
+      "value_increase": 13658342,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "77543R102",
+      "ticker": null,
+      "name": "Roku Inc",
+      "funds": [
+        "Duquesne Family Office",
+        "Point72 Asset Management"
+      ],
+      "total_value": 13016751,
+      "value_increase": 13016751,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "44916Y106",
+      "ticker": null,
+      "name": "Hyperliquid Strategies Inc",
+      "funds": [
+        "Duquesne Family Office",
+        "Point72 Asset Management"
+      ],
+      "total_value": 11870912,
+      "value_increase": 11870912,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "713317105",
+      "ticker": null,
+      "name": "PEPGEN INC",
+      "funds": [
+        "Point72 Asset Management",
+        "Viking Global Investors"
+      ],
+      "total_value": 8482487,
+      "value_increase": 8482487,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "68062P106",
+      "ticker": null,
+      "name": "Olema Pharmaceuticals Inc",
+      "funds": [
+        "Duquesne Family Office",
+        "Point72 Asset Management"
+      ],
+      "total_value": 7875929,
+      "value_increase": 7875929,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "12514G108",
+      "ticker": null,
+      "name": "Cdw Corp",
+      "funds": [
+        "Duquesne Family Office",
+        "Point72 Asset Management"
+      ],
+      "total_value": 7680725,
+      "value_increase": 7680725,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "72919P202",
+      "ticker": null,
+      "name": "PLUG PWR INC",
+      "funds": [
+        "Coatue Management",
+        "Point72 Asset Management"
+      ],
+      "total_value": 7329089,
+      "value_increase": 7329089,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "G11448100",
+      "ticker": null,
+      "name": "Bitdeer Technologies Group",
+      "funds": [
+        "Duquesne Family Office",
+        "Point72 Asset Management"
+      ],
+      "total_value": 6801637,
+      "value_increase": 6801637,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "071705107",
+      "ticker": null,
+      "name": "BAUSCH PLUS LOMB CORP",
+      "funds": [
+        "Point72 Asset Management",
+        "Third Point"
+      ],
+      "total_value": 5889402,
+      "value_increase": 5889402,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "35137L105",
+      "ticker": null,
+      "name": "Fox Corp",
+      "funds": [
+        "Duquesne Family Office",
+        "Point72 Asset Management"
+      ],
+      "total_value": 5834347,
+      "value_increase": 5834347,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "051774107",
+      "ticker": null,
+      "name": "Aurora Innovation Inc",
+      "funds": [
+        "Duquesne Family Office",
+        "Third Point"
+      ],
+      "total_value": 5723356,
+      "value_increase": 5723356,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "94352A104",
+      "ticker": null,
+      "name": "Wave Life Sciences Inc",
+      "funds": [
+        "Duquesne Family Office",
+        "Point72 Asset Management"
+      ],
+      "total_value": 4223750,
+      "value_increase": 4223750,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "15961R303",
+      "ticker": null,
+      "name": "CHARGEPOINT HOLDINGS INC",
+      "funds": [
+        "Coatue Management",
+        "Point72 Asset Management"
+      ],
+      "total_value": 3851155,
+      "value_increase": 3851155,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "00165C302",
+      "ticker": null,
+      "name": "AMC ENTMT HLDGS INC",
+      "funds": [
+        "Coatue Management",
+        "Point72 Asset Management"
+      ],
+      "total_value": 3681270,
+      "value_increase": 3681270,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "42806J148",
+      "ticker": null,
+      "name": "HERTZ GLOBAL HLDGS INC",
+      "funds": [
+        "Coatue Management",
+        "Third Point"
+      ],
+      "total_value": 3304633,
+      "value_increase": 3304633,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "07782B104",
+      "ticker": null,
+      "name": "Belite Bio Inc Sponsored",
+      "funds": [
+        "Duquesne Family Office",
+        "Point72 Asset Management"
+      ],
+      "total_value": 3268882,
+      "value_increase": 3268882,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "G0896C103",
+      "ticker": null,
+      "name": "Bbb Foods Inc",
+      "funds": [
+        "Duquesne Family Office",
+        "Point72 Asset Management"
+      ],
+      "total_value": 3003924,
+      "value_increase": 3003924,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "464286400",
+      "ticker": null,
+      "name": "Ishares Inc",
+      "funds": [
+        "Duquesne Family Office",
+        "Point72 Asset Management"
+      ],
+      "total_value": 2453753,
+      "value_increase": 2453753,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "234264109",
+      "ticker": null,
+      "name": "Daktronics Inc",
+      "funds": [
+        "Duquesne Family Office",
+        "Point72 Asset Management"
+      ],
+      "total_value": 2389752,
+      "value_increase": 2389752,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "860897107",
+      "ticker": null,
+      "name": "STITCH FIX INC",
+      "funds": [
+        "Coatue Management",
+        "Point72 Asset Management"
+      ],
+      "total_value": 2243451,
+      "value_increase": 2243451,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "000899104",
+      "ticker": null,
+      "name": "Adma Biologics Inc",
+      "funds": [
+        "Duquesne Family Office",
+        "Point72 Asset Management"
+      ],
+      "total_value": 1007110,
+      "value_increase": 1007110,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "42806J700",
+      "ticker": null,
+      "name": "HERTZ GLOBAL HLDGS INC",
+      "funds": [
+        "Coatue Management",
+        "Point72 Asset Management"
+      ],
+      "total_value": 714509,
+      "value_increase": 714509,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "74623V103",
+      "ticker": null,
+      "name": "Purecycle Technologies Inc",
+      "funds": [
+        "Duquesne Family Office",
+        "Point72 Asset Management"
+      ],
+      "total_value": 673325,
+      "value_increase": 673325,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    },
+    {
+      "cusip": "55318A108",
+      "ticker": null,
+      "name": "MNTN INC",
+      "funds": [
+        "Point72 Asset Management",
+        "Tiger Global Management"
+      ],
+      "total_value": 427160,
+      "value_increase": 427160,
+      "fund_count": 2,
+      "sector": "未分類",
+      "period": "2026-09-30"
+    }
+  ],
+  "note": "Add の金額増加は当期保有全額で合算(前期金額の近似をしない)"
+}

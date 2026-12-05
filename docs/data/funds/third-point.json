@@ -1,0 +1,508 @@
+{
+  "fund": "Third Point",
+  "slug": "third-point",
+  "cik": "1040273",
+  "period": "2026-09-30",
+  "filed_at": "2026-11-16",
+  "form": "13F-HR",
+  "accession_number": "0001040273-26-000004",
+  "edgar_url": "https://www.sec.gov/Archives/edgar/data/1040273/000104027326000004/0001040273-26-000004-index.htm",
+  "value_unit": "USD",
+  "total_value": 4542594933,
+  "prev_period": null,
+  "top_holdings": [
+    {
+      "name": "META PLATFORMS INC",
+      "cusip": "30303M102",
+      "ticker": null,
+      "value": 474992900,
+      "shares": 655000,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "UNUM GROUP",
+      "cusip": "91529Y106",
+      "ticker": null,
+      "value": 438650000,
+      "shares": 5000000,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "NVIDIA CORPORATION",
+      "cusip": "67066G104",
+      "ticker": null,
+      "value": 342570000,
+      "shares": 1500000,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "CRH PLC",
+      "cusip": "G25508105",
+      "ticker": null,
+      "value": 235152000,
+      "shares": 2840000,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "BLOCK INC",
+      "cusip": "852234103",
+      "ticker": null,
+      "value": 233825400,
+      "shares": 3180000,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "MICROSOFT CORP",
+      "cusip": "594918104",
+      "ticker": null,
+      "value": 230805000,
+      "shares": 450000,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "FLEX LTD",
+      "cusip": "Y2573F102",
+      "ticker": null,
+      "value": 219980000,
+      "shares": 2000000,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "CAPITAL ONE FINL CORP",
+      "cusip": "14040H105",
+      "ticker": null,
+      "value": 214307700,
+      "shares": 1110000,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "KEYSIGHT TECHNOLOGIES INC",
+      "cusip": "49338L103",
+      "ticker": null,
+      "value": 207502800,
+      "shares": 570000,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "LIVE NATION ENTERTAINMENT IN",
+      "cusip": "538034109",
+      "ticker": null,
+      "value": 202313500,
+      "shares": 1195000,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "API GROUP CORP",
+      "cusip": "00187Y100",
+      "ticker": null,
+      "value": 190491000,
+      "shares": 4935000,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "TAIWAN SEMICONDUCTOR MANUFAC",
+      "cusip": "874039100",
+      "ticker": null,
+      "value": 182476000,
+      "shares": 400000,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "SPACE EXPLORATION TECHN CORP",
+      "cusip": "84615Q103",
+      "ticker": null,
+      "value": 147905407,
+      "shares": 980415,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "TELEPHONE & DATA SYS INC",
+      "cusip": "879433829",
+      "ticker": null,
+      "value": 145856000,
+      "shares": 4300000,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "LIBERTY MEDIA CORP DEL",
+      "cusip": "531229755",
+      "ticker": null,
+      "value": 134904000,
+      "shares": 1460000,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "ARES MANAGEMENT CORPORATION",
+      "cusip": "03990B101",
+      "ticker": null,
+      "value": 134757200,
+      "shares": 1160000,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "CASEYS GEN STORES INC",
+      "cusip": "147528103",
+      "ticker": null,
+      "value": 112565100,
+      "shares": 185000,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "SOMNIGROUP INTERNATIONAL INC",
+      "cusip": "88023U101",
+      "ticker": null,
+      "value": 111798000,
+      "shares": 1800000,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "BANK OF AMER CORP",
+      "cusip": "060505104",
+      "ticker": null,
+      "value": 108860000,
+      "shares": 2000000,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "MASTEC INC",
+      "cusip": "576323109",
+      "ticker": null,
+      "value": 107878100,
+      "shares": 505000,
+      "share_type": "SH",
+      "put_call": null
+    }
+  ],
+  "changes": {
+    "new": [
+      {
+        "cusip": "30303M102",
+        "ticker": null,
+        "name": "META PLATFORMS INC",
+        "value": 474992900,
+        "shares": 655000,
+        "prev_shares": null
+      },
+      {
+        "cusip": "91529Y106",
+        "ticker": null,
+        "name": "UNUM GROUP",
+        "value": 438650000,
+        "shares": 5000000,
+        "prev_shares": null
+      },
+      {
+        "cusip": "67066G104",
+        "ticker": null,
+        "name": "NVIDIA CORPORATION",
+        "value": 342570000,
+        "shares": 1500000,
+        "prev_shares": null
+      },
+      {
+        "cusip": "G25508105",
+        "ticker": null,
+        "name": "CRH PLC",
+        "value": 235152000,
+        "shares": 2840000,
+        "prev_shares": null
+      },
+      {
+        "cusip": "852234103",
+        "ticker": null,
+        "name": "BLOCK INC",
+        "value": 233825400,
+        "shares": 3180000,
+        "prev_shares": null
+      },
+      {
+        "cusip": "594918104",
+        "ticker": null,
+        "name": "MICROSOFT CORP",
+        "value": 230805000,
+        "shares": 450000,
+        "prev_shares": null
+      },
+      {
+        "cusip": "Y2573F102",
+        "ticker": null,
+        "name": "FLEX LTD",
+        "value": 219980000,
+        "shares": 2000000,
+        "prev_shares": null
+      },
+      {
+        "cusip": "14040H105",
+        "ticker": null,
+        "name": "CAPITAL ONE FINL CORP",
+        "value": 214307700,
+        "shares": 1110000,
+        "prev_shares": null
+      },
+      {
+        "cusip": "49338L103",
+        "ticker": null,
+        "name": "KEYSIGHT TECHNOLOGIES INC",
+        "value": 207502800,
+        "shares": 570000,
+        "prev_shares": null
+      },
+      {
+        "cusip": "538034109",
+        "ticker": null,
+        "name": "LIVE NATION ENTERTAINMENT IN",
+        "value": 202313500,
+        "shares": 1195000,
+        "prev_shares": null
+      },
+      {
+        "cusip": "00187Y100",
+        "ticker": null,
+        "name": "API GROUP CORP",
+        "value": 190491000,
+        "shares": 4935000,
+        "prev_shares": null
+      },
+      {
+        "cusip": "874039100",
+        "ticker": null,
+        "name": "TAIWAN SEMICONDUCTOR MANUFAC",
+        "value": 182476000,
+        "shares": 400000,
+        "prev_shares": null
+      },
+      {
+        "cusip": "84615Q103",
+        "ticker": null,
+        "name": "SPACE EXPLORATION TECHN CORP",
+        "value": 147905407,
+        "shares": 980415,
+        "prev_shares": null
+      },
+      {
+        "cusip": "879433829",
+        "ticker": null,
+        "name": "TELEPHONE & DATA SYS INC",
+        "value": 145856000,
+        "shares": 4300000,
+        "prev_shares": null
+      },
+      {
+        "cusip": "531229755",
+        "ticker": null,
+        "name": "LIBERTY MEDIA CORP DEL",
+        "value": 134904000,
+        "shares": 1460000,
+        "prev_shares": null
+      },
+      {
+        "cusip": "03990B101",
+        "ticker": null,
+        "name": "ARES MANAGEMENT CORPORATION",
+        "value": 134757200,
+        "shares": 1160000,
+        "prev_shares": null
+      },
+      {
+        "cusip": "147528103",
+        "ticker": null,
+        "name": "CASEYS GEN STORES INC",
+        "value": 112565100,
+        "shares": 185000,
+        "prev_shares": null
+      },
+      {
+        "cusip": "88023U101",
+        "ticker": null,
+        "name": "SOMNIGROUP INTERNATIONAL INC",
+        "value": 111798000,
+        "shares": 1800000,
+        "prev_shares": null
+      },
+      {
+        "cusip": "060505104",
+        "ticker": null,
+        "name": "BANK OF AMER CORP",
+        "value": 108860000,
+        "shares": 2000000,
+        "prev_shares": null
+      },
+      {
+        "cusip": "576323109",
+        "ticker": null,
+        "name": "MASTEC INC",
+        "value": 107878100,
+        "shares": 505000,
+        "prev_shares": null
+      },
+      {
+        "cusip": "44812J104",
+        "ticker": null,
+        "name": "HUT 8 CORP",
+        "value": 105429450,
+        "shares": 1224500,
+        "prev_shares": null
+      },
+      {
+        "cusip": "02079K305",
+        "ticker": null,
+        "name": "ALPHABET INC",
+        "value": 60214000,
+        "shares": 175000,
+        "prev_shares": null
+      },
+      {
+        "cusip": "02079K404",
+        "ticker": null,
+        "name": "ALPHABET INC",
+        "value": 53988000,
+        "shares": 1100000,
+        "prev_shares": null
+      },
+      {
+        "cusip": "71377A103",
+        "ticker": null,
+        "name": "PERFORMANCE FOOD GROUP CO",
+        "value": 43307291,
+        "shares": 473252,
+        "prev_shares": null
+      },
+      {
+        "cusip": "092667104",
+        "ticker": null,
+        "name": "STRATA CRITICAL MEDICAL INC",
+        "value": 25550000,
+        "shares": 5000000,
+        "prev_shares": null
+      },
+      {
+        "cusip": "767292105",
+        "ticker": null,
+        "name": "RIOT PLATFORMS INC",
+        "value": 18576748,
+        "shares": 921923,
+        "prev_shares": null
+      },
+      {
+        "cusip": "278768AB2",
+        "ticker": null,
+        "name": "ECHOSTAR CORP",
+        "value": 13995991,
+        "shares": 5000000,
+        "prev_shares": null
+      },
+      {
+        "cusip": "02079K602",
+        "ticker": null,
+        "name": "ALPHABET INC",
+        "value": 9698000,
+        "shares": 200000,
+        "prev_shares": null
+      },
+      {
+        "cusip": "038169AB4",
+        "ticker": null,
+        "name": "APPLIED DIGITAL CORP",
+        "value": 9292660,
+        "shares": 3500000,
+        "prev_shares": null
+      },
+      {
+        "cusip": "278768106",
+        "ticker": null,
+        "name": "ECHOSTAR CORP",
+        "value": 8941000,
+        "shares": 100000,
+        "prev_shares": null
+      },
+      {
+        "cusip": "051774107",
+        "ticker": null,
+        "name": "AURORA INNOVATION INC",
+        "value": 5719845,
+        "shares": 1032463,
+        "prev_shares": null
+      },
+      {
+        "cusip": "82835W108",
+        "ticker": null,
+        "name": "ARS PHARMACEUTICALS INC",
+        "value": 4310000,
+        "shares": 1000000,
+        "prev_shares": null
+      },
+      {
+        "cusip": "42806J148",
+        "ticker": null,
+        "name": "HERTZ GLOBAL HLDGS INC",
+        "value": 2896765,
+        "shares": 3329615,
+        "prev_shares": null
+      },
+      {
+        "cusip": "071705107",
+        "ticker": null,
+        "name": "BAUSCH PLUS LOMB CORP",
+        "value": 1445000,
+        "shares": 85000,
+        "prev_shares": null
+      },
+      {
+        "cusip": "343928107",
+        "ticker": null,
+        "name": "FLYEXCLUSIVE INC",
+        "value": 1246840,
+        "shares": 1022000,
+        "prev_shares": null
+      },
+      {
+        "cusip": "97785W106",
+        "ticker": null,
+        "name": "WOLFSPEED INC",
+        "value": 281300,
+        "shares": 10000,
+        "prev_shares": null
+      },
+      {
+        "cusip": "051774115",
+        "ticker": null,
+        "name": "AURORA INNOVATION INC",
+        "value": 56885,
+        "shares": 1835000,
+        "prev_shares": null
+      },
+      {
+        "cusip": "343928115",
+        "ticker": null,
+        "name": "FLYEXCLUSIVE INC",
+        "value": 55051,
+        "shares": 367499,
+        "prev_shares": null
+      }
+    ],
+    "exit": [],
+    "add": [],
+    "reduce": []
+  },
+  "options_count": 1,
+  "generated_at": "2026-12-05T13:34:21+00:00"
+}

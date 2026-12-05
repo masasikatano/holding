@@ -1,0 +1,836 @@
+{
+  "fund": "Viking Global Investors",
+  "slug": "viking-global",
+  "cik": "1103804",
+  "period": "2026-09-30",
+  "filed_at": "2026-11-16",
+  "form": "13F-HR",
+  "accession_number": "0001103804-26-000010",
+  "edgar_url": "https://www.sec.gov/Archives/edgar/data/1103804/000110380426000010/0001103804-26-000010-index.htm",
+  "value_unit": "USD",
+  "total_value": 32703894076,
+  "prev_period": null,
+  "top_holdings": [
+    {
+      "name": "TAIWAN SEMICONDUCTOR MANUFAC",
+      "cusip": "874039100",
+      "ticker": null,
+      "value": 1780873153,
+      "shares": 3903797,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "VISA INC",
+      "cusip": "92826C839",
+      "ticker": null,
+      "value": 1547918540,
+      "shares": 4307791,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "AIR PRODUCTS AND CHEMICALS I",
+      "cusip": "009158106",
+      "ticker": null,
+      "value": 1366698313,
+      "shares": 4912117,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "JPMORGAN CHASE & CO",
+      "cusip": "46625H100",
+      "ticker": null,
+      "value": 1136170131,
+      "shares": 3434302,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "FORTIVE CORP",
+      "cusip": "34959J108",
+      "ticker": null,
+      "value": 1086494190,
+      "shares": 19822919,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "SHERWIN WILLIAMS CO",
+      "cusip": "824348106",
+      "ticker": null,
+      "value": 907606710,
+      "shares": 2807581,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "ADAPTIVE BIOTECHNOLOGIES COR",
+      "cusip": "00650F109",
+      "ticker": null,
+      "value": 866818161,
+      "shares": 29993708,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "MSCI INC",
+      "cusip": "55354G100",
+      "ticker": null,
+      "value": 837474094,
+      "shares": 1554736,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "TESLA INC",
+      "cusip": "88160R101",
+      "ticker": null,
+      "value": 830666980,
+      "shares": 2341160,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "MASTERCARD INCORPORATED",
+      "cusip": "57636Q104",
+      "ticker": null,
+      "value": 818078172,
+      "shares": 1483450,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "LENNOX INTL INC",
+      "cusip": "526107107",
+      "ticker": null,
+      "value": 809177205,
+      "shares": 2279244,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "CARVANA CO",
+      "cusip": "146869102",
+      "ticker": null,
+      "value": 790673395,
+      "shares": 12642683,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "MCDONALDS CORP",
+      "cusip": "580135101",
+      "ticker": null,
+      "value": 767437407,
+      "shares": 3323103,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "AMAZON COM INC",
+      "cusip": "023135106",
+      "ticker": null,
+      "value": 728201169,
+      "shares": 2922742,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "FEDEX CORP",
+      "cusip": "31428X106",
+      "ticker": null,
+      "value": 723397059,
+      "shares": 2537434,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "MID-AMER APT CMNTYS INC",
+      "cusip": "59522J103",
+      "ticker": null,
+      "value": 692950175,
+      "shares": 5885427,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "DIGITAL RLTY TR INC",
+      "cusip": "253868103",
+      "ticker": null,
+      "value": 671321331,
+      "shares": 3824539,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "HONEYWELL AEROSPACE INC",
+      "cusip": "43849R105",
+      "ticker": null,
+      "value": 670940600,
+      "shares": 4329487,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "META PLATFORMS INC",
+      "cusip": "30303M102",
+      "ticker": null,
+      "value": 669006107,
+      "shares": 922538,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "BRIDGEBIO PHARMA INC",
+      "cusip": "10806X102",
+      "ticker": null,
+      "value": 644328010,
+      "shares": 9792219,
+      "share_type": "SH",
+      "put_call": null
+    }
+  ],
+  "changes": {
+    "new": [
+      {
+        "cusip": "874039100",
+        "ticker": null,
+        "name": "TAIWAN SEMICONDUCTOR MANUFAC",
+        "value": 1780873153,
+        "shares": 3903797,
+        "prev_shares": null
+      },
+      {
+        "cusip": "92826C839",
+        "ticker": null,
+        "name": "VISA INC",
+        "value": 1547918540,
+        "shares": 4307791,
+        "prev_shares": null
+      },
+      {
+        "cusip": "009158106",
+        "ticker": null,
+        "name": "AIR PRODUCTS AND CHEMICALS I",
+        "value": 1366698313,
+        "shares": 4912117,
+        "prev_shares": null
+      },
+      {
+        "cusip": "46625H100",
+        "ticker": null,
+        "name": "JPMORGAN CHASE & CO",
+        "value": 1136170131,
+        "shares": 3434302,
+        "prev_shares": null
+      },
+      {
+        "cusip": "34959J108",
+        "ticker": null,
+        "name": "FORTIVE CORP",
+        "value": 1086494190,
+        "shares": 19822919,
+        "prev_shares": null
+      },
+      {
+        "cusip": "824348106",
+        "ticker": null,
+        "name": "SHERWIN WILLIAMS CO",
+        "value": 907606710,
+        "shares": 2807581,
+        "prev_shares": null
+      },
+      {
+        "cusip": "00650F109",
+        "ticker": null,
+        "name": "ADAPTIVE BIOTECHNOLOGIES COR",
+        "value": 866818161,
+        "shares": 29993708,
+        "prev_shares": null
+      },
+      {
+        "cusip": "55354G100",
+        "ticker": null,
+        "name": "MSCI INC",
+        "value": 837474094,
+        "shares": 1554736,
+        "prev_shares": null
+      },
+      {
+        "cusip": "88160R101",
+        "ticker": null,
+        "name": "TESLA INC",
+        "value": 830666980,
+        "shares": 2341160,
+        "prev_shares": null
+      },
+      {
+        "cusip": "57636Q104",
+        "ticker": null,
+        "name": "MASTERCARD INCORPORATED",
+        "value": 818078172,
+        "shares": 1483450,
+        "prev_shares": null
+      },
+      {
+        "cusip": "526107107",
+        "ticker": null,
+        "name": "LENNOX INTL INC",
+        "value": 809177205,
+        "shares": 2279244,
+        "prev_shares": null
+      },
+      {
+        "cusip": "146869102",
+        "ticker": null,
+        "name": "CARVANA CO",
+        "value": 790673395,
+        "shares": 12642683,
+        "prev_shares": null
+      },
+      {
+        "cusip": "580135101",
+        "ticker": null,
+        "name": "MCDONALDS CORP",
+        "value": 767437407,
+        "shares": 3323103,
+        "prev_shares": null
+      },
+      {
+        "cusip": "023135106",
+        "ticker": null,
+        "name": "AMAZON COM INC",
+        "value": 728201169,
+        "shares": 2922742,
+        "prev_shares": null
+      },
+      {
+        "cusip": "31428X106",
+        "ticker": null,
+        "name": "FEDEX CORP",
+        "value": 723397059,
+        "shares": 2537434,
+        "prev_shares": null
+      },
+      {
+        "cusip": "59522J103",
+        "ticker": null,
+        "name": "MID-AMER APT CMNTYS INC",
+        "value": 692950175,
+        "shares": 5885427,
+        "prev_shares": null
+      },
+      {
+        "cusip": "253868103",
+        "ticker": null,
+        "name": "DIGITAL RLTY TR INC",
+        "value": 671321331,
+        "shares": 3824539,
+        "prev_shares": null
+      },
+      {
+        "cusip": "43849R105",
+        "ticker": null,
+        "name": "HONEYWELL AEROSPACE INC",
+        "value": 670940600,
+        "shares": 4329487,
+        "prev_shares": null
+      },
+      {
+        "cusip": "30303M102",
+        "ticker": null,
+        "name": "META PLATFORMS INC",
+        "value": 669006107,
+        "shares": 922538,
+        "prev_shares": null
+      },
+      {
+        "cusip": "10806X102",
+        "ticker": null,
+        "name": "BRIDGEBIO PHARMA INC",
+        "value": 644328010,
+        "shares": 9792219,
+        "prev_shares": null
+      },
+      {
+        "cusip": "883556102",
+        "ticker": null,
+        "name": "THERMO FISHER SCIENTIFIC INC",
+        "value": 620793531,
+        "shares": 919626,
+        "prev_shares": null
+      },
+      {
+        "cusip": "02079K305",
+        "ticker": null,
+        "name": "ALPHABET INC",
+        "value": 594939782,
+        "shares": 1729074,
+        "prev_shares": null
+      },
+      {
+        "cusip": "81141R100",
+        "ticker": null,
+        "name": "SEA LTD",
+        "value": 590240035,
+        "shares": 6062449,
+        "prev_shares": null
+      },
+      {
+        "cusip": "254687106",
+        "ticker": null,
+        "name": "DISNEY WALT CO",
+        "value": 590226773,
+        "shares": 5626566,
+        "prev_shares": null
+      },
+      {
+        "cusip": "097023105",
+        "ticker": null,
+        "name": "BOEING CO",
+        "value": 587526179,
+        "shares": 3157894,
+        "prev_shares": null
+      },
+      {
+        "cusip": "N3167Y103",
+        "ticker": null,
+        "name": "FERRARI N V",
+        "value": 566053568,
+        "shares": 1442981,
+        "prev_shares": null
+      },
+      {
+        "cusip": "758750103",
+        "ticker": null,
+        "name": "REGAL REXNORD CORPORATION",
+        "value": 563351454,
+        "shares": 3631948,
+        "prev_shares": null
+      },
+      {
+        "cusip": "892356106",
+        "ticker": null,
+        "name": "TRACTOR SUPPLY CO",
+        "value": 511248843,
+        "shares": 16339049,
+        "prev_shares": null
+      },
+      {
+        "cusip": "01609W102",
+        "ticker": null,
+        "name": "ALIBABA GROUP HLDG LTD",
+        "value": 478173384,
+        "shares": 4446470,
+        "prev_shares": null
+      },
+      {
+        "cusip": "G93A5A101",
+        "ticker": null,
+        "name": "VIKING HOLDINGS LTD",
+        "value": 462222745,
+        "shares": 5900967,
+        "prev_shares": null
+      },
+      {
+        "cusip": "133131102",
+        "ticker": null,
+        "name": "CAMDEN PPTY TR",
+        "value": 450992017,
+        "shares": 4662380,
+        "prev_shares": null
+      },
+      {
+        "cusip": "G0403H108",
+        "ticker": null,
+        "name": "AON PLC",
+        "value": 449864172,
+        "shares": 1625408,
+        "prev_shares": null
+      },
+      {
+        "cusip": "418056107",
+        "ticker": null,
+        "name": "HASBRO INC",
+        "value": 447091192,
+        "shares": 5099124,
+        "prev_shares": null
+      },
+      {
+        "cusip": "09061G101",
+        "ticker": null,
+        "name": "BIOMARIN PHARMACEUTICAL INC",
+        "value": 430390380,
+        "shares": 7173173,
+        "prev_shares": null
+      },
+      {
+        "cusip": "314352105",
+        "ticker": null,
+        "name": "FEDEX FGHT HLDG CO INC",
+        "value": 424128060,
+        "shares": 3877565,
+        "prev_shares": null
+      },
+      {
+        "cusip": "372460105",
+        "ticker": null,
+        "name": "GENUINE PARTS CO",
+        "value": 376305996,
+        "shares": 2992731,
+        "prev_shares": null
+      },
+      {
+        "cusip": "617446448",
+        "ticker": null,
+        "name": "MORGAN STANLEY",
+        "value": 364015862,
+        "shares": 1935431,
+        "prev_shares": null
+      },
+      {
+        "cusip": "989207105",
+        "ticker": null,
+        "name": "ZEBRA TECHNOLOGIES CORPORATI",
+        "value": 355441517,
+        "shares": 952135,
+        "prev_shares": null
+      },
+      {
+        "cusip": "29452E101",
+        "ticker": null,
+        "name": "EQUITABLE HLDGS INC",
+        "value": 347770255,
+        "shares": 6783114,
+        "prev_shares": null
+      },
+      {
+        "cusip": "00846U101",
+        "ticker": null,
+        "name": "AGILENT TECHNOLOGIES INC",
+        "value": 301776669,
+        "shares": 1751359,
+        "prev_shares": null
+      },
+      {
+        "cusip": "00510N102",
+        "ticker": null,
+        "name": "TIC SOLUTIONS INC",
+        "value": 298060356,
+        "shares": 35824562,
+        "prev_shares": null
+      },
+      {
+        "cusip": "77311W101",
+        "ticker": null,
+        "name": "ROCKET COS INC",
+        "value": 283809713,
+        "shares": 24657664,
+        "prev_shares": null
+      },
+      {
+        "cusip": "743315103",
+        "ticker": null,
+        "name": "PROGRESSIVE CORP",
+        "value": 268387258,
+        "shares": 1294618,
+        "prev_shares": null
+      },
+      {
+        "cusip": "038169207",
+        "ticker": null,
+        "name": "APPLIED DIGITAL CORP",
+        "value": 256624069,
+        "shares": 10530327,
+        "prev_shares": null
+      },
+      {
+        "cusip": "H5919C104",
+        "ticker": null,
+        "name": "ON HLDG AG",
+        "value": 247305178,
+        "shares": 8352083,
+        "prev_shares": null
+      },
+      {
+        "cusip": "G76279101",
+        "ticker": null,
+        "name": "ROIVANT SCIENCES LTD",
+        "value": 247115412,
+        "shares": 6757326,
+        "prev_shares": null
+      },
+      {
+        "cusip": "H1467J104",
+        "ticker": null,
+        "name": "CHUBB LIMITED",
+        "value": 245273952,
+        "shares": 754109,
+        "prev_shares": null
+      },
+      {
+        "cusip": "78392B206",
+        "ticker": null,
+        "name": "SK HYNIX INC",
+        "value": 234884982,
+        "shares": 1275509,
+        "prev_shares": null
+      },
+      {
+        "cusip": "01741R102",
+        "ticker": null,
+        "name": "ATI INC",
+        "value": 234815658,
+        "shares": 1239787,
+        "prev_shares": null
+      },
+      {
+        "cusip": "14040H105",
+        "ticker": null,
+        "name": "CAPITAL ONE FINL CORP",
+        "value": 231343038,
+        "shares": 1198234,
+        "prev_shares": null
+      },
+      {
+        "cusip": "235851102",
+        "ticker": null,
+        "name": "DANAHER CORP DEL",
+        "value": 231202934,
+        "shares": 1043570,
+        "prev_shares": null
+      },
+      {
+        "cusip": "941848103",
+        "ticker": null,
+        "name": "WATERS CORP",
+        "value": 217154886,
+        "shares": 494219,
+        "prev_shares": null
+      },
+      {
+        "cusip": "88080T104",
+        "ticker": null,
+        "name": "TERAWULF INC",
+        "value": 213391713,
+        "shares": 14418359,
+        "prev_shares": null
+      },
+      {
+        "cusip": "874054109",
+        "ticker": null,
+        "name": "TAKE-TWO INTERACTIVE SOFTWAR",
+        "value": 151636435,
+        "shares": 730778,
+        "prev_shares": null
+      },
+      {
+        "cusip": "55024U109",
+        "ticker": null,
+        "name": "LUMENTUM HLDGS INC",
+        "value": 149098123,
+        "shares": 153510,
+        "prev_shares": null
+      },
+      {
+        "cusip": "82509L107",
+        "ticker": null,
+        "name": "SHOPIFY INC",
+        "value": 132336247,
+        "shares": 892355,
+        "prev_shares": null
+      },
+      {
+        "cusip": "12504L109",
+        "ticker": null,
+        "name": "CBRE GROUP INC",
+        "value": 121532877,
+        "shares": 946002,
+        "prev_shares": null
+      },
+      {
+        "cusip": "09290D101",
+        "ticker": null,
+        "name": "BLACKROCK INC",
+        "value": 112574540,
+        "shares": 106374,
+        "prev_shares": null
+      },
+      {
+        "cusip": "45720N103",
+        "ticker": null,
+        "name": "INHIBRX BIOSCIENCES INC",
+        "value": 110889441,
+        "shares": 1108008,
+        "prev_shares": null
+      },
+      {
+        "cusip": "759916109",
+        "ticker": null,
+        "name": "REPLIGEN CORP",
+        "value": 102117766,
+        "shares": 531227,
+        "prev_shares": null
+      },
+      {
+        "cusip": "90138F102",
+        "ticker": null,
+        "name": "TWILIO INC",
+        "value": 100906596,
+        "shares": 345027,
+        "prev_shares": null
+      },
+      {
+        "cusip": "N69605108",
+        "ticker": null,
+        "name": "PHARVARIS N V",
+        "value": 93044593,
+        "shares": 2933310,
+        "prev_shares": null
+      },
+      {
+        "cusip": "10950A106",
+        "ticker": null,
+        "name": "BRIGHTSPRING HEALTH SVCS INC",
+        "value": 69552630,
+        "shares": 1225597,
+        "prev_shares": null
+      },
+      {
+        "cusip": "88025U109",
+        "ticker": null,
+        "name": "10X GENOMICS INC",
+        "value": 67506781,
+        "shares": 747087,
+        "prev_shares": null
+      },
+      {
+        "cusip": "N62509109",
+        "ticker": null,
+        "name": "NEWAMSTERDAM PHARMA COMPANY",
+        "value": 59922316,
+        "shares": 2463911,
+        "prev_shares": null
+      },
+      {
+        "cusip": "05501U601",
+        "ticker": null,
+        "name": "AZUL S A",
+        "value": 54652390,
+        "shares": 6918024,
+        "prev_shares": null
+      },
+      {
+        "cusip": "68622P109",
+        "ticker": null,
+        "name": "ORIC PHARMACEUTICALS INC",
+        "value": 47992465,
+        "shares": 3562915,
+        "prev_shares": null
+      },
+      {
+        "cusip": "34385P108",
+        "ticker": null,
+        "name": "STANDARD BIOTOOLS INC",
+        "value": 43437057,
+        "shares": 58651170,
+        "prev_shares": null
+      },
+      {
+        "cusip": "37611X209",
+        "ticker": null,
+        "name": "GINKGO BIOWORKS HOLDINGS INC",
+        "value": 37207321,
+        "shares": 2900025,
+        "prev_shares": null
+      },
+      {
+        "cusip": "17253J106",
+        "ticker": null,
+        "name": "CIPHER DIGITAL INC",
+        "value": 32104494,
+        "shares": 2028720,
+        "prev_shares": null
+      },
+      {
+        "cusip": "45676K103",
+        "ticker": null,
+        "name": "INFLEQTION INC",
+        "value": 31963084,
+        "shares": 2372909,
+        "prev_shares": null
+      },
+      {
+        "cusip": "G2646Y104",
+        "ticker": null,
+        "name": "DAMORA THERAPEUTICS INC",
+        "value": 25705921,
+        "shares": 1207985,
+        "prev_shares": null
+      },
+      {
+        "cusip": "02155H200",
+        "ticker": null,
+        "name": "ALTIMMUNE INC",
+        "value": 19162000,
+        "shares": 6700000,
+        "prev_shares": null
+      },
+      {
+        "cusip": "04317A107",
+        "ticker": null,
+        "name": "ARTIVA BIOTHERAPEUTICS INC",
+        "value": 18541662,
+        "shares": 2604166,
+        "prev_shares": null
+      },
+      {
+        "cusip": "829401108",
+        "ticker": null,
+        "name": "SIONNA THERAPEUTICS INC",
+        "value": 16806652,
+        "shares": 3195181,
+        "prev_shares": null
+      },
+      {
+        "cusip": "89532M101",
+        "ticker": null,
+        "name": "TREVI THERAPEUTICS INC",
+        "value": 14773142,
+        "shares": 1031644,
+        "prev_shares": null
+      },
+      {
+        "cusip": "75120L209",
+        "ticker": null,
+        "name": "RALLYBIO CORP",
+        "value": 9018768,
+        "shares": 524347,
+        "prev_shares": null
+      },
+      {
+        "cusip": "713317105",
+        "ticker": null,
+        "name": "PEPGEN INC",
+        "value": 8427490,
+        "shares": 3482434,
+        "prev_shares": null
+      },
+      {
+        "cusip": "687604108",
+        "ticker": null,
+        "name": "ORUKA THERAPEUTICS INC",
+        "value": 4830820,
+        "shares": 58000,
+        "prev_shares": null
+      }
+    ],
+    "exit": [],
+    "add": [],
+    "reduce": []
+  },
+  "options_count": 0,
+  "generated_at": "2026-12-05T13:34:33+00:00"
+}

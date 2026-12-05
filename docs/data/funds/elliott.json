@@ -1,0 +1,313 @@
+{
+  "fund": "Elliott Investment Management",
+  "slug": "elliott",
+  "cik": "1791786",
+  "period": "2026-09-30",
+  "filed_at": "2026-11-16",
+  "form": "13F-HR",
+  "accession_number": "0001013594-26-001204",
+  "edgar_url": "https://www.sec.gov/Archives/edgar/data/1791786/000101359426001204/0001013594-26-001204-index.htm",
+  "value_unit": "USD",
+  "total_value": 16077868738,
+  "prev_period": null,
+  "top_holdings": [
+    {
+      "name": "PHILLIPS 66",
+      "cusip": "718546104",
+      "ticker": null,
+      "value": 4914972810,
+      "shares": 19251000,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "TRIPLE FLAG PRECIOUS METAL",
+      "cusip": "89679M104",
+      "ticker": null,
+      "value": 4105171693,
+      "shares": 133241535,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "SUNCOR ENERGY INC NEW",
+      "cusip": "867224107",
+      "ticker": null,
+      "value": 1999042980,
+      "shares": 29454000,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "HEWLETT PACKARD ENTERPRISE C",
+      "cusip": "42824C109",
+      "ticker": null,
+      "value": 1725030000,
+      "shares": 27000000,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "SOUTHWEST AIRLS CO",
+      "cusip": "844741108",
+      "ticker": null,
+      "value": 1012185120,
+      "shares": 24308000,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "PINTEREST INC",
+      "cusip": "72352L106",
+      "ticker": null,
+      "value": 528920000,
+      "shares": 28000000,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "UNITI GROUP LLC",
+      "cusip": "912932100",
+      "ticker": null,
+      "value": 494522395,
+      "shares": 59012219,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "ETSY INC",
+      "cusip": "29786A106",
+      "ticker": null,
+      "value": 357450000,
+      "shares": 5000000,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "NORWEGIAN CRUISE LINE HLDGS",
+      "cusip": "G66721104",
+      "ticker": null,
+      "value": 259276760,
+      "shares": 17686000,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "PEPSICO INC",
+      "cusip": "713448108",
+      "ticker": null,
+      "value": 161568000,
+      "shares": 1275000,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "EQUINIX INC",
+      "cusip": "29444U700",
+      "ticker": null,
+      "value": 151737000,
+      "shares": 150000,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "SEADRILL LTD",
+      "cusip": "G7997W102",
+      "ticker": null,
+      "value": 150357076,
+      "shares": 3365952,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "OR ROYALTIES INC.",
+      "cusip": "68390D106",
+      "ticker": null,
+      "value": 106831740,
+      "shares": 3111000,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "TRANSOCEAN LTD",
+      "cusip": "H8817H100",
+      "ticker": null,
+      "value": 81884610,
+      "shares": 15626834,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "HDFC BANK LTD",
+      "cusip": "40415F101",
+      "ticker": null,
+      "value": 20798808,
+      "shares": 931012,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "QUANTINUUM INC",
+      "cusip": "74768A104",
+      "ticker": null,
+      "value": 7209000,
+      "shares": 150000,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "PENSKE AUTOMOTIVE GRP INC",
+      "cusip": "70959W103",
+      "ticker": null,
+      "value": 910746,
+      "shares": 4546,
+      "share_type": "SH",
+      "put_call": null
+    }
+  ],
+  "changes": {
+    "new": [
+      {
+        "cusip": "718546104",
+        "ticker": null,
+        "name": "PHILLIPS 66",
+        "value": 4914972810,
+        "shares": 19251000,
+        "prev_shares": null
+      },
+      {
+        "cusip": "89679M104",
+        "ticker": null,
+        "name": "TRIPLE FLAG PRECIOUS METAL",
+        "value": 4105171693,
+        "shares": 133241535,
+        "prev_shares": null
+      },
+      {
+        "cusip": "867224107",
+        "ticker": null,
+        "name": "SUNCOR ENERGY INC NEW",
+        "value": 1999042980,
+        "shares": 29454000,
+        "prev_shares": null
+      },
+      {
+        "cusip": "42824C109",
+        "ticker": null,
+        "name": "HEWLETT PACKARD ENTERPRISE C",
+        "value": 1725030000,
+        "shares": 27000000,
+        "prev_shares": null
+      },
+      {
+        "cusip": "844741108",
+        "ticker": null,
+        "name": "SOUTHWEST AIRLS CO",
+        "value": 1012185120,
+        "shares": 24308000,
+        "prev_shares": null
+      },
+      {
+        "cusip": "72352L106",
+        "ticker": null,
+        "name": "PINTEREST INC",
+        "value": 528920000,
+        "shares": 28000000,
+        "prev_shares": null
+      },
+      {
+        "cusip": "912932100",
+        "ticker": null,
+        "name": "UNITI GROUP LLC",
+        "value": 494522395,
+        "shares": 59012219,
+        "prev_shares": null
+      },
+      {
+        "cusip": "29786A106",
+        "ticker": null,
+        "name": "ETSY INC",
+        "value": 357450000,
+        "shares": 5000000,
+        "prev_shares": null
+      },
+      {
+        "cusip": "G66721104",
+        "ticker": null,
+        "name": "NORWEGIAN CRUISE LINE HLDGS",
+        "value": 259276760,
+        "shares": 17686000,
+        "prev_shares": null
+      },
+      {
+        "cusip": "713448108",
+        "ticker": null,
+        "name": "PEPSICO INC",
+        "value": 161568000,
+        "shares": 1275000,
+        "prev_shares": null
+      },
+      {
+        "cusip": "29444U700",
+        "ticker": null,
+        "name": "EQUINIX INC",
+        "value": 151737000,
+        "shares": 150000,
+        "prev_shares": null
+      },
+      {
+        "cusip": "G7997W102",
+        "ticker": null,
+        "name": "SEADRILL LTD",
+        "value": 150357076,
+        "shares": 3365952,
+        "prev_shares": null
+      },
+      {
+        "cusip": "68390D106",
+        "ticker": null,
+        "name": "OR ROYALTIES INC.",
+        "value": 106831740,
+        "shares": 3111000,
+        "prev_shares": null
+      },
+      {
+        "cusip": "H8817H100",
+        "ticker": null,
+        "name": "TRANSOCEAN LTD",
+        "value": 81884610,
+        "shares": 15626834,
+        "prev_shares": null
+      },
+      {
+        "cusip": "40415F101",
+        "ticker": null,
+        "name": "HDFC BANK LTD",
+        "value": 20798808,
+        "shares": 931012,
+        "prev_shares": null
+      },
+      {
+        "cusip": "74768A104",
+        "ticker": null,
+        "name": "QUANTINUUM INC",
+        "value": 7209000,
+        "shares": 150000,
+        "prev_shares": null
+      },
+      {
+        "cusip": "70959W103",
+        "ticker": null,
+        "name": "PENSKE AUTOMOTIVE GRP INC",
+        "value": 910746,
+        "shares": 4546,
+        "prev_shares": null
+      }
+    ],
+    "exit": [],
+    "add": [],
+    "reduce": []
+  },
+  "options_count": 22,
+  "generated_at": "2026-12-05T13:34:12+00:00"
+}

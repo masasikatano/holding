@@ -1,0 +1,396 @@
+{
+  "fund": "Appaloosa Management",
+  "slug": "appaloosa",
+  "cik": "1656456",
+  "period": "2026-09-30",
+  "filed_at": "2026-11-16",
+  "form": "13F-HR",
+  "accession_number": "0001656456-26-000004",
+  "edgar_url": "https://www.sec.gov/Archives/edgar/data/1656456/000165645626000004/0001656456-26-000004-index.htm",
+  "value_unit": "USD",
+  "total_value": 7559628593,
+  "prev_period": null,
+  "top_holdings": [
+    {
+      "name": "MICRON TECHNOLOGY INC",
+      "cusip": "595112103",
+      "ticker": null,
+      "value": 1331387500,
+      "shares": 1250000,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "AMAZON COM INC",
+      "cusip": "023135106",
+      "ticker": null,
+      "value": 1114946250,
+      "shares": 4475000,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "TAIWAN SEMICONDUCTOR MANUFAC",
+      "cusip": "874039100",
+      "ticker": null,
+      "value": 718499250,
+      "shares": 1575000,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "SPACE EXPLORATION TECHN CORP",
+      "cusip": "84615Q103",
+      "ticker": null,
+      "value": 556547062,
+      "shares": 3883329,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "UBER TECHNOLOGIES INC",
+      "cusip": "90353T100",
+      "ticker": null,
+      "value": 501150650,
+      "shares": 7315000,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "NVIDIA CORPORATION",
+      "cusip": "67066G104",
+      "ticker": null,
+      "value": 456760000,
+      "shares": 2000000,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "ISHARES INC",
+      "cusip": "464286772",
+      "ticker": null,
+      "value": 384961914,
+      "shares": 2106149,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "META PLATFORMS INC",
+      "cusip": "30303M102",
+      "ticker": null,
+      "value": 380719500,
+      "shares": 525000,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "ALPHABET INC",
+      "cusip": "02079K107",
+      "ticker": null,
+      "value": 340740000,
+      "shares": 1000000,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "VISTRA CORP",
+      "cusip": "92840M102",
+      "ticker": null,
+      "value": 292647881,
+      "shares": 2115272,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "LAM RESEARCH CORP",
+      "cusip": "512807306",
+      "ticker": null,
+      "value": 205318750,
+      "shares": 625000,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "ALIBABA GROUP HLDG LTD",
+      "cusip": "01609W102",
+      "ticker": null,
+      "value": 198949000,
+      "shares": 1850000,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "ORACLE CORP",
+      "cusip": "68389X105",
+      "ticker": null,
+      "value": 172164864,
+      "shares": 1253932,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "BOEING CO",
+      "cusip": "097023105",
+      "ticker": null,
+      "value": 141398000,
+      "shares": 760000,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "NRG ENERGY INC",
+      "cusip": "629377508",
+      "ticker": null,
+      "value": 136301250,
+      "shares": 1425000,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "ASML HLDG NV",
+      "cusip": "N07059210",
+      "ticker": null,
+      "value": 117758550,
+      "shares": 65000,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "APPLIED MATLS INC",
+      "cusip": "038222105",
+      "ticker": null,
+      "value": 115060500,
+      "shares": 225000,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "COREWEAVE INC",
+      "cusip": "21873S108",
+      "ticker": null,
+      "value": 105850800,
+      "shares": 1215000,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "BAIDU INC",
+      "cusip": "056752108",
+      "ticker": null,
+      "value": 95557000,
+      "shares": 1100000,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "MODINE MFG CO",
+      "cusip": "607828100",
+      "ticker": null,
+      "value": 52969925,
+      "shares": 282959,
+      "share_type": "SH",
+      "put_call": null
+    }
+  ],
+  "changes": {
+    "new": [
+      {
+        "cusip": "595112103",
+        "ticker": null,
+        "name": "MICRON TECHNOLOGY INC",
+        "value": 1331387500,
+        "shares": 1250000,
+        "prev_shares": null
+      },
+      {
+        "cusip": "023135106",
+        "ticker": null,
+        "name": "AMAZON COM INC",
+        "value": 1114946250,
+        "shares": 4475000,
+        "prev_shares": null
+      },
+      {
+        "cusip": "874039100",
+        "ticker": null,
+        "name": "TAIWAN SEMICONDUCTOR MANUFAC",
+        "value": 718499250,
+        "shares": 1575000,
+        "prev_shares": null
+      },
+      {
+        "cusip": "84615Q103",
+        "ticker": null,
+        "name": "SPACE EXPLORATION TECHN CORP",
+        "value": 556547062,
+        "shares": 3883329,
+        "prev_shares": null
+      },
+      {
+        "cusip": "90353T100",
+        "ticker": null,
+        "name": "UBER TECHNOLOGIES INC",
+        "value": 501150650,
+        "shares": 7315000,
+        "prev_shares": null
+      },
+      {
+        "cusip": "67066G104",
+        "ticker": null,
+        "name": "NVIDIA CORPORATION",
+        "value": 456760000,
+        "shares": 2000000,
+        "prev_shares": null
+      },
+      {
+        "cusip": "464286772",
+        "ticker": null,
+        "name": "ISHARES INC",
+        "value": 384961914,
+        "shares": 2106149,
+        "prev_shares": null
+      },
+      {
+        "cusip": "30303M102",
+        "ticker": null,
+        "name": "META PLATFORMS INC",
+        "value": 380719500,
+        "shares": 525000,
+        "prev_shares": null
+      },
+      {
+        "cusip": "02079K107",
+        "ticker": null,
+        "name": "ALPHABET INC",
+        "value": 340740000,
+        "shares": 1000000,
+        "prev_shares": null
+      },
+      {
+        "cusip": "92840M102",
+        "ticker": null,
+        "name": "VISTRA CORP",
+        "value": 292647881,
+        "shares": 2115272,
+        "prev_shares": null
+      },
+      {
+        "cusip": "512807306",
+        "ticker": null,
+        "name": "LAM RESEARCH CORP",
+        "value": 205318750,
+        "shares": 625000,
+        "prev_shares": null
+      },
+      {
+        "cusip": "01609W102",
+        "ticker": null,
+        "name": "ALIBABA GROUP HLDG LTD",
+        "value": 198949000,
+        "shares": 1850000,
+        "prev_shares": null
+      },
+      {
+        "cusip": "68389X105",
+        "ticker": null,
+        "name": "ORACLE CORP",
+        "value": 172164864,
+        "shares": 1253932,
+        "prev_shares": null
+      },
+      {
+        "cusip": "097023105",
+        "ticker": null,
+        "name": "BOEING CO",
+        "value": 141398000,
+        "shares": 760000,
+        "prev_shares": null
+      },
+      {
+        "cusip": "629377508",
+        "ticker": null,
+        "name": "NRG ENERGY INC",
+        "value": 136301250,
+        "shares": 1425000,
+        "prev_shares": null
+      },
+      {
+        "cusip": "N07059210",
+        "ticker": null,
+        "name": "ASML HLDG NV",
+        "value": 117758550,
+        "shares": 65000,
+        "prev_shares": null
+      },
+      {
+        "cusip": "038222105",
+        "ticker": null,
+        "name": "APPLIED MATLS INC",
+        "value": 115060500,
+        "shares": 225000,
+        "prev_shares": null
+      },
+      {
+        "cusip": "21873S108",
+        "ticker": null,
+        "name": "COREWEAVE INC",
+        "value": 105850800,
+        "shares": 1215000,
+        "prev_shares": null
+      },
+      {
+        "cusip": "056752108",
+        "ticker": null,
+        "name": "BAIDU INC",
+        "value": 95557000,
+        "shares": 1100000,
+        "prev_shares": null
+      },
+      {
+        "cusip": "607828100",
+        "ticker": null,
+        "name": "MODINE MFG CO",
+        "value": 52969925,
+        "shares": 282959,
+        "prev_shares": null
+      },
+      {
+        "cusip": "02376R102",
+        "ticker": null,
+        "name": "AMERICAN AIRLINES GROUP INC",
+        "value": 52523176,
+        "shares": 3928435,
+        "prev_shares": null
+      },
+      {
+        "cusip": "69331C108",
+        "ticker": null,
+        "name": "PG&E CORP",
+        "value": 30931250,
+        "shares": 2525000,
+        "prev_shares": null
+      },
+      {
+        "cusip": "29273V100",
+        "ticker": null,
+        "name": "ENERGY TRANSFER L P",
+        "value": 29601957,
+        "shares": 1497317,
+        "prev_shares": null
+      },
+      {
+        "cusip": "55336V100",
+        "ticker": null,
+        "name": "MPLX LP",
+        "value": 26883564,
+        "shares": 477336,
+        "prev_shares": null
+      }
+    ],
+    "exit": [],
+    "add": [],
+    "reduce": []
+  },
+  "options_count": 0,
+  "generated_at": "2026-12-05T13:34:42+00:00"
+}

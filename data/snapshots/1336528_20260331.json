@@ -1,0 +1,115 @@
+{
+  "fund": "Pershing Square Capital Management",
+  "slug": "pershing-square",
+  "cik": "1336528",
+  "period": "2026-03-31",
+  "filed_at": "2026-05-15",
+  "form": "13F-HR",
+  "accession_number": "0001172661-26-002336",
+  "edgar_url": "https://www.sec.gov/Archives/edgar/data/1336528/000117266126002336/0001172661-26-002336-index.htm",
+  "value_unit": "USD",
+  "total_value": 13714299861,
+  "holdings": {
+    "02079K305": {
+      "name": "ALPHABET INC",
+      "cusip": "02079K305",
+      "ticker": null,
+      "value": 9310043,
+      "shares": 32376,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "02079K107": {
+      "name": "ALPHABET INC",
+      "cusip": "02079K107",
+      "ticker": null,
+      "value": 89421720,
+      "shares": 311726,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "023135106": {
+      "name": "AMAZON COM INC",
+      "cusip": "023135106",
+      "ticker": null,
+      "value": 2385104083,
+      "shares": 11451981,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "11271J107": {
+      "name": "BROOKFIELD CORP",
+      "cusip": "11271J107",
+      "ticker": null,
+      "value": 2415946008,
+      "shares": 59697208,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "42806J700": {
+      "name": "HERTZ GLOBAL HLDGS INC",
+      "cusip": "42806J700",
+      "ticker": null,
+      "value": 70261595,
+      "shares": 15241127,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "44267T102": {
+      "name": "HOWARD HUGHES HOLDINGS INC",
+      "cusip": "44267T102",
+      "ticker": null,
+      "value": 1192581569,
+      "shares": 18852064,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "30303M102": {
+      "name": "META PLATFORMS INC",
+      "cusip": "30303M102",
+      "ticker": null,
+      "value": 1522358404,
+      "shares": 2660861,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "594918104": {
+      "name": "MICROSOFT CORP",
+      "cusip": "594918104",
+      "ticker": null,
+      "value": 2092970053,
+      "shares": 5654078,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "76131D103": {
+      "name": "RESTAURANT BRANDS INTL INC",
+      "cusip": "76131D103",
+      "ticker": null,
+      "value": 1673501194,
+      "shares": 22645483,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "812215200": {
+      "name": "SEAPORT ENTMT GROUP INC",
+      "cusip": "812215200",
+      "ticker": null,
+      "value": 107910794,
+      "shares": 5023780,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "90353T100": {
+      "name": "UBER TECHNOLOGIES INC",
+      "cusip": "90353T100",
+      "ticker": null,
+      "value": 2154934398,
+      "shares": 29958771,
+      "share_type": "SH",
+      "put_call": null
+    }
+  },
+  "options": [],
+  "generated_at": "2026-12-05T13:34:15+00:00"
+}

@@ -1,0 +1,602 @@
+{
+  "fund": "Duquesne Family Office",
+  "slug": "duquesne",
+  "cik": "1536411",
+  "period": "2026-09-30",
+  "filed_at": "2026-11-16",
+  "form": "13F-HR",
+  "accession_number": "0001536411-26-000011",
+  "edgar_url": "https://www.sec.gov/Archives/edgar/data/1536411/000153641126000011/0001536411-26-000011-index.htm",
+  "value_unit": "USD",
+  "total_value": 4148873,
+  "holdings": {
+    "000899104": {
+      "name": "Adma Biologics Inc",
+      "cusip": "000899104",
+      "ticker": null,
+      "value": 22194,
+      "shares": 2212810,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "008474108": {
+      "name": "Agnico Eagle Mines Ltd",
+      "cusip": "008474108",
+      "ticker": null,
+      "value": 42345,
+      "shares": 231050,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "023135106": {
+      "name": "Amazon Com Inc",
+      "cusip": "023135106",
+      "ticker": null,
+      "value": 192493,
+      "shares": 772600,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "03831W108": {
+      "name": "Applovin Corp",
+      "cusip": "03831W108",
+      "ticker": null,
+      "value": 31790,
+      "shares": 109460,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "051774107": {
+      "name": "Aurora Innovation Inc",
+      "cusip": "051774107",
+      "ticker": null,
+      "value": 3511,
+      "shares": 633700,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "06849F108": {
+      "name": "Barrick Mng Corp",
+      "cusip": "06849F108",
+      "ticker": null,
+      "value": 42891,
+      "shares": 1054600,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "G0896C103": {
+      "name": "Bbb Foods Inc",
+      "cusip": "G0896C103",
+      "ticker": null,
+      "value": 86720,
+      "shares": 1647408,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "07373V105": {
+      "name": "Beam Therapeutics Inc",
+      "cusip": "07373V105",
+      "ticker": null,
+      "value": 17108,
+      "shares": 699700,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "07782B104": {
+      "name": "Belite Bio Inc Sponsored",
+      "cusip": "07782B104",
+      "ticker": null,
+      "value": 18018,
+      "shares": 106100,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "G11448100": {
+      "name": "Bitdeer Technologies Group",
+      "cusip": "G11448100",
+      "ticker": null,
+      "value": 39668,
+      "shares": 3781493,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "149568107": {
+      "name": "Cavco Inds Inc Del",
+      "cusip": "149568107",
+      "ticker": null,
+      "value": 31722,
+      "shares": 56620,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "12514G108": {
+      "name": "Cdw Corp",
+      "cusip": "12514G108",
+      "ticker": null,
+      "value": 73788,
+      "shares": 575750,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "830830105": {
+      "name": "Champion Homes Inc",
+      "cusip": "830830105",
+      "ticker": null,
+      "value": 31812,
+      "shares": 371200,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "19240Q201": {
+      "name": "Cogent Biosciences Inc",
+      "cusip": "19240Q201",
+      "ticker": null,
+      "value": 7080,
+      "shares": 221112,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "22266T109": {
+      "name": "Coupang Inc",
+      "cusip": "22266T109",
+      "ticker": null,
+      "value": 36998,
+      "shares": 2667485,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "G25508105": {
+      "name": "Crh Plc",
+      "cusip": "G25508105",
+      "ticker": null,
+      "value": 13195,
+      "shares": 159355,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "234264109": {
+      "name": "Daktronics Inc",
+      "cusip": "234264109",
+      "ticker": null,
+      "value": 31198,
+      "shares": 1794035,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "23306J309": {
+      "name": "Dbv Technologies S A",
+      "cusip": "23306J309",
+      "ticker": null,
+      "value": 2035,
+      "shares": 173028,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "532457108": {
+      "name": "Eli Lilly & Co",
+      "cusip": "532457108",
+      "ticker": null,
+      "value": 4397,
+      "shares": 3800,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "343412102": {
+      "name": "Fluor Corp",
+      "cusip": "343412102",
+      "ticker": null,
+      "value": 34617,
+      "shares": 723000,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "35137L105": {
+      "name": "Fox Corp",
+      "cusip": "35137L105",
+      "ticker": null,
+      "value": 190835,
+      "shares": 3046050,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "35137L204": {
+      "name": "Fox Corp",
+      "cusip": "35137L204",
+      "ticker": null,
+      "value": 35615,
+      "shares": 632600,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "444859102": {
+      "name": "Humana Inc",
+      "cusip": "444859102",
+      "ticker": null,
+      "value": 24886,
+      "shares": 65220,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "44916Y106": {
+      "name": "Hyperliquid Strategies Inc",
+      "cusip": "44916Y106",
+      "ticker": null,
+      "value": 36092,
+      "shares": 2941500,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "45765U103": {
+      "name": "Insight Enterprises Inc",
+      "cusip": "45765U103",
+      "ticker": null,
+      "value": 10489,
+      "shares": 67100,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "457669307": {
+      "name": "Insmed Inc",
+      "cusip": "457669307",
+      "ticker": null,
+      "value": 124715,
+      "shares": 1092650,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "46137V357": {
+      "name": "Invesco Exchange Traded Fd T",
+      "cusip": "46137V357",
+      "ticker": null,
+      "value": 15477,
+      "shares": 74400,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "464286400": {
+      "name": "Ishares Inc",
+      "cusip": "464286400",
+      "ticker": null,
+      "value": 125814,
+      "shares": 3377570,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "N4732M103": {
+      "name": "Jbs N.V.",
+      "cusip": "N4732M103",
+      "ticker": null,
+      "value": 15876,
+      "shares": 1406200,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "23255M303": {
+      "name": "Korsana Biosciences Inc",
+      "cusip": "23255M303",
+      "ticker": null,
+      "value": 8914,
+      "shares": 278561,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "55306N104": {
+      "name": "Mks Inc.",
+      "cusip": "55306N104",
+      "ticker": null,
+      "value": 8470,
+      "shares": 31920,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "61559X104": {
+      "name": "Moonlake Immunotherapeutics",
+      "cusip": "61559X104",
+      "ticker": null,
+      "value": 5780,
+      "shares": 494000,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "632307104": {
+      "name": "Natera Inc",
+      "cusip": "632307104",
+      "ticker": null,
+      "value": 1306335,
+      "shares": 3160666,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "N62509109": {
+      "name": "Newamsterdam Pharma Company",
+      "cusip": "N62509109",
+      "ticker": null,
+      "value": 81646,
+      "shares": 3357146,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "651639106": {
+      "name": "Newmont Corp",
+      "cusip": "651639106",
+      "ticker": null,
+      "value": 43875,
+      "shares": 380400,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "67080N101": {
+      "name": "Nuvation Bio Inc",
+      "cusip": "67080N101",
+      "ticker": null,
+      "value": 12711,
+      "shares": 2269900,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "68062P106": {
+      "name": "Olema Pharmaceuticals Inc",
+      "cusip": "68062P106",
+      "ticker": null,
+      "value": 8526,
+      "shares": 986827,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "69608A108": {
+      "name": "Palantir Technologies Inc",
+      "cusip": "69608A108",
+      "ticker": null,
+      "value": 14983,
+      "shares": 80100,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "697435105": {
+      "name": "Palo Alto Networks Inc",
+      "cusip": "697435105",
+      "ticker": null,
+      "value": 11919,
+      "shares": 30000,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "74623V103": {
+      "name": "Purecycle Technologies Inc",
+      "cusip": "74623V103",
+      "ticker": null,
+      "value": 11825,
+      "shares": 2681415,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "75943R102": {
+      "name": "Relay Therapeutics Inc",
+      "cusip": "75943R102",
+      "ticker": null,
+      "value": 15389,
+      "shares": 852600,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "759916109": {
+      "name": "Repligen Corp",
+      "cusip": "759916109",
+      "ticker": null,
+      "value": 14879,
+      "shares": 77400,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "76155X100": {
+      "name": "Revolution Medicines Inc",
+      "cusip": "76155X100",
+      "ticker": null,
+      "value": 89552,
+      "shares": 436287,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "76243J105": {
+      "name": "Rhythm Pharmaceuticals Inc",
+      "cusip": "76243J105",
+      "ticker": null,
+      "value": 25699,
+      "shares": 269900,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "767292105": {
+      "name": "Riot Platforms Inc",
+      "cusip": "767292105",
+      "ticker": null,
+      "value": 18248,
+      "shares": 905600,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "77311W101": {
+      "name": "Rocket Cos Inc",
+      "cusip": "77311W101",
+      "ticker": null,
+      "value": 7507,
+      "shares": 652220,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "77543R102": {
+      "name": "Roku Inc",
+      "cusip": "77543R102",
+      "ticker": null,
+      "value": 28028,
+      "shares": 184055,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "81141R100": {
+      "name": "Sea Ltd",
+      "cusip": "81141R100",
+      "ticker": null,
+      "value": 155072,
+      "shares": 1592765,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "G7997R103": {
+      "name": "Seagate Technology Hldngs Pl",
+      "cusip": "G7997R103",
+      "ticker": null,
+      "value": 315247,
+      "shares": 341790,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "83056P715": {
+      "name": "Skeena Res Ltd New",
+      "cusip": "83056P715",
+      "ticker": null,
+      "value": 8925,
+      "shares": 300200,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "88023U101": {
+      "name": "Somnigroup International Inc",
+      "cusip": "88023U101",
+      "ticker": null,
+      "value": 61712,
+      "shares": 993600,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "84615Q103": {
+      "name": "Space Exploration Techn Corp",
+      "cusip": "84615Q103",
+      "ticker": null,
+      "value": 30493,
+      "shares": 202125,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "861012102": {
+      "name": "Stmicroelectronics N V",
+      "cusip": "861012102",
+      "ticker": null,
+      "value": 86197,
+      "shares": 1615380,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "874039100": {
+      "name": "Taiwan Semiconductor Manufac",
+      "cusip": "874039100",
+      "ticker": null,
+      "value": 14917,
+      "shares": 32700,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "87162W100": {
+      "name": "Td Synnex Corporation",
+      "cusip": "87162W100",
+      "ticker": null,
+      "value": 14512,
+      "shares": 56500,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "87305R109": {
+      "name": "Ttm Technologies Inc",
+      "cusip": "87305R109",
+      "ticker": null,
+      "value": 27210,
+      "shares": 221505,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "91332U101": {
+      "name": "Unity Software Inc",
+      "cusip": "91332U101",
+      "ticker": null,
+      "value": 161935,
+      "shares": 3956385,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "94352A104": {
+      "name": "Wave Life Sciences Inc",
+      "cusip": "94352A104",
+      "ticker": null,
+      "value": 640,
+      "shares": 173000,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "958102105": {
+      "name": "Western Digital Corp",
+      "cusip": "958102105",
+      "ticker": null,
+      "value": 36793,
+      "shares": 80960,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "984245100": {
+      "name": "Ypf Sociedad Anonima",
+      "cusip": "984245100",
+      "ticker": null,
+      "value": 177555,
+      "shares": 3541897,
+      "share_type": "SH",
+      "put_call": null
+    }
+  },
+  "options": [
+    {
+      "name": "Amazon Com Inc",
+      "cusip": "023135106",
+      "ticker": null,
+      "value": 114435,
+      "shares": 459300,
+      "share_type": "SH",
+      "put_call": "Call"
+    },
+    {
+      "name": "Cdw Corp",
+      "cusip": "12514G108",
+      "ticker": null,
+      "value": 32040,
+      "shares": 250000,
+      "share_type": "SH",
+      "put_call": "Call"
+    },
+    {
+      "name": "Insmed Inc",
+      "cusip": "457669307",
+      "ticker": null,
+      "value": 62777,
+      "shares": 550000,
+      "share_type": "SH",
+      "put_call": "Call"
+    },
+    {
+      "name": "Seagate Technology Hldngs Pl",
+      "cusip": "G7997R103",
+      "ticker": null,
+      "value": 90389,
+      "shares": 98000,
+      "share_type": "SH",
+      "put_call": "Call"
+    },
+    {
+      "name": "Tesla Inc",
+      "cusip": "88160R101",
+      "ticker": null,
+      "value": 22353,
+      "shares": 63000,
+      "share_type": "SH",
+      "put_call": "Call"
+    }
+  ],
+  "generated_at": "2026-12-05T13:34:39+00:00"
+}

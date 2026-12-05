@@ -1,0 +1,372 @@
+{
+  "fund": "Starboard Value",
+  "slug": "starboard-value",
+  "cik": "1517137",
+  "period": "2026-09-30",
+  "filed_at": "2026-11-16",
+  "form": "13F-HR",
+  "accession_number": "0000921895-26-003166",
+  "edgar_url": "https://www.sec.gov/Archives/edgar/data/1517137/000092189526003166/0000921895-26-003166-index.htm",
+  "value_unit": "USD",
+  "total_value": 4670279299,
+  "prev_period": null,
+  "top_holdings": [
+    {
+      "name": "ISHARES TR",
+      "cusip": "464287507",
+      "ticker": null,
+      "value": 877883607,
+      "shares": 12201301,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "QORVO INC",
+      "cusip": "74736K101",
+      "ticker": null,
+      "value": 642407496,
+      "shares": 5611526,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "KENVUE INC",
+      "cusip": "49177J102",
+      "ticker": null,
+      "value": 482252781,
+      "shares": 27307632,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "DYNATRACE INC",
+      "cusip": "268150109",
+      "ticker": null,
+      "value": 370932038,
+      "shares": 6424178,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "BILL HOLDINGS INC",
+      "cusip": "090043100",
+      "ticker": null,
+      "value": 298875320,
+      "shares": 7025748,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "ALGONQUIN POWER & UTILITIES",
+      "cusip": "015857105",
+      "ticker": null,
+      "value": 287662783,
+      "shares": 57189420,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "ACACIA RESH CORP",
+      "cusip": "003881307",
+      "ticker": null,
+      "value": 263442694,
+      "shares": 61123595,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "FLOWSERVE CORP",
+      "cusip": "34354P105",
+      "ticker": null,
+      "value": 249532310,
+      "shares": 3412641,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "MATCH GROUP INC NEW",
+      "cusip": "57667L107",
+      "ticker": null,
+      "value": 229332143,
+      "shares": 5711884,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "RIOT PLATFORMS INC",
+      "cusip": "767292105",
+      "ticker": null,
+      "value": 211600248,
+      "shares": 10501253,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "CARMAX INC",
+      "cusip": "143130102",
+      "ticker": null,
+      "value": 159789461,
+      "shares": 2899464,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "LAMB WESTON HLDGS INC",
+      "cusip": "513272104",
+      "ticker": null,
+      "value": 146381720,
+      "shares": 3511195,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "KNIFE RIVER CORP",
+      "cusip": "498894104",
+      "ticker": null,
+      "value": 125800673,
+      "shares": 2495055,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "SHAKE SHACK INC",
+      "cusip": "819047101",
+      "ticker": null,
+      "value": 103858377,
+      "shares": 1769911,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "NEWS CORP NEW",
+      "cusip": "65249B208",
+      "ticker": null,
+      "value": 75288276,
+      "shares": 2373527,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "FLUOR CORP",
+      "cusip": "343412102",
+      "ticker": null,
+      "value": 67595595,
+      "shares": 1411771,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "TRIPADVISOR INC",
+      "cusip": "896945201",
+      "ticker": null,
+      "value": 42661857,
+      "shares": 5096996,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "BLOOMIN BRANDS INC",
+      "cusip": "094235108",
+      "ticker": null,
+      "value": 30109455,
+      "shares": 3885091,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "BITCOIN INFRASTRUCTURE ACQUI",
+      "cusip": "G1143H101",
+      "ticker": null,
+      "value": 3036000,
+      "shares": 300000,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "NEWS CORP NEW",
+      "cusip": "65249B109",
+      "ticker": null,
+      "value": 1791255,
+      "shares": 62522,
+      "share_type": "SH",
+      "put_call": null
+    }
+  ],
+  "changes": {
+    "new": [
+      {
+        "cusip": "464287507",
+        "ticker": null,
+        "name": "ISHARES TR",
+        "value": 877883607,
+        "shares": 12201301,
+        "prev_shares": null
+      },
+      {
+        "cusip": "74736K101",
+        "ticker": null,
+        "name": "QORVO INC",
+        "value": 642407496,
+        "shares": 5611526,
+        "prev_shares": null
+      },
+      {
+        "cusip": "49177J102",
+        "ticker": null,
+        "name": "KENVUE INC",
+        "value": 482252781,
+        "shares": 27307632,
+        "prev_shares": null
+      },
+      {
+        "cusip": "268150109",
+        "ticker": null,
+        "name": "DYNATRACE INC",
+        "value": 370932038,
+        "shares": 6424178,
+        "prev_shares": null
+      },
+      {
+        "cusip": "090043100",
+        "ticker": null,
+        "name": "BILL HOLDINGS INC",
+        "value": 298875320,
+        "shares": 7025748,
+        "prev_shares": null
+      },
+      {
+        "cusip": "015857105",
+        "ticker": null,
+        "name": "ALGONQUIN POWER & UTILITIES",
+        "value": 287662783,
+        "shares": 57189420,
+        "prev_shares": null
+      },
+      {
+        "cusip": "003881307",
+        "ticker": null,
+        "name": "ACACIA RESH CORP",
+        "value": 263442694,
+        "shares": 61123595,
+        "prev_shares": null
+      },
+      {
+        "cusip": "34354P105",
+        "ticker": null,
+        "name": "FLOWSERVE CORP",
+        "value": 249532310,
+        "shares": 3412641,
+        "prev_shares": null
+      },
+      {
+        "cusip": "57667L107",
+        "ticker": null,
+        "name": "MATCH GROUP INC NEW",
+        "value": 229332143,
+        "shares": 5711884,
+        "prev_shares": null
+      },
+      {
+        "cusip": "767292105",
+        "ticker": null,
+        "name": "RIOT PLATFORMS INC",
+        "value": 211600248,
+        "shares": 10501253,
+        "prev_shares": null
+      },
+      {
+        "cusip": "143130102",
+        "ticker": null,
+        "name": "CARMAX INC",
+        "value": 159789461,
+        "shares": 2899464,
+        "prev_shares": null
+      },
+      {
+        "cusip": "513272104",
+        "ticker": null,
+        "name": "LAMB WESTON HLDGS INC",
+        "value": 146381720,
+        "shares": 3511195,
+        "prev_shares": null
+      },
+      {
+        "cusip": "498894104",
+        "ticker": null,
+        "name": "KNIFE RIVER CORP",
+        "value": 125800673,
+        "shares": 2495055,
+        "prev_shares": null
+      },
+      {
+        "cusip": "819047101",
+        "ticker": null,
+        "name": "SHAKE SHACK INC",
+        "value": 103858377,
+        "shares": 1769911,
+        "prev_shares": null
+      },
+      {
+        "cusip": "65249B208",
+        "ticker": null,
+        "name": "NEWS CORP NEW",
+        "value": 75288276,
+        "shares": 2373527,
+        "prev_shares": null
+      },
+      {
+        "cusip": "343412102",
+        "ticker": null,
+        "name": "FLUOR CORP",
+        "value": 67595595,
+        "shares": 1411771,
+        "prev_shares": null
+      },
+      {
+        "cusip": "896945201",
+        "ticker": null,
+        "name": "TRIPADVISOR INC",
+        "value": 42661857,
+        "shares": 5096996,
+        "prev_shares": null
+      },
+      {
+        "cusip": "094235108",
+        "ticker": null,
+        "name": "BLOOMIN BRANDS INC",
+        "value": 30109455,
+        "shares": 3885091,
+        "prev_shares": null
+      },
+      {
+        "cusip": "G1143H101",
+        "ticker": null,
+        "name": "BITCOIN INFRASTRUCTURE ACQUI",
+        "value": 3036000,
+        "shares": 300000,
+        "prev_shares": null
+      },
+      {
+        "cusip": "65249B109",
+        "ticker": null,
+        "name": "NEWS CORP NEW",
+        "value": 1791255,
+        "shares": 62522,
+        "prev_shares": null
+      },
+      {
+        "cusip": "G1143H119",
+        "ticker": null,
+        "name": "BITCOIN INFRASTRUCTURE ACQUI",
+        "value": 45210,
+        "shares": 149999,
+        "prev_shares": null
+      }
+    ],
+    "exit": [],
+    "add": [],
+    "reduce": []
+  },
+  "options_count": 1,
+  "generated_at": "2026-12-05T13:34:18+00:00"
+}

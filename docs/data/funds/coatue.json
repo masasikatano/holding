@@ -1,0 +1,788 @@
+{
+  "fund": "Coatue Management",
+  "slug": "coatue",
+  "cik": "1135730",
+  "period": "2026-09-30",
+  "filed_at": "2026-11-16",
+  "form": "13F-HR",
+  "accession_number": "0000919574-26-007862",
+  "edgar_url": "https://www.sec.gov/Archives/edgar/data/1135730/000091957426007862/0000919574-26-007862-index.htm",
+  "value_unit": "USD",
+  "total_value": 54495247703,
+  "prev_period": null,
+  "top_holdings": [
+    {
+      "name": "TAIWAN SEMICONDUCTOR MANUFAC",
+      "cusip": "874039100",
+      "ticker": null,
+      "value": 4305233363,
+      "shares": 9437369,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "MICRON TECHNOLOGY INC",
+      "cusip": "595112103",
+      "ticker": null,
+      "value": 3488055247,
+      "shares": 3274831,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "MICROSOFT CORP",
+      "cusip": "594918104",
+      "ticker": null,
+      "value": 3312369235,
+      "shares": 6458119,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "META PLATFORMS INC",
+      "cusip": "30303M102",
+      "ticker": null,
+      "value": 3273811333,
+      "shares": 4514481,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "LAM RESEARCH CORP",
+      "cusip": "512807306",
+      "ticker": null,
+      "value": 3260800115,
+      "shares": 9926030,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "SPACE EXPLORATION TECHN CORP",
+      "cusip": "84615Q103",
+      "ticker": null,
+      "value": 2935184357,
+      "shares": 19456346,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "AMAZON COM INC",
+      "cusip": "023135106",
+      "ticker": null,
+      "value": 2894632923,
+      "shares": 11618033,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "BROADCOM INC",
+      "cusip": "11135F101",
+      "ticker": null,
+      "value": 2341190574,
+      "shares": 6666450,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "GE VERNOVA INC",
+      "cusip": "36828A101",
+      "ticker": null,
+      "value": 2339796521,
+      "shares": 2461674,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "APPLIED MATLS INC",
+      "cusip": "038222105",
+      "ticker": null,
+      "value": 2309414581,
+      "shares": 4516044,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "INTEL CORP",
+      "cusip": "458140100",
+      "ticker": null,
+      "value": 1881864606,
+      "shares": 15652205,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "SALESFORCE INC",
+      "cusip": "79466L302",
+      "ticker": null,
+      "value": 1844015745,
+      "shares": 8032477,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "SK HYNIX INC",
+      "cusip": "78392B206",
+      "ticker": null,
+      "value": 1749208071,
+      "shares": 9498822,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "EATON CORP PLC",
+      "cusip": "G29183103",
+      "ticker": null,
+      "value": 1610284082,
+      "shares": 3747374,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "EQUINIX INC",
+      "cusip": "29444U700",
+      "ticker": null,
+      "value": 1509197446,
+      "shares": 1491921,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "ALPHABET INC",
+      "cusip": "02079K305",
+      "ticker": null,
+      "value": 1475303903,
+      "shares": 4287677,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "NVIDIA CORPORATION",
+      "cusip": "67066G104",
+      "ticker": null,
+      "value": 1427854597,
+      "shares": 6252100,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "CONSTELLATION ENERGY CORP",
+      "cusip": "21037T109",
+      "ticker": null,
+      "value": 1176741299,
+      "shares": 4632475,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "SHOPIFY INC",
+      "cusip": "82509L107",
+      "ticker": null,
+      "value": 1156201967,
+      "shares": 7796372,
+      "share_type": "SH",
+      "put_call": null
+    },
+    {
+      "name": "NATERA INC",
+      "cusip": "632307104",
+      "ticker": null,
+      "value": 1004058944,
+      "shares": 2429312,
+      "share_type": "SH",
+      "put_call": null
+    }
+  ],
+  "changes": {
+    "new": [
+      {
+        "cusip": "874039100",
+        "ticker": null,
+        "name": "TAIWAN SEMICONDUCTOR MANUFAC",
+        "value": 4305233363,
+        "shares": 9437369,
+        "prev_shares": null
+      },
+      {
+        "cusip": "595112103",
+        "ticker": null,
+        "name": "MICRON TECHNOLOGY INC",
+        "value": 3488055247,
+        "shares": 3274831,
+        "prev_shares": null
+      },
+      {
+        "cusip": "594918104",
+        "ticker": null,
+        "name": "MICROSOFT CORP",
+        "value": 3312369235,
+        "shares": 6458119,
+        "prev_shares": null
+      },
+      {
+        "cusip": "30303M102",
+        "ticker": null,
+        "name": "META PLATFORMS INC",
+        "value": 3273811333,
+        "shares": 4514481,
+        "prev_shares": null
+      },
+      {
+        "cusip": "512807306",
+        "ticker": null,
+        "name": "LAM RESEARCH CORP",
+        "value": 3260800115,
+        "shares": 9926030,
+        "prev_shares": null
+      },
+      {
+        "cusip": "84615Q103",
+        "ticker": null,
+        "name": "SPACE EXPLORATION TECHN CORP",
+        "value": 2935184357,
+        "shares": 19456346,
+        "prev_shares": null
+      },
+      {
+        "cusip": "023135106",
+        "ticker": null,
+        "name": "AMAZON COM INC",
+        "value": 2894632923,
+        "shares": 11618033,
+        "prev_shares": null
+      },
+      {
+        "cusip": "11135F101",
+        "ticker": null,
+        "name": "BROADCOM INC",
+        "value": 2341190574,
+        "shares": 6666450,
+        "prev_shares": null
+      },
+      {
+        "cusip": "36828A101",
+        "ticker": null,
+        "name": "GE VERNOVA INC",
+        "value": 2339796521,
+        "shares": 2461674,
+        "prev_shares": null
+      },
+      {
+        "cusip": "038222105",
+        "ticker": null,
+        "name": "APPLIED MATLS INC",
+        "value": 2309414581,
+        "shares": 4516044,
+        "prev_shares": null
+      },
+      {
+        "cusip": "458140100",
+        "ticker": null,
+        "name": "INTEL CORP",
+        "value": 1881864606,
+        "shares": 15652205,
+        "prev_shares": null
+      },
+      {
+        "cusip": "79466L302",
+        "ticker": null,
+        "name": "SALESFORCE INC",
+        "value": 1844015745,
+        "shares": 8032477,
+        "prev_shares": null
+      },
+      {
+        "cusip": "78392B206",
+        "ticker": null,
+        "name": "SK HYNIX INC",
+        "value": 1749208071,
+        "shares": 9498822,
+        "prev_shares": null
+      },
+      {
+        "cusip": "G29183103",
+        "ticker": null,
+        "name": "EATON CORP PLC",
+        "value": 1610284082,
+        "shares": 3747374,
+        "prev_shares": null
+      },
+      {
+        "cusip": "29444U700",
+        "ticker": null,
+        "name": "EQUINIX INC",
+        "value": 1509197446,
+        "shares": 1491921,
+        "prev_shares": null
+      },
+      {
+        "cusip": "02079K305",
+        "ticker": null,
+        "name": "ALPHABET INC",
+        "value": 1475303903,
+        "shares": 4287677,
+        "prev_shares": null
+      },
+      {
+        "cusip": "67066G104",
+        "ticker": null,
+        "name": "NVIDIA CORPORATION",
+        "value": 1427854597,
+        "shares": 6252100,
+        "prev_shares": null
+      },
+      {
+        "cusip": "21037T109",
+        "ticker": null,
+        "name": "CONSTELLATION ENERGY CORP",
+        "value": 1176741299,
+        "shares": 4632475,
+        "prev_shares": null
+      },
+      {
+        "cusip": "82509L107",
+        "ticker": null,
+        "name": "SHOPIFY INC",
+        "value": 1156201967,
+        "shares": 7796372,
+        "prev_shares": null
+      },
+      {
+        "cusip": "632307104",
+        "ticker": null,
+        "name": "NATERA INC",
+        "value": 1004058944,
+        "shares": 2429312,
+        "prev_shares": null
+      },
+      {
+        "cusip": "45866F104",
+        "ticker": null,
+        "name": "INTERCONTINENTAL EXCHANGE IN",
+        "value": 996825896,
+        "shares": 6556771,
+        "prev_shares": null
+      },
+      {
+        "cusip": "92826C839",
+        "ticker": null,
+        "name": "VISA INC",
+        "value": 926232723,
+        "shares": 2577666,
+        "prev_shares": null
+      },
+      {
+        "cusip": "57636Q104",
+        "ticker": null,
+        "name": "MASTERCARD INCORPORATED",
+        "value": 883377734,
+        "shares": 1601860,
+        "prev_shares": null
+      },
+      {
+        "cusip": "44812J104",
+        "ticker": null,
+        "name": "HUT 8 CORP",
+        "value": 836502484,
+        "shares": 9715476,
+        "prev_shares": null
+      },
+      {
+        "cusip": "L8681T102",
+        "ticker": null,
+        "name": "SPOTIFY TECHNOLOGY S A",
+        "value": 638974188,
+        "shares": 1311039,
+        "prev_shares": null
+      },
+      {
+        "cusip": "15675D103",
+        "ticker": null,
+        "name": "CEREBRAS SYSTEMS INC",
+        "value": 578393048,
+        "shares": 3255801,
+        "prev_shares": null
+      },
+      {
+        "cusip": "75734B100",
+        "ticker": null,
+        "name": "REDDIT INC",
+        "value": 397790764,
+        "shares": 2792690,
+        "prev_shares": null
+      },
+      {
+        "cusip": "G6683N103",
+        "ticker": null,
+        "name": "NU HLDGS LTD",
+        "value": 371363072,
+        "shares": 29333576,
+        "prev_shares": null
+      },
+      {
+        "cusip": "03831W108",
+        "ticker": null,
+        "name": "APPLOVIN CORP",
+        "value": 340148421,
+        "shares": 1171189,
+        "prev_shares": null
+      },
+      {
+        "cusip": "64110L106",
+        "ticker": null,
+        "name": "NETFLIX INC.",
+        "value": 327751024,
+        "shares": 4710420,
+        "prev_shares": null
+      },
+      {
+        "cusip": "31946M103",
+        "ticker": null,
+        "name": "FIRST CTZNS BANCSHARES INC D",
+        "value": 287393780,
+        "shares": 139498,
+        "prev_shares": null
+      },
+      {
+        "cusip": "02079K107",
+        "ticker": null,
+        "name": "ALPHABET INC",
+        "value": 267750426,
+        "shares": 785791,
+        "prev_shares": null
+      },
+      {
+        "cusip": "747525103",
+        "ticker": null,
+        "name": "QUALCOMM INC",
+        "value": 255320900,
+        "shares": 1387312,
+        "prev_shares": null
+      },
+      {
+        "cusip": "46120E602",
+        "ticker": null,
+        "name": "INTUITIVE SURGICAL INC",
+        "value": 255197328,
+        "shares": 627591,
+        "prev_shares": null
+      },
+      {
+        "cusip": "N07059210",
+        "ticker": null,
+        "name": "ASML HLDG NV",
+        "value": 253396471,
+        "shares": 139869,
+        "prev_shares": null
+      },
+      {
+        "cusip": "146869102",
+        "ticker": null,
+        "name": "CARVANA CO",
+        "value": 205060218,
+        "shares": 3278865,
+        "prev_shares": null
+      },
+      {
+        "cusip": "92537N108",
+        "ticker": null,
+        "name": "VERTIV HOLDINGS CO",
+        "value": 194639198,
+        "shares": 806594,
+        "prev_shares": null
+      },
+      {
+        "cusip": "679295105",
+        "ticker": null,
+        "name": "OKTA INC",
+        "value": 184473496,
+        "shares": 882184,
+        "prev_shares": null
+      },
+      {
+        "cusip": "25809K105",
+        "ticker": null,
+        "name": "DOORDASH INC",
+        "value": 96325572,
+        "shares": 524792,
+        "prev_shares": null
+      },
+      {
+        "cusip": "576323109",
+        "ticker": null,
+        "name": "MASTEC INC",
+        "value": 93797978,
+        "shares": 439088,
+        "prev_shares": null
+      },
+      {
+        "cusip": "368736104",
+        "ticker": null,
+        "name": "GENERAC HLDGS INC",
+        "value": 80816665,
+        "shares": 390513,
+        "prev_shares": null
+      },
+      {
+        "cusip": "85208M102",
+        "ticker": null,
+        "name": "SPROUTS FMRS MKT INC",
+        "value": 79870339,
+        "shares": 1203773,
+        "prev_shares": null
+      },
+      {
+        "cusip": "099502106",
+        "ticker": null,
+        "name": "BOOZ ALLEN HAMILTON HLDG COR",
+        "value": 75210322,
+        "shares": 1083410,
+        "prev_shares": null
+      },
+      {
+        "cusip": "74762E102",
+        "ticker": null,
+        "name": "QUANTA SVCS INC",
+        "value": 71160553,
+        "shares": 110754,
+        "prev_shares": null
+      },
+      {
+        "cusip": "70450Y103",
+        "ticker": null,
+        "name": "PAYPAL HLDGS INC",
+        "value": 65325783,
+        "shares": 1243590,
+        "prev_shares": null
+      },
+      {
+        "cusip": "88160R101",
+        "ticker": null,
+        "name": "TESLA INC",
+        "value": 63842382,
+        "shares": 179934,
+        "prev_shares": null
+      },
+      {
+        "cusip": "29355A107",
+        "ticker": null,
+        "name": "ENPHASE ENERGY INC",
+        "value": 51363484,
+        "shares": 1556941,
+        "prev_shares": null
+      },
+      {
+        "cusip": "670002401",
+        "ticker": null,
+        "name": "NOVAVAX INC",
+        "value": 41477819,
+        "shares": 3836986,
+        "prev_shares": null
+      },
+      {
+        "cusip": "01609W102",
+        "ticker": null,
+        "name": "ALIBABA GROUP HLDG LTD",
+        "value": 32749049,
+        "shares": 304529,
+        "prev_shares": null
+      },
+      {
+        "cusip": "76680R206",
+        "ticker": null,
+        "name": "RINGCENTRAL INC",
+        "value": 30727920,
+        "shares": 411351,
+        "prev_shares": null
+      },
+      {
+        "cusip": "90364P105",
+        "ticker": null,
+        "name": "UIPATH INC",
+        "value": 25183927,
+        "shares": 1961365,
+        "prev_shares": null
+      },
+      {
+        "cusip": "72352L106",
+        "ticker": null,
+        "name": "PINTEREST INC",
+        "value": 22626064,
+        "shares": 1197780,
+        "prev_shares": null
+      },
+      {
+        "cusip": "98954M200",
+        "ticker": null,
+        "name": "ZILLOW GROUP INC",
+        "value": 20068061,
+        "shares": 739700,
+        "prev_shares": null
+      },
+      {
+        "cusip": "91680M107",
+        "ticker": null,
+        "name": "UPSTART HLDGS INC",
+        "value": 20023072,
+        "shares": 870947,
+        "prev_shares": null
+      },
+      {
+        "cusip": "74767V109",
+        "ticker": null,
+        "name": "QUANTUMSCAPE CORP",
+        "value": 19950252,
+        "shares": 4294995,
+        "prev_shares": null
+      },
+      {
+        "cusip": "88339J105",
+        "ticker": null,
+        "name": "THE TRADE DESK INC",
+        "value": 16880873,
+        "shares": 1387089,
+        "prev_shares": null
+      },
+      {
+        "cusip": "038923108",
+        "ticker": null,
+        "name": "ARBOR REALTY TRUST INC",
+        "value": 16199976,
+        "shares": 4196885,
+        "prev_shares": null
+      },
+      {
+        "cusip": "58463J304",
+        "ticker": null,
+        "name": "MEDICAL PROPERTIES TRUST INC",
+        "value": 15657877,
+        "shares": 4525398,
+        "prev_shares": null
+      },
+      {
+        "cusip": "81141R100",
+        "ticker": null,
+        "name": "SEA LTD",
+        "value": 15101802,
+        "shares": 155113,
+        "prev_shares": null
+      },
+      {
+        "cusip": "70614W100",
+        "ticker": null,
+        "name": "PELOTON INTERACTIVE INC",
+        "value": 12475000,
+        "shares": 2500000,
+        "prev_shares": null
+      },
+      {
+        "cusip": "64125S104",
+        "ticker": null,
+        "name": "NEUTRON HOLDINGS INC",
+        "value": 9542503,
+        "shares": 338747,
+        "prev_shares": null
+      },
+      {
+        "cusip": "98954M101",
+        "ticker": null,
+        "name": "ZILLOW GROUP INC",
+        "value": 9090835,
+        "shares": 328189,
+        "prev_shares": null
+      },
+      {
+        "cusip": "72919P202",
+        "ticker": null,
+        "name": "PLUG PWR INC",
+        "value": 4937771,
+        "shares": 2545243,
+        "prev_shares": null
+      },
+      {
+        "cusip": "871607107",
+        "ticker": null,
+        "name": "SYNOPSYS INC",
+        "value": 2147734,
+        "shares": 4938,
+        "prev_shares": null
+      },
+      {
+        "cusip": "860897107",
+        "ticker": null,
+        "name": "STITCH FIX INC",
+        "value": 1882555,
+        "shares": 735373,
+        "prev_shares": null
+      },
+      {
+        "cusip": "15961R303",
+        "ticker": null,
+        "name": "CHARGEPOINT HOLDINGS INC",
+        "value": 1553187,
+        "shares": 154086,
+        "prev_shares": null
+      },
+      {
+        "cusip": "549498202",
+        "ticker": null,
+        "name": "LUCID GROUP INC",
+        "value": 1202250,
+        "shares": 295393,
+        "prev_shares": null
+      },
+      {
+        "cusip": "00165C302",
+        "ticker": null,
+        "name": "AMC ENTMT HLDGS INC",
+        "value": 684408,
+        "shares": 228136,
+        "prev_shares": null
+      },
+      {
+        "cusip": "42806J148",
+        "ticker": null,
+        "name": "HERTZ GLOBAL HLDGS INC",
+        "value": 407868,
+        "shares": 468814,
+        "prev_shares": null
+      },
+      {
+        "cusip": "90353T100",
+        "ticker": null,
+        "name": "UBER TECHNOLOGIES INC",
+        "value": 404826,
+        "shares": 5909,
+        "prev_shares": null
+      },
+      {
+        "cusip": "58733R102",
+        "ticker": null,
+        "name": "MERCADOLIBRE INC",
+        "value": 302493,
+        "shares": 175,
+        "prev_shares": null
+      },
+      {
+        "cusip": "482480100",
+        "ticker": null,
+        "name": "KLA CORP",
+        "value": 268029,
+        "shares": 1375,
+        "prev_shares": null
+      },
+      {
+        "cusip": "42806J700",
+        "ticker": null,
+        "name": "HERTZ GLOBAL HLDGS INC",
+        "value": 178394,
+        "shares": 106823,
+        "prev_shares": null
+      }
+    ],
+    "exit": [],
+    "add": [],
+    "reduce": []
+  },
+  "options_count": 0,
+  "generated_at": "2026-12-05T13:34:26+00:00"
+}

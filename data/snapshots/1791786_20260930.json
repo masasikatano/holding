@@ -1,0 +1,368 @@
+{
+  "fund": "Elliott Investment Management",
+  "slug": "elliott",
+  "cik": "1791786",
+  "period": "2026-09-30",
+  "filed_at": "2026-11-16",
+  "form": "13F-HR",
+  "accession_number": "0001013594-26-001204",
+  "edgar_url": "https://www.sec.gov/Archives/edgar/data/1791786/000101359426001204/0001013594-26-001204-index.htm",
+  "value_unit": "USD",
+  "total_value": 16077868738,
+  "holdings": {
+    "29444U700": {
+      "name": "EQUINIX INC",
+      "cusip": "29444U700",
+      "ticker": null,
+      "value": 151737000,
+      "shares": 150000,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "29786A106": {
+      "name": "ETSY INC",
+      "cusip": "29786A106",
+      "ticker": null,
+      "value": 357450000,
+      "shares": 5000000,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "40415F101": {
+      "name": "HDFC BANK LTD",
+      "cusip": "40415F101",
+      "ticker": null,
+      "value": 20798808,
+      "shares": 931012,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "42824C109": {
+      "name": "HEWLETT PACKARD ENTERPRISE C",
+      "cusip": "42824C109",
+      "ticker": null,
+      "value": 1725030000,
+      "shares": 27000000,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "G66721104": {
+      "name": "NORWEGIAN CRUISE LINE HLDGS",
+      "cusip": "G66721104",
+      "ticker": null,
+      "value": 259276760,
+      "shares": 17686000,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "68390D106": {
+      "name": "OR ROYALTIES INC.",
+      "cusip": "68390D106",
+      "ticker": null,
+      "value": 106831740,
+      "shares": 3111000,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "70959W103": {
+      "name": "PENSKE AUTOMOTIVE GRP INC",
+      "cusip": "70959W103",
+      "ticker": null,
+      "value": 910746,
+      "shares": 4546,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "713448108": {
+      "name": "PEPSICO INC",
+      "cusip": "713448108",
+      "ticker": null,
+      "value": 161568000,
+      "shares": 1275000,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "718546104": {
+      "name": "PHILLIPS 66",
+      "cusip": "718546104",
+      "ticker": null,
+      "value": 4914972810,
+      "shares": 19251000,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "72352L106": {
+      "name": "PINTEREST INC",
+      "cusip": "72352L106",
+      "ticker": null,
+      "value": 528920000,
+      "shares": 28000000,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "74768A104": {
+      "name": "QUANTINUUM INC",
+      "cusip": "74768A104",
+      "ticker": null,
+      "value": 7209000,
+      "shares": 150000,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "G7997W102": {
+      "name": "SEADRILL LTD",
+      "cusip": "G7997W102",
+      "ticker": null,
+      "value": 150357076,
+      "shares": 3365952,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "844741108": {
+      "name": "SOUTHWEST AIRLS CO",
+      "cusip": "844741108",
+      "ticker": null,
+      "value": 1012185120,
+      "shares": 24308000,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "867224107": {
+      "name": "SUNCOR ENERGY INC NEW",
+      "cusip": "867224107",
+      "ticker": null,
+      "value": 1999042980,
+      "shares": 29454000,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "H8817H100": {
+      "name": "TRANSOCEAN LTD",
+      "cusip": "H8817H100",
+      "ticker": null,
+      "value": 81884610,
+      "shares": 15626834,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "89679M104": {
+      "name": "TRIPLE FLAG PRECIOUS METAL",
+      "cusip": "89679M104",
+      "ticker": null,
+      "value": 4105171693,
+      "shares": 133241535,
+      "share_type": "SH",
+      "put_call": null
+    },
+    "912932100": {
+      "name": "UNITI GROUP LLC",
+      "cusip": "912932100",
+      "ticker": null,
+      "value": 494522395,
+      "shares": 59012219,
+      "share_type": "SH",
+      "put_call": null
+    }
+  },
+  "options": [
+    {
+      "name": "BHP BILLITON LIMITED",
+      "cusip": "088606108",
+      "ticker": null,
+      "value": 254520000,
+      "shares": 3000000,
+      "share_type": "SH",
+      "put_call": "Put"
+    },
+    {
+      "name": "CHEVRON CORPORATION",
+      "cusip": "166764100",
+      "ticker": null,
+      "value": 255262500,
+      "shares": 1250000,
+      "share_type": "SH",
+      "put_call": "Call"
+    },
+    {
+      "name": "EXXONMOBIL HOLDINGS CORP",
+      "cusip": "30233Q108",
+      "ticker": null,
+      "value": 260400000,
+      "shares": 1600000,
+      "share_type": "SH",
+      "put_call": "Call"
+    },
+    {
+      "name": "INVESCO EXCHANGE TRADED FD T",
+      "cusip": "46137V357",
+      "ticker": null,
+      "value": 78007500,
+      "shares": 375000,
+      "share_type": "SH",
+      "put_call": "Put"
+    },
+    {
+      "name": "INVESCO QQQ TR",
+      "cusip": "46090E103",
+      "ticker": null,
+      "value": 4040031924,
+      "shares": 5461200,
+      "share_type": "SH",
+      "put_call": "Put"
+    },
+    {
+      "name": "ISHARES TR",
+      "cusip": "464287515",
+      "ticker": null,
+      "value": 873136000,
+      "shares": 8200000,
+      "share_type": "SH",
+      "put_call": "Put"
+    },
+    {
+      "name": "ISHARES TR",
+      "cusip": "464287515",
+      "ticker": null,
+      "value": 212960000,
+      "shares": 2000000,
+      "share_type": "SH",
+      "put_call": "Call"
+    },
+    {
+      "name": "ISHARES TR",
+      "cusip": "464287655",
+      "ticker": null,
+      "value": 521043750,
+      "shares": 1875000,
+      "share_type": "SH",
+      "put_call": "Put"
+    },
+    {
+      "name": "ISHARES TR",
+      "cusip": "464288810",
+      "ticker": null,
+      "value": 511500000,
+      "shares": 10000000,
+      "share_type": "SH",
+      "put_call": "Put"
+    },
+    {
+      "name": "ISHARES TR",
+      "cusip": "464288810",
+      "ticker": null,
+      "value": 35805000,
+      "shares": 700000,
+      "share_type": "SH",
+      "put_call": "Call"
+    },
+    {
+      "name": "SELECT SECTOR SPDR TR",
+      "cusip": "81369Y209",
+      "ticker": null,
+      "value": 378945000,
+      "shares": 2250000,
+      "share_type": "SH",
+      "put_call": "Put"
+    },
+    {
+      "name": "SELECT SECTOR SPDR TR",
+      "cusip": "81369Y308",
+      "ticker": null,
+      "value": 902720000,
+      "shares": 11200000,
+      "share_type": "SH",
+      "put_call": "Put"
+    },
+    {
+      "name": "SELECT SECTOR SPDR TR",
+      "cusip": "81369Y407",
+      "ticker": null,
+      "value": 451686000,
+      "shares": 4150000,
+      "share_type": "SH",
+      "put_call": "Put"
+    },
+    {
+      "name": "SELECT SECTOR SPDR TR",
+      "cusip": "81369Y704",
+      "ticker": null,
+      "value": 1269048000,
+      "shares": 7600000,
+      "share_type": "SH",
+      "put_call": "Put"
+    },
+    {
+      "name": "SPDR SERIES TRUST",
+      "cusip": "78464A631",
+      "ticker": null,
+      "value": 346875000,
+      "shares": 1500000,
+      "share_type": "SH",
+      "put_call": "Put"
+    },
+    {
+      "name": "SPDR SERIES TRUST",
+      "cusip": "78464A755",
+      "ticker": null,
+      "value": 93204000,
+      "shares": 900000,
+      "share_type": "SH",
+      "put_call": "Put"
+    },
+    {
+      "name": "SPDR SERIES TRUST",
+      "cusip": "78464A870",
+      "ticker": null,
+      "value": 39420000,
+      "shares": 250000,
+      "share_type": "SH",
+      "put_call": "Put"
+    },
+    {
+      "name": "SPDR SERIES TRUST",
+      "cusip": "78468R556",
+      "ticker": null,
+      "value": 197711325,
+      "shares": 1102500,
+      "share_type": "SH",
+      "put_call": "Put"
+    },
+    {
+      "name": "VANECK ETF TRUST",
+      "cusip": "92189F106",
+      "ticker": null,
+      "value": 864830000,
+      "shares": 9850000,
+      "share_type": "SH",
+      "put_call": "Put"
+    },
+    {
+      "name": "VANECK ETF TRUST",
+      "cusip": "92189F106",
+      "ticker": null,
+      "value": 353395000,
+      "shares": 4025000,
+      "share_type": "SH",
+      "put_call": "Call"
+    },
+    {
+      "name": "VANECK ETF TRUST",
+      "cusip": "92189F676",
+      "ticker": null,
+      "value": 487200000,
+      "shares": 800000,
+      "share_type": "SH",
+      "put_call": "Put"
+    },
+    {
+      "name": "VANECK ETF TRUST",
+      "cusip": "92189H607",
+      "ticker": null,
+      "value": 132429500,
+      "shares": 350000,
+      "share_type": "SH",
+      "put_call": "Put"
+    }
+  ],
+  "generated_at": "2026-12-05T13:34:12+00:00"
+}

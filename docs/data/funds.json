@@ -1,93 +1,93 @@
 {
-  "generated_at": "2026-12-05T13:06:04+00:00",
+  "generated_at": "2026-12-05T13:31:54+00:00",
   "funds": [
     {
       "slug": "elliott",
       "name": "Elliott Investment Management",
       "category": "activist",
-      "cik": null,
+      "cik": "1791786",
       "note": "アクティビスト。Schedule 13D を優先して追う。",
-      "last_checked": null
+      "last_checked": "2026-12-05T13:31:12+00:00"
     },
     {
       "slug": "pershing-square",
       "name": "Pershing Square Capital Management",
       "category": "activist",
-      "cik": null,
+      "cik": "1336528",
       "note": "Bill Ackman。集中投資のため保有銘柄数が少ない。",
-      "last_checked": null
+      "last_checked": "2026-12-05T13:31:15+00:00"
     },
     {
       "slug": "starboard-value",
       "name": "Starboard Value",
       "category": "activist",
-      "cik": null,
+      "cik": "1517137",
       "note": "アクティビスト。",
-      "last_checked": null
+      "last_checked": "2026-12-05T13:31:16+00:00"
     },
     {
       "slug": "third-point",
       "name": "Third Point",
       "category": "activist",
-      "cik": null,
+      "cik": "1040273",
       "note": "Daniel Loeb。アクティビスト + イベントドリブン。",
-      "last_checked": null
+      "last_checked": "2026-12-05T13:31:18+00:00"
     },
     {
       "slug": "coatue",
       "name": "Coatue Management",
       "category": "tiger-cub",
-      "cik": null,
+      "cik": "1135730",
       "note": "ハイテク・AI 関連の需給把握。",
-      "last_checked": null
+      "last_checked": "2026-12-05T13:31:21+00:00"
     },
     {
       "slug": "tiger-global",
       "name": "Tiger Global Management",
       "category": "tiger-cub",
-      "cik": null,
+      "cik": "1167483",
       "note": "ハイテク・成長株。",
-      "last_checked": null
+      "last_checked": "2026-12-05T13:31:25+00:00"
     },
     {
       "slug": "viking-global",
       "name": "Viking Global Investors",
       "category": "tiger-cub",
-      "cik": null,
+      "cik": "1103804",
       "note": "ロング/ショート株式。",
-      "last_checked": null
+      "last_checked": "2026-12-05T13:31:25+00:00"
     },
     {
       "slug": "lone-pine",
       "name": "Lone Pine Capital",
       "category": "tiger-cub",
-      "cik": null,
+      "cik": "1061165",
       "note": "成長株ロング中心。",
-      "last_checked": null
+      "last_checked": "2026-12-05T13:31:32+00:00"
     },
     {
       "slug": "duquesne",
       "name": "Duquesne Family Office",
       "category": "event-macro",
-      "cik": null,
+      "cik": "1536411",
       "note": "Stanley Druckenmiller。マクロ変化に合わせた大胆な入れ替え。",
-      "last_checked": null
+      "last_checked": "2026-12-05T13:31:33+00:00"
     },
     {
       "slug": "appaloosa",
       "name": "Appaloosa Management",
       "category": "event-macro",
-      "cik": null,
+      "cik": "1656456",
       "note": "David Tepper。イベントドリブン。",
-      "last_checked": null
+      "last_checked": "2026-12-05T13:31:35+00:00"
     },
     {
       "slug": "point72",
       "name": "Point72 Asset Management",
       "category": "event-macro",
-      "cik": null,
+      "cik": "1603466",
       "note": "Steve Cohen。マルチストラテジー。",
-      "last_checked": null
+      "last_checked": "2026-12-05T13:31:35+00:00"
     }
   ]
 }

@@ -1,1 +1,28 @@
-{"generated_at":null,"items":[],"status":"not_implemented_phase_3"}
+{
+  "generated_at": "2026-12-05T13:34:48+00:00",
+  "period": "2026-09-30",
+  "items": [
+    {
+      "sector": "未分類",
+      "total_value": 139077384321,
+      "change_value": null,
+      "change_rate": null,
+      "buying_funds": [
+        "Appaloosa Management",
+        "Coatue Management",
+        "Duquesne Family Office",
+        "Elliott Investment Management",
+        "Lone Pine Capital",
+        "Point72 Asset Management",
+        "Starboard Value",
+        "Third Point",
+        "Tiger Global Management",
+        "Viking Global Investors"
+      ],
+      "buying_fund_count": 10
+    }
+  ],
+  "gics_source": null,
+  "unclassified_value": 139077384321,
+  "unclassified_ratio": 1.0
+}
