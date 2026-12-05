@@ -15,7 +15,7 @@ S&P 500 のスイングトレードの材料として、米国の有力ファン
 | `docs/data/` | 収集スクリプトが生成する JSON（手で編集しない） |
 | `scripts/watchlist.yaml` | 対象ファンドの一覧（CIK は EDGAR で確認できたものだけ記入する） |
 | `scripts/fetch_edgar.py` | SEC EDGAR 収集・差分計算（標準ライブラリのみ） |
-| `.github/workflows/update.yml` | 自動更新（平日日次 = 13D、四半期 = 13F は今後追加） |
+| `run_update.sh` | 日次更新（Oracle Cloud VM の cron から実行。dsbd と同じ形式） |
 | `architecture.md` | 仕様の正本 |
 
 ## 注意

@@ -27,10 +27,13 @@ S&P 500 構成銘柄のスイングトレード（数日〜数ヶ月）におい
 
 | 系統 | 頻度 | 内容 |
 |---|---|---|
-| 13D / 13G | 平日1日1回（GitHub Actions） | watchlist ファンドの `SC 13D`, `SC 13D/A`, `SC 13G`, `SC 13G/A` 新規提出 |
+| 13D / 13G | 平日1日1回（Oracle Cloud VM の cron） | watchlist ファンドの `SC 13D`, `SC 13D/A`, `SC 13G`, `SC 13G/A` 新規提出 |
 | 13F | 四半期（2・5・8・11月中旬）+ 週1回確認 | 保有明細の取得、前期スナップショットとの差分（New / Add / Reduce / Exit） |
 
-変更があったときだけ commit する。変更なしの日は無言で終わる。
+更新はリポジトリ直下の `run_update.sh` を Oracle Cloud VM の cron で実行する。
+想定 cron 行: `0 7 * * 2-6 ~/holding/run_update.sh >> ~/holding/update.log 2>&1`
+（火〜土 07:00 JST。米国平日分の提出を翌朝 JST に回収する）。
+`.github/workflows/` は使わない。変更があったときだけ commit する。変更なしの日は無言で終わる。
 
 ## JSON スキーマ（docs/data/）
 
