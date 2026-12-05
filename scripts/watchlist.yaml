@@ -1,0 +1,64 @@
+# 対象ファンド一覧
+# cik は SEC EDGAR で確認できた値だけを記入する。未確認は null のままにし、推測で埋めない。
+# 確認手順は .agents/skills/13f-update/SKILL.md を参照。
+funds:
+  # 1. アクティビスト（13D が主材料）
+  - slug: elliott
+    name: Elliott Investment Management
+    category: activist
+    cik: null
+    note: アクティビスト。Schedule 13D を優先して追う。
+  - slug: pershing-square
+    name: Pershing Square Capital Management
+    category: activist
+    cik: null
+    note: Bill Ackman。集中投資のため保有銘柄数が少ない。
+  - slug: starboard-value
+    name: Starboard Value
+    category: activist
+    cik: null
+    note: アクティビスト。
+  - slug: third-point
+    name: Third Point
+    category: activist
+    cik: null
+    note: Daniel Loeb。アクティビスト + イベントドリブン。
+
+  # 2. タイガー・カブス系（グロース・モメンタム、13F の New / Add が材料）
+  - slug: coatue
+    name: Coatue Management
+    category: tiger-cub
+    cik: null
+    note: ハイテク・AI 関連の需給把握。
+  - slug: tiger-global
+    name: Tiger Global Management
+    category: tiger-cub
+    cik: null
+    note: ハイテク・成長株。
+  - slug: viking-global
+    name: Viking Global Investors
+    category: tiger-cub
+    cik: null
+    note: ロング/ショート株式。
+  - slug: lone-pine
+    name: Lone Pine Capital
+    category: tiger-cub
+    cik: null
+    note: 成長株ロング中心。
+
+  # 3. イベント / マクロ系（セクターローテーションの把握）
+  - slug: duquesne
+    name: Duquesne Family Office
+    category: event-macro
+    cik: null
+    note: Stanley Druckenmiller。マクロ変化に合わせた大胆な入れ替え。
+  - slug: appaloosa
+    name: Appaloosa Management
+    category: event-macro
+    cik: null
+    note: David Tepper。イベントドリブン。
+  - slug: point72
+    name: Point72 Asset Management
+    category: event-macro
+    cik: null
+    note: Steve Cohen。マルチストラテジー。
