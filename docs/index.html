@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>holding — 米国ファンド保有開示トラッカー</title>
+<style>
+  body { font-family: system-ui, sans-serif; margin: 2rem auto; max-width: 960px; padding: 0 1rem; line-height: 1.6; color: #1a1a1a; }
+  h1 { font-size: 1.5rem; }
+  h2 { font-size: 1.15rem; border-bottom: 2px solid #ddd; padding-bottom: .3rem; margin-top: 2.5rem; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { border: 1px solid #ddd; padding: .4rem .6rem; text-align: left; }
+  th { background: #f5f5f5; }
+  .notice { background: #fff8e1; border: 1px solid #e0c96a; padding: .8rem 1rem; border-radius: 6px; }
+  .empty { color: #666; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1rem; }
+  .card { border: 1px solid #ddd; border-radius: 6px; padding: 1rem; }
+  .card h3 { margin: 0 0 .4rem; font-size: 1rem; }
+  .tag { font-size: .75rem; background: #eef; border-radius: 4px; padding: .1rem .4rem; }
+  footer { margin-top: 3rem; color: #666; font-size: .85rem; }
+</style>
+</head>
+<body>
+<h1>米国ファンド保有開示トラッカー</h1>
+<p>SEC EDGAR の Schedule 13D / 13G と Form 13F から、有力ファンドの動きを整理します。13F は最大45日遅れの開示であり、エントリーの合図ではなく地合い・テーマの確認用です。13F に空売りは含まれません。</p>
+
+<div class="notice" id="status-notice">Phase 1 準備中: 実データの収集は watchlist の CIK 確定後に始まります。</div>
+
+<h2>13D / 13G フィード（最新順）</h2>
+<div id="feed-13d"><p class="empty">読み込み中…</p></div>
+
+<h2>コンセンサス（複数ファンドが New / Add）</h2>
+<div id="consensus"><p class="empty">Phase 3 で実装予定です。</p></div>
+
+<h2>セクターフロー</h2>
+<div id="sector-flow"><p class="empty">Phase 3 で実装予定です。</p></div>
+
+<h2>対象ファンド</h2>
+<div class="cards" id="funds"><p class="empty">読み込み中…</p></div>
+
+<footer>
+  データ出典: SEC EDGAR。本ページは情報整理のためのもので、投資助言ではありません。<br>
+  最終生成: <span id="generated-at">—</span>
+</footer>
+
+<script>
+const CATEGORY_LABEL = { "activist": "アクティビスト", "tiger-cub": "タイガー・カブス系", "event-macro": "イベント / マクロ系" };
+
+async function loadJson(path) {
+  const res = await fetch(path);
+  if (!res.ok) throw new Error(path + ": " + res.status);
+  return res.json();
+}
+
+function renderFeed(data) {
+  const el = document.getElementById("feed-13d");
+  if (!data.items || data.items.length === 0) {
+    el.innerHTML = '<p class="empty">データなし（CIK 未確定のため未収集、または対象期間に提出なし）。</p>';
+    return;
+  }
+  const rows = data.items.map(i =>
+    "<tr><td>" + i.filed_at + "</td><td>" + i.fund + "</td><td>" + i.form + "</td><td>" +
+    (i.subject_company || "—") + '</td><td><a href="' + i.edgar_url + '">EDGAR</a></td></tr>').join("");
+  el.innerHTML = "<table><tr><th>提出日</th><th>ファンド</th><th>様式</th><th>対象会社</th><th>リンク</th></tr>" + rows + "</table>";
+}
+
+function renderFunds(data) {
+  const el = document.getElementById("funds");
+  if (!data.funds || data.funds.length === 0) {
+    el.innerHTML = '<p class="empty">データなし。</p>';
+    return;
+  }
+  el.innerHTML = data.funds.map(f =>
+    '<div class="card"><h3>' + f.name + '</h3><span class="tag">' + (CATEGORY_LABEL[f.category] || f.category) +
+    "</span><p>" + (f.note || "") + "</p><p>CIK: " + (f.cik || "未確定") + "</p></div>").join("");
+}
+
+(async () => {
+  try {
+    const feed = await loadJson("data/latest_13d.json");
+    renderFeed(feed);
+    if (feed.generated_at) document.getElementById("generated-at").textContent = feed.generated_at;
+  } catch (e) {
+    document.getElementById("feed-13d").innerHTML = '<p class="empty">読み込みに失敗しました。</p>';
+  }
+  try {
+    renderFunds(await loadJson("data/funds.json"));
+  } catch (e) {
+    document.getElementById("funds").innerHTML = '<p class="empty">読み込みに失敗しました。</p>';
+  }
+})();
+</script>
+</body>
+</html>
