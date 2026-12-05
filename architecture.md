@@ -48,8 +48,9 @@ S&P 500 構成銘柄のスイングトレード（数日〜数ヶ月）におい
       "fund": "ファンド表示名",
       "fund_slug": "watchlist の slug",
       "form": "SC 13D | SC 13D/A | SC 13G | SC 13G/A",
-      "subject_company": "対象会社名（EDGAR 記載通り）",
-      "subject_cik": "対象会社の CIK",
+      "subject_company": "対象会社名（完全提出物 .txt の SEC ヘッダ SUBJECT COMPANY より）",
+      "subject_cik": "対象会社の CIK（同ヘッダより。取れなければ null）",
+      "percent_of_class": "保有比率の数値（表紙 Row (11)「Percent of Class」行のみ。取れなければ null）",
       "accession_number": "提出番号",
       "edgar_url": "提出へのリンク"
     }

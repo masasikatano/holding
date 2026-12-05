@@ -60,8 +60,10 @@ function renderFeed(data) {
   }
   const rows = data.items.map(i =>
     "<tr><td>" + i.filed_at + "</td><td>" + i.fund + "</td><td>" + i.form + "</td><td>" +
-    (i.subject_company || "—") + '</td><td><a href="' + i.edgar_url + '">EDGAR</a></td></tr>').join("");
-  el.innerHTML = "<table><tr><th>提出日</th><th>ファンド</th><th>様式</th><th>対象会社</th><th>リンク</th></tr>" + rows + "</table>";
+    (i.subject_company || "—") + "</td><td>" +
+    (i.percent_of_class != null ? i.percent_of_class + "%" : "—") +
+    '</td><td><a href="' + i.edgar_url + '">EDGAR</a></td></tr>').join("");
+  el.innerHTML = "<table><tr><th>提出日</th><th>ファンド</th><th>様式</th><th>対象会社</th><th>保有比率</th><th>リンク</th></tr>" + rows + "</table>";
 }
 
 function renderFunds(data) {

@@ -25,7 +25,7 @@ WATCHLIST = ROOT / "scripts" / "watchlist.yaml"
 DATA_DIR = ROOT / "docs" / "data"
 
 USER_AGENT = "masasikatano-holding-tracker/0.1 (personal research)"
-TARGET_FORMS = {"SC 13D", "SC 13D/A", "SC 13G", "SC 13G/A"}
+TARGET_FORMS = {"SC 13D", "SC 13D/A", "SC 13G", "SC 13G/A", "SCHEDULE 13D", "SCHEDULE 13D/A", "SCHEDULE 13G", "SCHEDULE 13G/A"}
 REQUEST_INTERVAL_SEC = 0.2
 
 
@@ -54,6 +54,77 @@ def fetch_json(url: str) -> dict:
     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
     with urllib.request.urlopen(req, timeout=30) as resp:
         return json.loads(resp.read().decode("utf-8"))
+
+
+def fetch_text(url: str, retries: int = 4) -> str:
+    """完全提出物 .txt を取得する（SEC ヘッダの SUBJECT COMPANY 取得用）。"""
+    last: Exception | None = None
+    for attempt in range(retries):
+        req = urllib.request.Request(
+            url,
+            headers={"User-Agent": USER_AGENT, "Accept": "*/*", "Host": "www.sec.gov"},
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=60) as resp:
+                return resp.read().decode("utf-8", errors="replace")
+        except Exception as exc:  # 403/429 は待って再試行する
+            last = exc
+            time.sleep(2 * (attempt + 1))
+    raise last  # type: ignore[misc]
+
+
+def parse_subject_and_percent(submission_text: str) -> tuple[str | None, str | None, float | None]:
+    """SEC ヘッダの SUBJECT COMPANY と、表紙の保有比率を抜き出す。
+
+    - 対象会社名・CIK はヘッダの SUBJECT COMPANY セクションからのみ取る。
+    - 保有比率は「Percent of Class」相当の行からのみ取り、書式ゆれで
+      確実に取れない場合は None を返す（推測で埋めない）。
+    """
+    subject_name: str | None = None
+    subject_cik: str | None = None
+    m = re.search(
+        r"SUBJECT COMPANY:(.*?)COMPANY CONFORMED NAME:\s*([^\n]+)\n"
+        r"\s*CENTRAL INDEX KEY:\s*0*(\d+)",
+        submission_text,
+        re.DOTALL,
+    )
+    if m:
+        subject_name = m.group(2).strip()
+        subject_cik = m.group(3).strip()
+    percent: float | None = None
+    # 表紙 Row (11) 相当: "Percent of Class Represented by Amount in Row (11)"
+    # の直後にある数値+%。書式ゆれに備え、同一行〜数行以内の最初の % 値を取る。
+    pm = re.search(
+        r"classPercent>\s*(\d+(?:\.\d+)?)\s*%?",
+        submission_text,
+        re.IGNORECASE,
+    ) or re.search(
+        r"Percent of Class[^%]{0,300}?(\d+(?:\.\d+)?)\s*%",
+        submission_text,
+        re.IGNORECASE | re.DOTALL,
+    )
+    if pm:
+        try:
+            percent = float(pm.group(1))
+        except ValueError:
+            percent = None
+    return subject_name, subject_cik, percent
+
+
+def enrich_filing(cik: str, accession: str) -> tuple[str | None, str | None, float | None]:
+    """完全提出物 .txt から対象会社名・CIK・保有比率を得る。失敗時は (None, None, None)。"""
+    acc_nodash = accession.replace("-", "")
+    url = (
+        f"https://www.sec.gov/Archives/edgar/data/"
+        f"{int(cik)}/{acc_nodash}/{accession}.txt"
+    )
+    try:
+        text = fetch_text(url)
+    except Exception as exc:
+        print(f"warn: subject header fetch failed {accession}: {exc}", file=sys.stderr)
+        return None, None, None
+    time.sleep(REQUEST_INTERVAL_SEC)
+    return parse_subject_and_percent(text)
 
 
 def recent_filings(cik: str, days: int) -> list[dict]:
@@ -113,14 +184,16 @@ def main() -> int:
             continue
         row["last_checked"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
         for filing in filings:
+            name, scik, pct = enrich_filing(str(cik), filing["accession_number"])
             items.append(
                 {
                     **filing,
                     "fund": fund.get("name"),
                     "fund_slug": fund.get("slug"),
-                    # 対象会社名・保有比率は提出本文側の情報のため Phase 1 では未取得
-                    "subject_company": None,
-                    "subject_cik": None,
+                    "subject_company": name,
+                    "subject_cik": scik,
+                    # 保有比率は表紙「Percent of Class」行からのみ取得。取れなければ null。
+                    "percent_of_class": pct,
                 }
             )
         fund_rows.append(row)
