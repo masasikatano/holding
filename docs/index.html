@@ -16,6 +16,13 @@
   .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1rem; }
   .card { border: 1px solid #ddd; border-radius: 6px; padding: 1rem; }
   .card h3 { margin: 0 0 .4rem; font-size: 1rem; }
+  .fund-head { display: flex; align-items: center; gap: .6rem; margin-bottom: .4rem; }
+  .fund-head h3 { margin: 0; }
+  .logo-badge { flex: none; width: 2.4rem; height: 2.4rem; border-radius: 8px; display: inline-flex;
+    align-items: center; justify-content: center; color: #fff; font-weight: 700; font-size: .8rem;
+    letter-spacing: .02em; vertical-align: middle; }
+  .logo-badge.sm { width: 1.5rem; height: 1.5rem; border-radius: 5px; font-size: .62rem; margin-right: .3rem; }
+  .fund-cell { white-space: nowrap; }
   .tag { font-size: .75rem; background: #eef; border-radius: 4px; padding: .1rem .4rem; }
   footer { margin-top: 3rem; color: #666; font-size: .85rem; }
 </style>
@@ -49,6 +56,29 @@
 <script>
 const CATEGORY_LABEL = { "activist": "アクティビスト", "tiger-cub": "タイガー・カブス系", "event-macro": "イベント / マクロ系" };
 
+// 実ロゴ画像の転載を避けるため、ファンド名の略称バッジを CSS で描画する。
+const FUND_META = [
+  ["elliott", "Elliott Investment Management", "EL", "#1b3a6b"],
+  ["pershing-square", "Pershing Square Capital Management", "PS", "#0f2a44"],
+  ["starboard-value", "Starboard Value", "SV", "#b02a30"],
+  ["third-point", "Third Point", "TP", "#1f6f4a"],
+  ["coatue", "Coatue Management", "CO", "#4a4a4a"],
+  ["tiger-global", "Tiger Global Management", "TG", "#c07a1a"],
+  ["viking-global", "Viking Global Investors", "VG", "#2a5d8a"],
+  ["lone-pine", "Lone Pine Capital", "LP", "#2e6b34"],
+  ["duquesne", "Duquesne Family Office", "DQ", "#5b3a8c"],
+  ["appaloosa", "Appaloosa Management", "AP", "#8c2f4a"],
+  ["point72", "Point72 Asset Management", "72", "#222222"]
+];
+const FUND_BADGE = {};
+FUND_META.forEach(m => { FUND_BADGE[m[0]] = [m[2], m[3]]; FUND_BADGE[m[1]] = [m[2], m[3]]; });
+
+function badgeHtml(key, small) {
+  const b = FUND_BADGE[key];
+  if (!b) return "";
+  return '<span class="logo-badge' + (small ? " sm" : "") + '" style="background:' + b[1] + '">' + b[0] + "</span>";
+}
+
 async function loadJson(path) {
   const res = await fetch(path);
   if (!res.ok) throw new Error(path + ": " + res.status);
@@ -62,7 +92,7 @@ function renderFeed(data) {
     return;
   }
   const rows = data.items.map(i =>
-    "<tr><td>" + i.filed_at + "</td><td>" + i.fund + "</td><td>" + i.form + "</td><td>" +
+    "<tr><td>" + i.filed_at + '</td><td class="fund-cell">' + badgeHtml(i.fund_slug || i.fund, true) + i.fund + "</td><td>" + i.form + "</td><td>" +
     (i.subject_company || "—") + "</td><td>" +
     (i.percent_of_class != null ? i.percent_of_class + "%" : "—") +
     '</td><td><a href="' + i.edgar_url + '">EDGAR</a></td></tr>').join("");
@@ -75,10 +105,12 @@ function renderFunds(data) {
     el.innerHTML = '<p class="empty">データなし。</p>';
     return;
   }
-  el.innerHTML = data.funds.map(f =>
-    '<div class="card"><h3>' + f.name + '</h3><span class="tag">' + (CATEGORY_LABEL[f.category] || f.category) +
-    "</span><p>" + (f.note || "") + "</p><p>CIK: " + (f.cik || "未確定") + "</p>" +
-    '<p><a href="#" data-slug="' + f.slug + '" class="fund-detail-link">13F 詳細</a></p></div>').join("");
+  el.innerHTML = data.funds.map(f => {
+    return '<div class="card"><div class="fund-head">' + badgeHtml(f.slug) + "<h3>" + f.name + "</h3></div>" +
+      '<span class="tag">' + (CATEGORY_LABEL[f.category] || f.category) +
+      "</span><p>" + (f.note || "") + "</p><p>CIK: " + (f.cik || "未確定") + "</p>" +
+      '<p><a href="#" data-slug="' + f.slug + '" class="fund-detail-link">13F 詳細</a></p></div>';
+  }).join("");
   el.querySelectorAll(".fund-detail-link").forEach(a => {
     a.addEventListener("click", ev => { ev.preventDefault(); loadFundDetail(a.dataset.slug); });
   });
@@ -92,8 +124,11 @@ function renderConsensus(data) {
   }
   const rows = data.items.map(i =>
     "<tr><td>" + (i.ticker || i.name || "—") + "</td><td>" + (i.name || "—") + "</td><td>" +
-    (i.sector || "未分類") + "</td><td>" + i.fund_count + "</td><td>" + i.funds.join(", ") + "</td></tr>").join("");
-  el.innerHTML = "<p>対象四半期: " + (data.period || "—") + "</p><table><tr><th>銘柄</th><th>会社名</th><th>セクター</th><th>ファンド数</th><th>ファンド</th></tr>" + rows + "</table>";
+    (i.sector || "未分類") + "</td><td>" + i.fund_count + "</td><td>" +
+    i.funds.map(f => badgeHtml(f, true) + f).join("<br>") + "</td></tr>").join("");
+  el.innerHTML = "<p>対象四半期: " + (data.period || "—") +
+    "</p><p class=\"empty\">セクターの「未分類」は外国株・ETF・転換社債など株式GICSの対象外です。金額は除外せず開示しています。</p>" +
+    "<table><tr><th>銘柄</th><th>会社名</th><th>セクター</th><th>ファンド数</th><th>ファンド</th></tr>" + rows + "</table>";
 }
 
 function renderSectorFlow(data) {

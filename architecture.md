@@ -115,6 +115,14 @@ watchlist の写し + ファンド別最終更新日時。表示側のファン�
 セクター分類は `scripts/sp500_gics.json`（`{ticker: sector}`、取得元と取得日を完了報告に明記）の GICS 分類を使う。
 同ファイルが無い場合は全て「未分類」として金額を開示し、黙って除外しない。
 
+ticker 解決の順序: 13F の CUSIP → `scripts/cusip_map.json`（OpenFIGI 照会、米国上場を優先選択）→ 未解決分は SEC company_tickers.json の社名照合。
+セクター解決の順序: S&P 500 構成銘柄は Wikipedia 一覧の GICS、その他は SEC submissions の SIC からの読み替え。
+それでも「未分類」が残るのは以下のいずれかであり、欠落ではなく対象外である。金額は開示したまま除外しない。
+- 外国株（CINS: 先頭 N・G・L など、OpenFIGI・SEC いずれにも米国 ticker が無いもの）
+- ETF（EWY・EWZ など。株式 GICS の対象外）
+- 転換社債・新株予約権付社債（ticker 欄に `GOOGL 6.25 05/15/29` のような債券表記が入る）
+- 端株・ワラント等の特殊コード（`ROKU*`、`TIC` など）
+
 ### docs/data/funds/\<slug\>.json（Phase 2: scripts/fetch_13f.py が生成）
 
 ```json

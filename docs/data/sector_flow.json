@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-05T13:36:23+00:00",
+  "generated_at": "2026-12-06T12:39:48+00:00",
   "period": "2026-09-30",
   "items": [
     {
-      "sector": "未分類",
-      "total_value": 139077384321,
+      "sector": "Information Technology",
+      "total_value": 59008215414,
       "change_value": null,
       "change_rate": null,
       "buying_funds": [
@@ -20,9 +20,189 @@
         "Viking Global Investors"
       ],
       "buying_fund_count": 10
+    },
+    {
+      "sector": "Financials",
+      "total_value": 14547914826,
+      "change_value": null,
+      "change_rate": null,
+      "buying_funds": [
+        "Coatue Management",
+        "Duquesne Family Office",
+        "Elliott Investment Management",
+        "Lone Pine Capital",
+        "Point72 Asset Management",
+        "Starboard Value",
+        "Third Point",
+        "Tiger Global Management",
+        "Viking Global Investors"
+      ],
+      "buying_fund_count": 9
+    },
+    {
+      "sector": "Communication Services",
+      "total_value": 12470096521,
+      "change_value": null,
+      "change_rate": null,
+      "buying_funds": [
+        "Appaloosa Management",
+        "Coatue Management",
+        "Duquesne Family Office",
+        "Lone Pine Capital",
+        "Point72 Asset Management",
+        "Starboard Value",
+        "Third Point",
+        "Tiger Global Management",
+        "Viking Global Investors"
+      ],
+      "buying_fund_count": 9
+    },
+    {
+      "sector": "Consumer Discretionary",
+      "total_value": 12343783393,
+      "change_value": null,
+      "change_rate": null,
+      "buying_funds": [
+        "Appaloosa Management",
+        "Coatue Management",
+        "Duquesne Family Office",
+        "Lone Pine Capital",
+        "Point72 Asset Management",
+        "Tiger Global Management",
+        "Viking Global Investors"
+      ],
+      "buying_fund_count": 7
+    },
+    {
+      "sector": "Industrials",
+      "total_value": 9749391453,
+      "change_value": null,
+      "change_rate": null,
+      "buying_funds": [
+        "Appaloosa Management",
+        "Coatue Management",
+        "Duquesne Family Office",
+        "Elliott Investment Management",
+        "Lone Pine Capital",
+        "Point72 Asset Management",
+        "Starboard Value",
+        "Third Point",
+        "Tiger Global Management",
+        "Viking Global Investors"
+      ],
+      "buying_fund_count": 10
+    },
+    {
+      "sector": "未分類",
+      "total_value": 7246598624,
+      "change_value": null,
+      "change_rate": null,
+      "buying_funds": [
+        "Appaloosa Management",
+        "Coatue Management",
+        "Duquesne Family Office",
+        "Elliott Investment Management",
+        "Lone Pine Capital",
+        "Point72 Asset Management",
+        "Starboard Value",
+        "Third Point",
+        "Tiger Global Management",
+        "Viking Global Investors"
+      ],
+      "buying_fund_count": 10
+    },
+    {
+      "sector": "Health Care",
+      "total_value": 5430993628,
+      "change_value": null,
+      "change_rate": null,
+      "buying_funds": [
+        "Coatue Management",
+        "Duquesne Family Office",
+        "Lone Pine Capital",
+        "Point72 Asset Management",
+        "Third Point",
+        "Tiger Global Management",
+        "Viking Global Investors"
+      ],
+      "buying_fund_count": 7
+    },
+    {
+      "sector": "Materials",
+      "total_value": 5058498967,
+      "change_value": null,
+      "change_rate": null,
+      "buying_funds": [
+        "Duquesne Family Office",
+        "Elliott Investment Management",
+        "Lone Pine Capital",
+        "Point72 Asset Management",
+        "Starboard Value",
+        "Tiger Global Management",
+        "Viking Global Investors"
+      ],
+      "buying_fund_count": 7
+    },
+    {
+      "sector": "Energy",
+      "total_value": 4914972810,
+      "change_value": null,
+      "change_rate": null,
+      "buying_funds": [
+        "Elliott Investment Management",
+        "Point72 Asset Management"
+      ],
+      "buying_fund_count": 2
+    },
+    {
+      "sector": "Real Estate",
+      "total_value": 3443826080,
+      "change_value": null,
+      "change_rate": null,
+      "buying_funds": [
+        "Coatue Management",
+        "Elliott Investment Management",
+        "Point72 Asset Management",
+        "Viking Global Investors"
+      ],
+      "buying_fund_count": 4
+    },
+    {
+      "sector": "Utilities",
+      "total_value": 3079940995,
+      "change_value": null,
+      "change_rate": null,
+      "buying_funds": [
+        "Appaloosa Management",
+        "Coatue Management",
+        "Elliott Investment Management",
+        "Lone Pine Capital",
+        "Point72 Asset Management",
+        "Starboard Value",
+        "Third Point",
+        "Tiger Global Management",
+        "Viking Global Investors"
+      ],
+      "buying_fund_count": 9
+    },
+    {
+      "sector": "Consumer Staples",
+      "total_value": 1783151610,
+      "change_value": null,
+      "change_rate": null,
+      "buying_funds": [
+        "Coatue Management",
+        "Duquesne Family Office",
+        "Elliott Investment Management",
+        "Point72 Asset Management",
+        "Starboard Value",
+        "Third Point",
+        "Tiger Global Management"
+      ],
+      "buying_fund_count": 7
     }
   ],
-  "gics_source": null,
-  "unclassified_value": 139077384321,
-  "unclassified_ratio": 1.0
+  "gics_source": "scripts/sp500_gics.json",
+  "unclassified_value": 7246598624,
+  "unclassified_ratio": 0.052104795178447995
 }

@@ -71,12 +71,11 @@ def main() -> int:
         e["fund_count"] = len(e["funds"])
         key = e["ticker"] or ""
         e["sector"] = gics.get(key, UNCLASSIFIED)
-    # 名称解決の補完
+    # 名称解決の補完: ticker 補完後にセクターも付け直す
     for cusip, e in agg.items():
         if not e["ticker"]:
             e["ticker"] = (cmap.get(cusip) or {}).get("ticker")
-        if not e.get("sector"):
-            e["sector"] = gics.get(e["ticker"] or "", UNCLASSIFIED)
+        e["sector"] = gics.get(e["ticker"] or "", UNCLASSIFIED)
     items = [e for e in agg.values() if e["fund_count"] >= 2]
     items.sort(key=lambda x: (-x["fund_count"], -(x["value_increase"] or 0)))
     for e in items:
@@ -87,19 +86,23 @@ def main() -> int:
                     "note": "Add の金額増加は当期保有全額で合算(前期金額の近似をしない)"},
                    ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
+    def ticker_of(h) -> str:
+        # funds/*.json の ticker は null のことがあるため cusip_map で補完する
+        return h.get("ticker") or (cmap.get(h.get("cusip") or "") or {}).get("ticker") or ""
+
     # セクターフロー: 当期 top_holdings + changes の全保有を funds/*.json から集計
     sec: dict = {}
     for d in [x for x in fund_docs if not period or x.get("period") == period]:
         seen = set()
         for h in (d.get("top_holdings") or []):
-            t = h.get("ticker") or ""
+            t = ticker_of(h)
             s = gics.get(t, UNCLASSIFIED)
             e = sec.setdefault(s, {"sector": s, "total_value": 0, "funds_buying": set()})
             e["total_value"] += h.get("value") or 0
             seen.add(s)
         for kind in ("new", "add"):
             for h in (d.get("changes") or {}).get(kind, []):
-                s = gics.get(h.get("ticker") or "", UNCLASSIFIED)
+                s = gics.get(ticker_of(h), UNCLASSIFIED)
                 e = sec.setdefault(s, {"sector": s, "total_value": 0, "funds_buying": set()})
                 e["funds_buying"].add(d.get("fund"))
     rows = []
