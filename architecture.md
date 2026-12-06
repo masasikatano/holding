@@ -35,6 +35,18 @@ S&P 500 構成銘柄のスイングトレード（数日〜数ヶ月）におい
 （火〜土 07:00 JST。米国平日分の提出を翌朝 JST に回収する）。
 `.github/workflows/` は使わない。変更があったときだけ commit する。変更なしの日は無言で終わる。
 
+### VM 側の初回設定
+
+1. `git clone` で `~/holding` を作成し、`chmod +x run_update.sh`。
+2. push 認証を用意する（SSH 鍵かトークン付き URL。dsbd 等と同じ方式）。
+3. cron に追加し、手動で `~/holding/run_update.sh` を1回実行して `update.log` と Pages 反映を確認する。
+
+### 辞書の運用（手元育成・VM では更新しない）
+
+- `scripts/cusip_map.json` と `scripts/sp500_gics.json` は手元で育てて push する。
+- `run_update.sh` は `git add` 対象に含めない。VM 側で `fetch_13f.py` が辞書を更新しても、次の `reset --hard` で破棄される。
+- 新規 CUSIP（未分類の増加）が出たら手元で OpenFIGI・SEC 照合して辞書に追記し、コンセンサスを再生成して push する。
+
 ## JSON スキーマ（docs/data/）
 
 ### latest_13d.json
