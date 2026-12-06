@@ -11,7 +11,7 @@
 
 ## 日次更新の確認
 
-- Oracle Cloud VM の cron が `0 7 * * 2-6 ~/holding/run_update.sh >> ~/holding/update.log 2>&1` で走る。失敗時は VM の `~/holding/update.log` で、EDGAR 側のエラーか watchlist の問題かを切り分ける。
+- Oracle Cloud VM の cron が `0 21 * * 2-6 ~/holding/run_update.sh >> ~/holding/update.log 2>&1` で走る。失敗時は VM の `~/holding/update.log` で、EDGAR 側のエラーか watchlist の問題かを切り分ける。
 - 変更なしの日は commit されないのが正常。
 
 ## 異常時の扱い
