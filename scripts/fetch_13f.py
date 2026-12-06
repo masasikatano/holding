@@ -71,7 +71,11 @@ def fetch_json(url: str) -> dict:
 
 
 def fetch_text(url: str) -> str:
-    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+    # www.sec.gov は UA のみだと 403 になるため fetch_edgar.py と同じヘッダを付ける
+    req = urllib.request.Request(
+        url,
+        headers={"User-Agent": USER_AGENT, "Accept": "*/*", "Host": "www.sec.gov"},
+    )
     with urllib.request.urlopen(req, timeout=60) as resp:
         raw = resp.read()
     for enc in ("utf-8", "latin-1"):
