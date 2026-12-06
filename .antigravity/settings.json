@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 scripts/*)",
+      "Bash(bash run_update.sh)",
+      "Read(docs/data/*)",
+      "Read(scripts/*)",
+      "Read(architecture.md)"
+    ],
+    "deny": []
+  }
+}

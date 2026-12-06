@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+update.log
+data/snapshots/
+docs/data/funds/
+node_modules/
+.DS_Store

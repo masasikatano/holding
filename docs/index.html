@@ -126,6 +126,7 @@ async function loadFundDetail(slug) {
   try {
     const feed = await loadJson("data/latest_13d.json");
     renderFeed(feed);
+    if (feed.items && feed.items.length > 0) document.getElementById("status-notice").style.display = "none";
     if (feed.generated_at) document.getElementById("generated-at").textContent = feed.generated_at;
   } catch (e) {
     document.getElementById("feed-13d").innerHTML = '<p class="empty">読み込みに失敗しました。</p>';

@@ -18,6 +18,14 @@ S&P 500 のスイングトレードの材料として、米国の有力ファン
 | `run_update.sh` | 日次更新（Oracle Cloud VM の cron から実行。dsbd と同じ形式） |
 | `architecture.md` | 仕様の正本 |
 
+## ローカルで確認する
+
+ビルド不要の静的サイトです。リポジトリ直下で以下を実行し、ブラウザで http://localhost:8000/docs/ を開きます。
+
+```bash
+python3 -m http.server 8000
+```
+
 ## 注意
 
 - 13F には空売りポジションは記載されません。現物ロングのみです。
