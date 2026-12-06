@@ -13,7 +13,7 @@
     "29444U700": {
       "name": "EQUINIX INC",
       "cusip": "29444U700",
-      "ticker": null,
+      "ticker": "EQIX",
       "value": 151737000,
       "shares": 150000,
       "share_type": "SH",
@@ -22,7 +22,7 @@
     "29786A106": {
       "name": "ETSY INC",
       "cusip": "29786A106",
-      "ticker": null,
+      "ticker": "ETSY",
       "value": 357450000,
       "shares": 5000000,
       "share_type": "SH",
@@ -31,7 +31,7 @@
     "40415F101": {
       "name": "HDFC BANK LTD",
       "cusip": "40415F101",
-      "ticker": null,
+      "ticker": "HDB",
       "value": 20798808,
       "shares": 931012,
       "share_type": "SH",
@@ -40,7 +40,7 @@
     "42824C109": {
       "name": "HEWLETT PACKARD ENTERPRISE C",
       "cusip": "42824C109",
-      "ticker": null,
+      "ticker": "HPE",
       "value": 1725030000,
       "shares": 27000000,
       "share_type": "SH",
@@ -58,7 +58,7 @@
     "68390D106": {
       "name": "OR ROYALTIES INC.",
       "cusip": "68390D106",
-      "ticker": null,
+      "ticker": "OR",
       "value": 106831740,
       "shares": 3111000,
       "share_type": "SH",
@@ -67,7 +67,7 @@
     "70959W103": {
       "name": "PENSKE AUTOMOTIVE GRP INC",
       "cusip": "70959W103",
-      "ticker": null,
+      "ticker": "PAG",
       "value": 910746,
       "shares": 4546,
       "share_type": "SH",
@@ -76,7 +76,7 @@
     "713448108": {
       "name": "PEPSICO INC",
       "cusip": "713448108",
-      "ticker": null,
+      "ticker": "PEP",
       "value": 161568000,
       "shares": 1275000,
       "share_type": "SH",
@@ -85,7 +85,7 @@
     "718546104": {
       "name": "PHILLIPS 66",
       "cusip": "718546104",
-      "ticker": null,
+      "ticker": "PSX",
       "value": 4914972810,
       "shares": 19251000,
       "share_type": "SH",
@@ -94,7 +94,7 @@
     "72352L106": {
       "name": "PINTEREST INC",
       "cusip": "72352L106",
-      "ticker": null,
+      "ticker": "PINS",
       "value": 528920000,
       "shares": 28000000,
       "share_type": "SH",
@@ -103,7 +103,7 @@
     "74768A104": {
       "name": "QUANTINUUM INC",
       "cusip": "74768A104",
-      "ticker": null,
+      "ticker": "QNT",
       "value": 7209000,
       "shares": 150000,
       "share_type": "SH",
@@ -121,7 +121,7 @@
     "844741108": {
       "name": "SOUTHWEST AIRLS CO",
       "cusip": "844741108",
-      "ticker": null,
+      "ticker": "LUV",
       "value": 1012185120,
       "shares": 24308000,
       "share_type": "SH",
@@ -130,7 +130,7 @@
     "867224107": {
       "name": "SUNCOR ENERGY INC NEW",
       "cusip": "867224107",
-      "ticker": null,
+      "ticker": "SU",
       "value": 1999042980,
       "shares": 29454000,
       "share_type": "SH",
@@ -148,7 +148,7 @@
     "89679M104": {
       "name": "TRIPLE FLAG PRECIOUS METAL",
       "cusip": "89679M104",
-      "ticker": null,
+      "ticker": "TFPM",
       "value": 4105171693,
       "shares": 133241535,
       "share_type": "SH",
@@ -157,7 +157,7 @@
     "912932100": {
       "name": "UNITI GROUP LLC",
       "cusip": "912932100",
-      "ticker": null,
+      "ticker": "UNIT",
       "value": 494522395,
       "shares": 59012219,
       "share_type": "SH",
@@ -177,7 +177,7 @@
     {
       "name": "CHEVRON CORPORATION",
       "cusip": "166764100",
-      "ticker": null,
+      "ticker": "CVX",
       "value": 255262500,
       "shares": 1250000,
       "share_type": "SH",
@@ -186,7 +186,7 @@
     {
       "name": "EXXONMOBIL HOLDINGS CORP",
       "cusip": "30233Q108",
-      "ticker": null,
+      "ticker": "XOM",
       "value": 260400000,
       "shares": 1600000,
       "share_type": "SH",
@@ -195,7 +195,7 @@
     {
       "name": "INVESCO EXCHANGE TRADED FD T",
       "cusip": "46137V357",
-      "ticker": null,
+      "ticker": "RSP",
       "value": 78007500,
       "shares": 375000,
       "share_type": "SH",
@@ -213,7 +213,7 @@
     {
       "name": "ISHARES TR",
       "cusip": "464287515",
-      "ticker": null,
+      "ticker": "IGV",
       "value": 873136000,
       "shares": 8200000,
       "share_type": "SH",
@@ -222,7 +222,7 @@
     {
       "name": "ISHARES TR",
       "cusip": "464287515",
-      "ticker": null,
+      "ticker": "IGV",
       "value": 212960000,
       "shares": 2000000,
       "share_type": "SH",
@@ -240,7 +240,7 @@
     {
       "name": "ISHARES TR",
       "cusip": "464288810",
-      "ticker": null,
+      "ticker": "IHI",
       "value": 511500000,
       "shares": 10000000,
       "share_type": "SH",
@@ -249,7 +249,7 @@
     {
       "name": "ISHARES TR",
       "cusip": "464288810",
-      "ticker": null,
+      "ticker": "IHI",
       "value": 35805000,
       "shares": 700000,
       "share_type": "SH",
@@ -258,7 +258,7 @@
     {
       "name": "SELECT SECTOR SPDR TR",
       "cusip": "81369Y209",
-      "ticker": null,
+      "ticker": "XLV",
       "value": 378945000,
       "shares": 2250000,
       "share_type": "SH",
@@ -267,7 +267,7 @@
     {
       "name": "SELECT SECTOR SPDR TR",
       "cusip": "81369Y308",
-      "ticker": null,
+      "ticker": "XLP",
       "value": 902720000,
       "shares": 11200000,
       "share_type": "SH",
@@ -294,7 +294,7 @@
     {
       "name": "SPDR SERIES TRUST",
       "cusip": "78464A631",
-      "ticker": null,
+      "ticker": "XAR",
       "value": 346875000,
       "shares": 1500000,
       "share_type": "SH",
@@ -330,7 +330,7 @@
     {
       "name": "VANECK ETF TRUST",
       "cusip": "92189F106",
-      "ticker": null,
+      "ticker": "GDX",
       "value": 864830000,
       "shares": 9850000,
       "share_type": "SH",
@@ -339,7 +339,7 @@
     {
       "name": "VANECK ETF TRUST",
       "cusip": "92189F106",
-      "ticker": null,
+      "ticker": "GDX",
       "value": 353395000,
       "shares": 4025000,
       "share_type": "SH",
@@ -348,7 +348,7 @@
     {
       "name": "VANECK ETF TRUST",
       "cusip": "92189F676",
-      "ticker": null,
+      "ticker": "SMH",
       "value": 487200000,
       "shares": 800000,
       "share_type": "SH",
@@ -364,5 +364,5 @@
       "put_call": "Put"
     }
   ],
-  "generated_at": "2026-12-05T13:34:12+00:00"
+  "generated_at": "2026-12-06T12:54:57+00:00"
 }

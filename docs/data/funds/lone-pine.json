@@ -14,7 +14,7 @@
     {
       "name": "AMAZON COM INC",
       "cusip": "023135106",
-      "ticker": null,
+      "ticker": "AMZN",
       "value": 1394866773,
       "shares": 5598502,
       "share_type": "SH",
@@ -23,7 +23,7 @@
     {
       "name": "DANAHER CORP DEL",
       "cusip": "235851102",
-      "ticker": null,
+      "ticker": "DHR",
       "value": 1095168397,
       "shares": 4943211,
       "share_type": "SH",
@@ -32,7 +32,7 @@
     {
       "name": "META PLATFORMS INC",
       "cusip": "30303M102",
-      "ticker": null,
+      "ticker": "META",
       "value": 908445314,
       "shares": 1252717,
       "share_type": "SH",
@@ -41,7 +41,7 @@
     {
       "name": "VISA INC",
       "cusip": "92826C839",
-      "ticker": null,
+      "ticker": "V",
       "value": 801202054,
       "shares": 2229711,
       "share_type": "SH",
@@ -50,7 +50,7 @@
     {
       "name": "TAIWAN SEMICONDUCTOR MANUFAC",
       "cusip": "874039100",
-      "ticker": null,
+      "ticker": "TSM",
       "value": 782875414,
       "shares": 1716117,
       "share_type": "SH",
@@ -59,7 +59,7 @@
     {
       "name": "ASML HLDG NV",
       "cusip": "N07059210",
-      "ticker": null,
+      "ticker": "ASML",
       "value": 773421851,
       "shares": 426911,
       "share_type": "SH",
@@ -68,7 +68,7 @@
     {
       "name": "ALPHABET INC",
       "cusip": "02079K305",
-      "ticker": null,
+      "ticker": "GOOGL",
       "value": 742724206,
       "shares": 2158580,
       "share_type": "SH",
@@ -77,7 +77,7 @@
     {
       "name": "INTEL CORP",
       "cusip": "458140100",
-      "ticker": null,
+      "ticker": "INTC",
       "value": 720689158,
       "shares": 5994254,
       "share_type": "SH",
@@ -86,7 +86,7 @@
     {
       "name": "THERMO FISHER SCIENTIFIC INC",
       "cusip": "883556102",
-      "ticker": null,
+      "ticker": "TMO",
       "value": 672812884,
       "shares": 996686,
       "share_type": "SH",
@@ -95,7 +95,7 @@
     {
       "name": "MCKESSON CORP",
       "cusip": "58155Q103",
-      "ticker": null,
+      "ticker": "MCK",
       "value": 648572006,
       "shares": 759621,
       "share_type": "SH",
@@ -104,7 +104,7 @@
     {
       "name": "NU HLDGS LTD",
       "cusip": "G6683N103",
-      "ticker": null,
+      "ticker": "NU",
       "value": 601599288,
       "shares": 47519691,
       "share_type": "SH",
@@ -113,7 +113,7 @@
     {
       "name": "LPL FINL HLDGS INC",
       "cusip": "50212V100",
-      "ticker": null,
+      "ticker": "LPLA",
       "value": 590738630,
       "shares": 1931781,
       "share_type": "SH",
@@ -122,7 +122,7 @@
     {
       "name": "CARPENTER TECHNOLOGY CORP",
       "cusip": "144285103",
-      "ticker": null,
+      "ticker": "CRS",
       "value": 552211885,
       "shares": 1420225,
       "share_type": "SH",
@@ -131,7 +131,7 @@
     {
       "name": "MEDLINE INC",
       "cusip": "58507V107",
-      "ticker": null,
+      "ticker": "MDLN",
       "value": 497839339,
       "shares": 14346955,
       "share_type": "SH",
@@ -140,7 +140,7 @@
     {
       "name": "KKR & CO INC",
       "cusip": "48251W104",
-      "ticker": null,
+      "ticker": "KKR",
       "value": 472597194,
       "shares": 5176311,
       "share_type": "SH",
@@ -149,7 +149,7 @@
     {
       "name": "US FOODS HLDG CORP",
       "cusip": "912008109",
-      "ticker": null,
+      "ticker": "USFD",
       "value": 407763316,
       "shares": 4422116,
       "share_type": "SH",
@@ -158,7 +158,7 @@
     {
       "name": "TERADYNE INC",
       "cusip": "880770102",
-      "ticker": null,
+      "ticker": "TER",
       "value": 394767658,
       "shares": 984679,
       "share_type": "SH",
@@ -167,7 +167,7 @@
     {
       "name": "INTERACTIVE BROKERS GROUP IN",
       "cusip": "45841N107",
-      "ticker": null,
+      "ticker": "IBKR",
       "value": 371799690,
       "shares": 4352607,
       "share_type": "SH",
@@ -196,7 +196,7 @@
     "new": [
       {
         "cusip": "023135106",
-        "ticker": null,
+        "ticker": "AMZN",
         "name": "AMAZON COM INC",
         "value": 1394866773,
         "shares": 5598502,
@@ -204,7 +204,7 @@
       },
       {
         "cusip": "235851102",
-        "ticker": null,
+        "ticker": "DHR",
         "name": "DANAHER CORP DEL",
         "value": 1095168397,
         "shares": 4943211,
@@ -212,7 +212,7 @@
       },
       {
         "cusip": "30303M102",
-        "ticker": null,
+        "ticker": "META",
         "name": "META PLATFORMS INC",
         "value": 908445314,
         "shares": 1252717,
@@ -220,7 +220,7 @@
       },
       {
         "cusip": "92826C839",
-        "ticker": null,
+        "ticker": "V",
         "name": "VISA INC",
         "value": 801202054,
         "shares": 2229711,
@@ -228,7 +228,7 @@
       },
       {
         "cusip": "874039100",
-        "ticker": null,
+        "ticker": "TSM",
         "name": "TAIWAN SEMICONDUCTOR MANUFAC",
         "value": 782875414,
         "shares": 1716117,
@@ -236,7 +236,7 @@
       },
       {
         "cusip": "N07059210",
-        "ticker": null,
+        "ticker": "ASML",
         "name": "ASML HLDG NV",
         "value": 773421851,
         "shares": 426911,
@@ -244,7 +244,7 @@
       },
       {
         "cusip": "02079K305",
-        "ticker": null,
+        "ticker": "GOOGL",
         "name": "ALPHABET INC",
         "value": 742724206,
         "shares": 2158580,
@@ -252,7 +252,7 @@
       },
       {
         "cusip": "458140100",
-        "ticker": null,
+        "ticker": "INTC",
         "name": "INTEL CORP",
         "value": 720689158,
         "shares": 5994254,
@@ -260,7 +260,7 @@
       },
       {
         "cusip": "883556102",
-        "ticker": null,
+        "ticker": "TMO",
         "name": "THERMO FISHER SCIENTIFIC INC",
         "value": 672812884,
         "shares": 996686,
@@ -268,7 +268,7 @@
       },
       {
         "cusip": "58155Q103",
-        "ticker": null,
+        "ticker": "MCK",
         "name": "MCKESSON CORP",
         "value": 648572006,
         "shares": 759621,
@@ -276,7 +276,7 @@
       },
       {
         "cusip": "G6683N103",
-        "ticker": null,
+        "ticker": "NU",
         "name": "NU HLDGS LTD",
         "value": 601599288,
         "shares": 47519691,
@@ -284,7 +284,7 @@
       },
       {
         "cusip": "50212V100",
-        "ticker": null,
+        "ticker": "LPLA",
         "name": "LPL FINL HLDGS INC",
         "value": 590738630,
         "shares": 1931781,
@@ -292,7 +292,7 @@
       },
       {
         "cusip": "144285103",
-        "ticker": null,
+        "ticker": "CRS",
         "name": "CARPENTER TECHNOLOGY CORP",
         "value": 552211885,
         "shares": 1420225,
@@ -300,7 +300,7 @@
       },
       {
         "cusip": "58507V107",
-        "ticker": null,
+        "ticker": "MDLN",
         "name": "MEDLINE INC",
         "value": 497839339,
         "shares": 14346955,
@@ -308,7 +308,7 @@
       },
       {
         "cusip": "48251W104",
-        "ticker": null,
+        "ticker": "KKR",
         "name": "KKR & CO INC",
         "value": 472597194,
         "shares": 5176311,
@@ -316,7 +316,7 @@
       },
       {
         "cusip": "912008109",
-        "ticker": null,
+        "ticker": "USFD",
         "name": "US FOODS HLDG CORP",
         "value": 407763316,
         "shares": 4422116,
@@ -324,7 +324,7 @@
       },
       {
         "cusip": "880770102",
-        "ticker": null,
+        "ticker": "TER",
         "name": "TERADYNE INC",
         "value": 394767658,
         "shares": 984679,
@@ -332,7 +332,7 @@
       },
       {
         "cusip": "45841N107",
-        "ticker": null,
+        "ticker": "IBKR",
         "name": "INTERACTIVE BROKERS GROUP IN",
         "value": 371799690,
         "shares": 4352607,
@@ -356,7 +356,7 @@
       },
       {
         "cusip": "184496107",
-        "ticker": null,
+        "ticker": "CLH",
         "name": "CLEAN HARBORS INC",
         "value": 338619768,
         "shares": 1091512,
@@ -364,7 +364,7 @@
       },
       {
         "cusip": "71377A103",
-        "ticker": null,
+        "ticker": "PFGC",
         "name": "PERFORMANCE FOOD GROUP CO",
         "value": 337734310,
         "shares": 3690682,
@@ -372,7 +372,7 @@
       },
       {
         "cusip": "146869102",
-        "ticker": null,
+        "ticker": "CVNA",
         "name": "CARVANA CO",
         "value": 321040960,
         "shares": 5133370,
@@ -380,7 +380,7 @@
       },
       {
         "cusip": "58733R102",
-        "ticker": null,
+        "ticker": "MELI",
         "name": "MERCADOLIBRE INC",
         "value": 296251028,
         "shares": 171389,
@@ -388,7 +388,7 @@
       },
       {
         "cusip": "81141R100",
-        "ticker": null,
+        "ticker": "SE",
         "name": "SEA LTD",
         "value": 283925224,
         "shares": 2916241,
@@ -396,7 +396,7 @@
       },
       {
         "cusip": "17253J106",
-        "ticker": null,
+        "ticker": "CIFR",
         "name": "CIPHER DIGITAL INC",
         "value": 165519293,
         "shares": 10459355,
@@ -404,7 +404,7 @@
       },
       {
         "cusip": "44812J104",
-        "ticker": null,
+        "ticker": "HUT",
         "name": "HUT 8 CORP",
         "value": 162695593,
         "shares": 1889612,
@@ -412,7 +412,7 @@
       },
       {
         "cusip": "88080T104",
-        "ticker": null,
+        "ticker": "WULF",
         "name": "TERAWULF INC",
         "value": 156022296,
         "shares": 10542047,
@@ -420,7 +420,7 @@
       },
       {
         "cusip": "038222105",
-        "ticker": null,
+        "ticker": "AMAT",
         "name": "APPLIED MATLS INC",
         "value": 48300352,
         "shares": 94451,
@@ -428,7 +428,7 @@
       },
       {
         "cusip": "50012A108",
-        "ticker": null,
+        "ticker": "KGS",
         "name": "KODIAK GAS SVCS INC",
         "value": 44763358,
         "shares": 845070,
@@ -436,7 +436,7 @@
       },
       {
         "cusip": "778920306",
-        "ticker": null,
+        "ticker": "SHAZ",
         "name": "SHARONAI HOLDINGS INC",
         "value": 41706647,
         "shares": 763858,
@@ -448,5 +448,5 @@
     "reduce": []
   },
   "options_count": 0,
-  "generated_at": "2026-12-05T13:36:23+00:00"
+  "generated_at": "2026-12-06T12:55:11+00:00"
 }

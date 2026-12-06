@@ -14,7 +14,7 @@
     {
       "name": "PHILLIPS 66",
       "cusip": "718546104",
-      "ticker": null,
+      "ticker": "PSX",
       "value": 4914972810,
       "shares": 19251000,
       "share_type": "SH",
@@ -23,7 +23,7 @@
     {
       "name": "TRIPLE FLAG PRECIOUS METAL",
       "cusip": "89679M104",
-      "ticker": null,
+      "ticker": "TFPM",
       "value": 4105171693,
       "shares": 133241535,
       "share_type": "SH",
@@ -32,7 +32,7 @@
     {
       "name": "SUNCOR ENERGY INC NEW",
       "cusip": "867224107",
-      "ticker": null,
+      "ticker": "SU",
       "value": 1999042980,
       "shares": 29454000,
       "share_type": "SH",
@@ -41,7 +41,7 @@
     {
       "name": "HEWLETT PACKARD ENTERPRISE C",
       "cusip": "42824C109",
-      "ticker": null,
+      "ticker": "HPE",
       "value": 1725030000,
       "shares": 27000000,
       "share_type": "SH",
@@ -50,7 +50,7 @@
     {
       "name": "SOUTHWEST AIRLS CO",
       "cusip": "844741108",
-      "ticker": null,
+      "ticker": "LUV",
       "value": 1012185120,
       "shares": 24308000,
       "share_type": "SH",
@@ -59,7 +59,7 @@
     {
       "name": "PINTEREST INC",
       "cusip": "72352L106",
-      "ticker": null,
+      "ticker": "PINS",
       "value": 528920000,
       "shares": 28000000,
       "share_type": "SH",
@@ -68,7 +68,7 @@
     {
       "name": "UNITI GROUP LLC",
       "cusip": "912932100",
-      "ticker": null,
+      "ticker": "UNIT",
       "value": 494522395,
       "shares": 59012219,
       "share_type": "SH",
@@ -77,7 +77,7 @@
     {
       "name": "ETSY INC",
       "cusip": "29786A106",
-      "ticker": null,
+      "ticker": "ETSY",
       "value": 357450000,
       "shares": 5000000,
       "share_type": "SH",
@@ -95,7 +95,7 @@
     {
       "name": "PEPSICO INC",
       "cusip": "713448108",
-      "ticker": null,
+      "ticker": "PEP",
       "value": 161568000,
       "shares": 1275000,
       "share_type": "SH",
@@ -104,7 +104,7 @@
     {
       "name": "EQUINIX INC",
       "cusip": "29444U700",
-      "ticker": null,
+      "ticker": "EQIX",
       "value": 151737000,
       "shares": 150000,
       "share_type": "SH",
@@ -122,7 +122,7 @@
     {
       "name": "OR ROYALTIES INC.",
       "cusip": "68390D106",
-      "ticker": null,
+      "ticker": "OR",
       "value": 106831740,
       "shares": 3111000,
       "share_type": "SH",
@@ -140,7 +140,7 @@
     {
       "name": "HDFC BANK LTD",
       "cusip": "40415F101",
-      "ticker": null,
+      "ticker": "HDB",
       "value": 20798808,
       "shares": 931012,
       "share_type": "SH",
@@ -149,7 +149,7 @@
     {
       "name": "QUANTINUUM INC",
       "cusip": "74768A104",
-      "ticker": null,
+      "ticker": "QNT",
       "value": 7209000,
       "shares": 150000,
       "share_type": "SH",
@@ -158,7 +158,7 @@
     {
       "name": "PENSKE AUTOMOTIVE GRP INC",
       "cusip": "70959W103",
-      "ticker": null,
+      "ticker": "PAG",
       "value": 910746,
       "shares": 4546,
       "share_type": "SH",
@@ -169,7 +169,7 @@
     "new": [
       {
         "cusip": "718546104",
-        "ticker": null,
+        "ticker": "PSX",
         "name": "PHILLIPS 66",
         "value": 4914972810,
         "shares": 19251000,
@@ -177,7 +177,7 @@
       },
       {
         "cusip": "89679M104",
-        "ticker": null,
+        "ticker": "TFPM",
         "name": "TRIPLE FLAG PRECIOUS METAL",
         "value": 4105171693,
         "shares": 133241535,
@@ -185,7 +185,7 @@
       },
       {
         "cusip": "867224107",
-        "ticker": null,
+        "ticker": "SU",
         "name": "SUNCOR ENERGY INC NEW",
         "value": 1999042980,
         "shares": 29454000,
@@ -193,7 +193,7 @@
       },
       {
         "cusip": "42824C109",
-        "ticker": null,
+        "ticker": "HPE",
         "name": "HEWLETT PACKARD ENTERPRISE C",
         "value": 1725030000,
         "shares": 27000000,
@@ -201,7 +201,7 @@
       },
       {
         "cusip": "844741108",
-        "ticker": null,
+        "ticker": "LUV",
         "name": "SOUTHWEST AIRLS CO",
         "value": 1012185120,
         "shares": 24308000,
@@ -209,7 +209,7 @@
       },
       {
         "cusip": "72352L106",
-        "ticker": null,
+        "ticker": "PINS",
         "name": "PINTEREST INC",
         "value": 528920000,
         "shares": 28000000,
@@ -217,7 +217,7 @@
       },
       {
         "cusip": "912932100",
-        "ticker": null,
+        "ticker": "UNIT",
         "name": "UNITI GROUP LLC",
         "value": 494522395,
         "shares": 59012219,
@@ -225,7 +225,7 @@
       },
       {
         "cusip": "29786A106",
-        "ticker": null,
+        "ticker": "ETSY",
         "name": "ETSY INC",
         "value": 357450000,
         "shares": 5000000,
@@ -241,7 +241,7 @@
       },
       {
         "cusip": "713448108",
-        "ticker": null,
+        "ticker": "PEP",
         "name": "PEPSICO INC",
         "value": 161568000,
         "shares": 1275000,
@@ -249,7 +249,7 @@
       },
       {
         "cusip": "29444U700",
-        "ticker": null,
+        "ticker": "EQIX",
         "name": "EQUINIX INC",
         "value": 151737000,
         "shares": 150000,
@@ -265,7 +265,7 @@
       },
       {
         "cusip": "68390D106",
-        "ticker": null,
+        "ticker": "OR",
         "name": "OR ROYALTIES INC.",
         "value": 106831740,
         "shares": 3111000,
@@ -281,7 +281,7 @@
       },
       {
         "cusip": "40415F101",
-        "ticker": null,
+        "ticker": "HDB",
         "name": "HDFC BANK LTD",
         "value": 20798808,
         "shares": 931012,
@@ -289,7 +289,7 @@
       },
       {
         "cusip": "74768A104",
-        "ticker": null,
+        "ticker": "QNT",
         "name": "QUANTINUUM INC",
         "value": 7209000,
         "shares": 150000,
@@ -297,7 +297,7 @@
       },
       {
         "cusip": "70959W103",
-        "ticker": null,
+        "ticker": "PAG",
         "name": "PENSKE AUTOMOTIVE GRP INC",
         "value": 910746,
         "shares": 4546,
@@ -309,5 +309,5 @@
     "reduce": []
   },
   "options_count": 22,
-  "generated_at": "2026-12-05T13:36:23+00:00"
+  "generated_at": "2026-12-06T12:54:57+00:00"
 }

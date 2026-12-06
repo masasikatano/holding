@@ -13,7 +13,7 @@
     "02079K305": {
       "name": "ALPHABET INC",
       "cusip": "02079K305",
-      "ticker": null,
+      "ticker": "GOOGL",
       "value": 9310043,
       "shares": 32376,
       "share_type": "SH",
@@ -22,7 +22,7 @@
     "02079K107": {
       "name": "ALPHABET INC",
       "cusip": "02079K107",
-      "ticker": null,
+      "ticker": "GOOG",
       "value": 89421720,
       "shares": 311726,
       "share_type": "SH",
@@ -31,7 +31,7 @@
     "023135106": {
       "name": "AMAZON COM INC",
       "cusip": "023135106",
-      "ticker": null,
+      "ticker": "AMZN",
       "value": 2385104083,
       "shares": 11451981,
       "share_type": "SH",
@@ -40,7 +40,7 @@
     "11271J107": {
       "name": "BROOKFIELD CORP",
       "cusip": "11271J107",
-      "ticker": null,
+      "ticker": "BAMAA",
       "value": 2415946008,
       "shares": 59697208,
       "share_type": "SH",
@@ -49,7 +49,7 @@
     "42806J700": {
       "name": "HERTZ GLOBAL HLDGS INC",
       "cusip": "42806J700",
-      "ticker": null,
+      "ticker": "HTZ",
       "value": 70261595,
       "shares": 15241127,
       "share_type": "SH",
@@ -58,7 +58,7 @@
     "44267T102": {
       "name": "HOWARD HUGHES HOLDINGS INC",
       "cusip": "44267T102",
-      "ticker": null,
+      "ticker": "HHH",
       "value": 1192581569,
       "shares": 18852064,
       "share_type": "SH",
@@ -67,7 +67,7 @@
     "30303M102": {
       "name": "META PLATFORMS INC",
       "cusip": "30303M102",
-      "ticker": null,
+      "ticker": "META",
       "value": 1522358404,
       "shares": 2660861,
       "share_type": "SH",
@@ -76,7 +76,7 @@
     "594918104": {
       "name": "MICROSOFT CORP",
       "cusip": "594918104",
-      "ticker": null,
+      "ticker": "MSFT",
       "value": 2092970053,
       "shares": 5654078,
       "share_type": "SH",
@@ -85,7 +85,7 @@
     "76131D103": {
       "name": "RESTAURANT BRANDS INTL INC",
       "cusip": "76131D103",
-      "ticker": null,
+      "ticker": "QSR",
       "value": 1673501194,
       "shares": 22645483,
       "share_type": "SH",
@@ -94,7 +94,7 @@
     "812215200": {
       "name": "SEAPORT ENTMT GROUP INC",
       "cusip": "812215200",
-      "ticker": null,
+      "ticker": "SEG",
       "value": 107910794,
       "shares": 5023780,
       "share_type": "SH",
@@ -103,7 +103,7 @@
     "90353T100": {
       "name": "UBER TECHNOLOGIES INC",
       "cusip": "90353T100",
-      "ticker": null,
+      "ticker": "UBER",
       "value": 2154934398,
       "shares": 29958771,
       "share_type": "SH",
@@ -111,5 +111,5 @@
     }
   },
   "options": [],
-  "generated_at": "2026-12-05T13:34:15+00:00"
+  "generated_at": "2026-12-06T12:54:59+00:00"
 }

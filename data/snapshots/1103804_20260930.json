@@ -13,7 +13,7 @@
     "88025U109": {
       "name": "10X GENOMICS INC",
       "cusip": "88025U109",
-      "ticker": null,
+      "ticker": "TXG",
       "value": 67506781,
       "shares": 747087,
       "share_type": "SH",
@@ -22,7 +22,7 @@
     "00650F109": {
       "name": "ADAPTIVE BIOTECHNOLOGIES COR",
       "cusip": "00650F109",
-      "ticker": null,
+      "ticker": "ADPT",
       "value": 866818161,
       "shares": 29993708,
       "share_type": "SH",
@@ -31,7 +31,7 @@
     "00846U101": {
       "name": "AGILENT TECHNOLOGIES INC",
       "cusip": "00846U101",
-      "ticker": null,
+      "ticker": "A",
       "value": 301776669,
       "shares": 1751359,
       "share_type": "SH",
@@ -40,7 +40,7 @@
     "009158106": {
       "name": "AIR PRODUCTS AND CHEMICALS I",
       "cusip": "009158106",
-      "ticker": null,
+      "ticker": "APD",
       "value": 1366698313,
       "shares": 4912117,
       "share_type": "SH",
@@ -49,7 +49,7 @@
     "01609W102": {
       "name": "ALIBABA GROUP HLDG LTD",
       "cusip": "01609W102",
-      "ticker": null,
+      "ticker": "BABA",
       "value": 478173384,
       "shares": 4446470,
       "share_type": "SH",
@@ -58,7 +58,7 @@
     "02079K305": {
       "name": "ALPHABET INC",
       "cusip": "02079K305",
-      "ticker": null,
+      "ticker": "GOOGL",
       "value": 594939782,
       "shares": 1729074,
       "share_type": "SH",
@@ -67,7 +67,7 @@
     "02155H200": {
       "name": "ALTIMMUNE INC",
       "cusip": "02155H200",
-      "ticker": null,
+      "ticker": "ALT",
       "value": 19162000,
       "shares": 6700000,
       "share_type": "SH",
@@ -76,7 +76,7 @@
     "023135106": {
       "name": "AMAZON COM INC",
       "cusip": "023135106",
-      "ticker": null,
+      "ticker": "AMZN",
       "value": 728201169,
       "shares": 2922742,
       "share_type": "SH",
@@ -94,7 +94,7 @@
     "038169207": {
       "name": "APPLIED DIGITAL CORP",
       "cusip": "038169207",
-      "ticker": null,
+      "ticker": "APLD",
       "value": 256624069,
       "shares": 10530327,
       "share_type": "SH",
@@ -103,7 +103,7 @@
     "04317A107": {
       "name": "ARTIVA BIOTHERAPEUTICS INC",
       "cusip": "04317A107",
-      "ticker": null,
+      "ticker": "ARTV",
       "value": 18541662,
       "shares": 2604166,
       "share_type": "SH",
@@ -112,7 +112,7 @@
     "01741R102": {
       "name": "ATI INC",
       "cusip": "01741R102",
-      "ticker": null,
+      "ticker": "ATI",
       "value": 234815658,
       "shares": 1239787,
       "share_type": "SH",
@@ -121,7 +121,7 @@
     "05501U601": {
       "name": "AZUL S A",
       "cusip": "05501U601",
-      "ticker": null,
+      "ticker": "AZUL",
       "value": 54652390,
       "shares": 6918024,
       "share_type": "SH",
@@ -130,7 +130,7 @@
     "09061G101": {
       "name": "BIOMARIN PHARMACEUTICAL INC",
       "cusip": "09061G101",
-      "ticker": null,
+      "ticker": "BMRN",
       "value": 430390380,
       "shares": 7173173,
       "share_type": "SH",
@@ -139,7 +139,7 @@
     "09290D101": {
       "name": "BLACKROCK INC",
       "cusip": "09290D101",
-      "ticker": null,
+      "ticker": "BLK",
       "value": 112574540,
       "shares": 106374,
       "share_type": "SH",
@@ -148,7 +148,7 @@
     "097023105": {
       "name": "BOEING CO",
       "cusip": "097023105",
-      "ticker": null,
+      "ticker": "BA",
       "value": 587526179,
       "shares": 3157894,
       "share_type": "SH",
@@ -157,7 +157,7 @@
     "10806X102": {
       "name": "BRIDGEBIO PHARMA INC",
       "cusip": "10806X102",
-      "ticker": null,
+      "ticker": "BBIO",
       "value": 644328010,
       "shares": 9792219,
       "share_type": "SH",
@@ -166,7 +166,7 @@
     "10950A106": {
       "name": "BRIGHTSPRING HEALTH SVCS INC",
       "cusip": "10950A106",
-      "ticker": null,
+      "ticker": "BTSG",
       "value": 69552630,
       "shares": 1225597,
       "share_type": "SH",
@@ -175,7 +175,7 @@
     "133131102": {
       "name": "CAMDEN PPTY TR",
       "cusip": "133131102",
-      "ticker": null,
+      "ticker": "CPT",
       "value": 450992017,
       "shares": 4662380,
       "share_type": "SH",
@@ -184,7 +184,7 @@
     "14040H105": {
       "name": "CAPITAL ONE FINL CORP",
       "cusip": "14040H105",
-      "ticker": null,
+      "ticker": "COF",
       "value": 231343038,
       "shares": 1198234,
       "share_type": "SH",
@@ -193,7 +193,7 @@
     "146869102": {
       "name": "CARVANA CO",
       "cusip": "146869102",
-      "ticker": null,
+      "ticker": "CVNA",
       "value": 790673395,
       "shares": 12642683,
       "share_type": "SH",
@@ -202,7 +202,7 @@
     "12504L109": {
       "name": "CBRE GROUP INC",
       "cusip": "12504L109",
-      "ticker": null,
+      "ticker": "CBRE",
       "value": 121532877,
       "shares": 946002,
       "share_type": "SH",
@@ -220,7 +220,7 @@
     "17253J106": {
       "name": "CIPHER DIGITAL INC",
       "cusip": "17253J106",
-      "ticker": null,
+      "ticker": "CIFR",
       "value": 32104494,
       "shares": 2028720,
       "share_type": "SH",
@@ -238,7 +238,7 @@
     "235851102": {
       "name": "DANAHER CORP DEL",
       "cusip": "235851102",
-      "ticker": null,
+      "ticker": "DHR",
       "value": 231202934,
       "shares": 1043570,
       "share_type": "SH",
@@ -247,7 +247,7 @@
     "253868103": {
       "name": "DIGITAL RLTY TR INC",
       "cusip": "253868103",
-      "ticker": null,
+      "ticker": "DLR",
       "value": 671321331,
       "shares": 3824539,
       "share_type": "SH",
@@ -256,7 +256,7 @@
     "254687106": {
       "name": "DISNEY WALT CO",
       "cusip": "254687106",
-      "ticker": null,
+      "ticker": "DIS",
       "value": 590226773,
       "shares": 5626566,
       "share_type": "SH",
@@ -265,7 +265,7 @@
     "29452E101": {
       "name": "EQUITABLE HLDGS INC",
       "cusip": "29452E101",
-      "ticker": null,
+      "ticker": "EQH",
       "value": 347770255,
       "shares": 6783114,
       "share_type": "SH",
@@ -274,7 +274,7 @@
     "31428X106": {
       "name": "FEDEX CORP",
       "cusip": "31428X106",
-      "ticker": null,
+      "ticker": "FDX",
       "value": 723397059,
       "shares": 2537434,
       "share_type": "SH",
@@ -283,7 +283,7 @@
     "314352105": {
       "name": "FEDEX FGHT HLDG CO INC",
       "cusip": "314352105",
-      "ticker": null,
+      "ticker": "FDXF",
       "value": 424128060,
       "shares": 3877565,
       "share_type": "SH",
@@ -292,7 +292,7 @@
     "N3167Y103": {
       "name": "FERRARI N V",
       "cusip": "N3167Y103",
-      "ticker": null,
+      "ticker": "RACE",
       "value": 566053568,
       "shares": 1442981,
       "share_type": "SH",
@@ -301,7 +301,7 @@
     "34959J108": {
       "name": "FORTIVE CORP",
       "cusip": "34959J108",
-      "ticker": null,
+      "ticker": "FTV",
       "value": 1086494190,
       "shares": 19822919,
       "share_type": "SH",
@@ -310,7 +310,7 @@
     "372460105": {
       "name": "GENUINE PARTS CO",
       "cusip": "372460105",
-      "ticker": null,
+      "ticker": "GPC",
       "value": 376305996,
       "shares": 2992731,
       "share_type": "SH",
@@ -319,7 +319,7 @@
     "37611X209": {
       "name": "GINKGO BIOWORKS HOLDINGS INC",
       "cusip": "37611X209",
-      "ticker": null,
+      "ticker": "DNA",
       "value": 37207321,
       "shares": 2900025,
       "share_type": "SH",
@@ -328,7 +328,7 @@
     "418056107": {
       "name": "HASBRO INC",
       "cusip": "418056107",
-      "ticker": null,
+      "ticker": "HAS",
       "value": 447091192,
       "shares": 5099124,
       "share_type": "SH",
@@ -337,7 +337,7 @@
     "43849R105": {
       "name": "HONEYWELL AEROSPACE INC",
       "cusip": "43849R105",
-      "ticker": null,
+      "ticker": "HONA",
       "value": 670940600,
       "shares": 4329487,
       "share_type": "SH",
@@ -346,7 +346,7 @@
     "45676K103": {
       "name": "INFLEQTION INC",
       "cusip": "45676K103",
-      "ticker": null,
+      "ticker": "INFQ",
       "value": 31963084,
       "shares": 2372909,
       "share_type": "SH",
@@ -355,7 +355,7 @@
     "45720N103": {
       "name": "INHIBRX BIOSCIENCES INC",
       "cusip": "45720N103",
-      "ticker": null,
+      "ticker": "INBX",
       "value": 110889441,
       "shares": 1108008,
       "share_type": "SH",
@@ -364,7 +364,7 @@
     "46625H100": {
       "name": "JPMORGAN CHASE & CO",
       "cusip": "46625H100",
-      "ticker": null,
+      "ticker": "JPM",
       "value": 1136170131,
       "shares": 3434302,
       "share_type": "SH",
@@ -373,7 +373,7 @@
     "526107107": {
       "name": "LENNOX INTL INC",
       "cusip": "526107107",
-      "ticker": null,
+      "ticker": "LII",
       "value": 809177205,
       "shares": 2279244,
       "share_type": "SH",
@@ -382,7 +382,7 @@
     "55024U109": {
       "name": "LUMENTUM HLDGS INC",
       "cusip": "55024U109",
-      "ticker": null,
+      "ticker": "LITE",
       "value": 149098123,
       "shares": 153510,
       "share_type": "SH",
@@ -391,7 +391,7 @@
     "57636Q104": {
       "name": "MASTERCARD INCORPORATED",
       "cusip": "57636Q104",
-      "ticker": null,
+      "ticker": "MA",
       "value": 818078172,
       "shares": 1483450,
       "share_type": "SH",
@@ -400,7 +400,7 @@
     "580135101": {
       "name": "MCDONALDS CORP",
       "cusip": "580135101",
-      "ticker": null,
+      "ticker": "MCD",
       "value": 767437407,
       "shares": 3323103,
       "share_type": "SH",
@@ -409,7 +409,7 @@
     "30303M102": {
       "name": "META PLATFORMS INC",
       "cusip": "30303M102",
-      "ticker": null,
+      "ticker": "META",
       "value": 669006107,
       "shares": 922538,
       "share_type": "SH",
@@ -418,7 +418,7 @@
     "59522J103": {
       "name": "MID-AMER APT CMNTYS INC",
       "cusip": "59522J103",
-      "ticker": null,
+      "ticker": "MAA",
       "value": 692950175,
       "shares": 5885427,
       "share_type": "SH",
@@ -427,7 +427,7 @@
     "617446448": {
       "name": "MORGAN STANLEY",
       "cusip": "617446448",
-      "ticker": null,
+      "ticker": "MS",
       "value": 364015862,
       "shares": 1935431,
       "share_type": "SH",
@@ -436,7 +436,7 @@
     "55354G100": {
       "name": "MSCI INC",
       "cusip": "55354G100",
-      "ticker": null,
+      "ticker": "MSCI",
       "value": 837474094,
       "shares": 1554736,
       "share_type": "SH",
@@ -463,7 +463,7 @@
     "68622P109": {
       "name": "ORIC PHARMACEUTICALS INC",
       "cusip": "68622P109",
-      "ticker": null,
+      "ticker": "ORIC",
       "value": 47992465,
       "shares": 3562915,
       "share_type": "SH",
@@ -472,7 +472,7 @@
     "687604108": {
       "name": "ORUKA THERAPEUTICS INC",
       "cusip": "687604108",
-      "ticker": null,
+      "ticker": "ORKA",
       "value": 4830820,
       "shares": 58000,
       "share_type": "SH",
@@ -481,7 +481,7 @@
     "713317105": {
       "name": "PEPGEN INC",
       "cusip": "713317105",
-      "ticker": null,
+      "ticker": "PEPG",
       "value": 8427490,
       "shares": 3482434,
       "share_type": "SH",
@@ -499,7 +499,7 @@
     "743315103": {
       "name": "PROGRESSIVE CORP",
       "cusip": "743315103",
-      "ticker": null,
+      "ticker": "PGR",
       "value": 268387258,
       "shares": 1294618,
       "share_type": "SH",
@@ -517,7 +517,7 @@
     "758750103": {
       "name": "REGAL REXNORD CORPORATION",
       "cusip": "758750103",
-      "ticker": null,
+      "ticker": "RRX",
       "value": 563351454,
       "shares": 3631948,
       "share_type": "SH",
@@ -526,7 +526,7 @@
     "759916109": {
       "name": "REPLIGEN CORP",
       "cusip": "759916109",
-      "ticker": null,
+      "ticker": "RGEN",
       "value": 102117766,
       "shares": 531227,
       "share_type": "SH",
@@ -535,7 +535,7 @@
     "77311W101": {
       "name": "ROCKET COS INC",
       "cusip": "77311W101",
-      "ticker": null,
+      "ticker": "RKT",
       "value": 283809713,
       "shares": 24657664,
       "share_type": "SH",
@@ -553,7 +553,7 @@
     "81141R100": {
       "name": "SEA LTD",
       "cusip": "81141R100",
-      "ticker": null,
+      "ticker": "SE",
       "value": 590240035,
       "shares": 6062449,
       "share_type": "SH",
@@ -562,7 +562,7 @@
     "824348106": {
       "name": "SHERWIN WILLIAMS CO",
       "cusip": "824348106",
-      "ticker": null,
+      "ticker": "SHW",
       "value": 907606710,
       "shares": 2807581,
       "share_type": "SH",
@@ -571,7 +571,7 @@
     "82509L107": {
       "name": "SHOPIFY INC",
       "cusip": "82509L107",
-      "ticker": null,
+      "ticker": "SHOP",
       "value": 132336247,
       "shares": 892355,
       "share_type": "SH",
@@ -580,7 +580,7 @@
     "829401108": {
       "name": "SIONNA THERAPEUTICS INC",
       "cusip": "829401108",
-      "ticker": null,
+      "ticker": "SION",
       "value": 16806652,
       "shares": 3195181,
       "share_type": "SH",
@@ -589,7 +589,7 @@
     "78392B206": {
       "name": "SK HYNIX INC",
       "cusip": "78392B206",
-      "ticker": null,
+      "ticker": "SKHY",
       "value": 234884982,
       "shares": 1275509,
       "share_type": "SH",
@@ -607,7 +607,7 @@
     "874039100": {
       "name": "TAIWAN SEMICONDUCTOR MANUFAC",
       "cusip": "874039100",
-      "ticker": null,
+      "ticker": "TSM",
       "value": 1780873153,
       "shares": 3903797,
       "share_type": "SH",
@@ -616,7 +616,7 @@
     "874054109": {
       "name": "TAKE-TWO INTERACTIVE SOFTWAR",
       "cusip": "874054109",
-      "ticker": null,
+      "ticker": "TTWO",
       "value": 151636435,
       "shares": 730778,
       "share_type": "SH",
@@ -625,7 +625,7 @@
     "88080T104": {
       "name": "TERAWULF INC",
       "cusip": "88080T104",
-      "ticker": null,
+      "ticker": "WULF",
       "value": 213391713,
       "shares": 14418359,
       "share_type": "SH",
@@ -634,7 +634,7 @@
     "88160R101": {
       "name": "TESLA INC",
       "cusip": "88160R101",
-      "ticker": null,
+      "ticker": "TSLA",
       "value": 830666980,
       "shares": 2341160,
       "share_type": "SH",
@@ -643,7 +643,7 @@
     "883556102": {
       "name": "THERMO FISHER SCIENTIFIC INC",
       "cusip": "883556102",
-      "ticker": null,
+      "ticker": "TMO",
       "value": 620793531,
       "shares": 919626,
       "share_type": "SH",
@@ -652,7 +652,7 @@
     "00510N102": {
       "name": "TIC SOLUTIONS INC",
       "cusip": "00510N102",
-      "ticker": null,
+      "ticker": "TIC",
       "value": 298060356,
       "shares": 35824562,
       "share_type": "SH",
@@ -661,7 +661,7 @@
     "892356106": {
       "name": "TRACTOR SUPPLY CO",
       "cusip": "892356106",
-      "ticker": null,
+      "ticker": "TSCO",
       "value": 511248843,
       "shares": 16339049,
       "share_type": "SH",
@@ -670,7 +670,7 @@
     "89532M101": {
       "name": "TREVI THERAPEUTICS INC",
       "cusip": "89532M101",
-      "ticker": null,
+      "ticker": "TRVI",
       "value": 14773142,
       "shares": 1031644,
       "share_type": "SH",
@@ -679,7 +679,7 @@
     "90138F102": {
       "name": "TWILIO INC",
       "cusip": "90138F102",
-      "ticker": null,
+      "ticker": "TWLO",
       "value": 100906596,
       "shares": 345027,
       "share_type": "SH",
@@ -697,7 +697,7 @@
     "92826C839": {
       "name": "VISA INC",
       "cusip": "92826C839",
-      "ticker": null,
+      "ticker": "V",
       "value": 1547918540,
       "shares": 4307791,
       "share_type": "SH",
@@ -706,7 +706,7 @@
     "941848103": {
       "name": "WATERS CORP",
       "cusip": "941848103",
-      "ticker": null,
+      "ticker": "WAT",
       "value": 217154886,
       "shares": 494219,
       "share_type": "SH",
@@ -715,7 +715,7 @@
     "989207105": {
       "name": "ZEBRA TECHNOLOGIES CORPORATI",
       "cusip": "989207105",
-      "ticker": null,
+      "ticker": "ZBRA",
       "value": 355441517,
       "shares": 952135,
       "share_type": "SH",
@@ -723,5 +723,5 @@
     }
   },
   "options": [],
-  "generated_at": "2026-12-05T13:34:33+00:00"
+  "generated_at": "2026-12-06T12:55:09+00:00"
 }

@@ -14,7 +14,7 @@
     {
       "name": "Natera Inc",
       "cusip": "632307104",
-      "ticker": null,
+      "ticker": "NTRA",
       "value": 1306335,
       "shares": 3160666,
       "share_type": "SH",
@@ -32,7 +32,7 @@
     {
       "name": "Amazon Com Inc",
       "cusip": "023135106",
-      "ticker": null,
+      "ticker": "AMZN",
       "value": 192493,
       "shares": 772600,
       "share_type": "SH",
@@ -41,7 +41,7 @@
     {
       "name": "Fox Corp",
       "cusip": "35137L105",
-      "ticker": null,
+      "ticker": "FOXA",
       "value": 190835,
       "shares": 3046050,
       "share_type": "SH",
@@ -50,7 +50,7 @@
     {
       "name": "Ypf Sociedad Anonima",
       "cusip": "984245100",
-      "ticker": null,
+      "ticker": "YPF",
       "value": 177555,
       "shares": 3541897,
       "share_type": "SH",
@@ -59,7 +59,7 @@
     {
       "name": "Unity Software Inc",
       "cusip": "91332U101",
-      "ticker": null,
+      "ticker": "U",
       "value": 161935,
       "shares": 3956385,
       "share_type": "SH",
@@ -68,7 +68,7 @@
     {
       "name": "Sea Ltd",
       "cusip": "81141R100",
-      "ticker": null,
+      "ticker": "SE",
       "value": 155072,
       "shares": 1592765,
       "share_type": "SH",
@@ -77,7 +77,7 @@
     {
       "name": "Ishares Inc",
       "cusip": "464286400",
-      "ticker": null,
+      "ticker": "EWZ",
       "value": 125814,
       "shares": 3377570,
       "share_type": "SH",
@@ -86,7 +86,7 @@
     {
       "name": "Insmed Inc",
       "cusip": "457669307",
-      "ticker": null,
+      "ticker": "INSM",
       "value": 124715,
       "shares": 1092650,
       "share_type": "SH",
@@ -95,7 +95,7 @@
     {
       "name": "Revolution Medicines Inc",
       "cusip": "76155X100",
-      "ticker": null,
+      "ticker": "RVMD",
       "value": 89552,
       "shares": 436287,
       "share_type": "SH",
@@ -113,7 +113,7 @@
     {
       "name": "Stmicroelectronics N V",
       "cusip": "861012102",
-      "ticker": null,
+      "ticker": "STM",
       "value": 86197,
       "shares": 1615380,
       "share_type": "SH",
@@ -131,7 +131,7 @@
     {
       "name": "Cdw Corp",
       "cusip": "12514G108",
-      "ticker": null,
+      "ticker": "CDW",
       "value": 73788,
       "shares": 575750,
       "share_type": "SH",
@@ -140,7 +140,7 @@
     {
       "name": "Somnigroup International Inc",
       "cusip": "88023U101",
-      "ticker": null,
+      "ticker": "SGI",
       "value": 61712,
       "shares": 993600,
       "share_type": "SH",
@@ -149,7 +149,7 @@
     {
       "name": "Newmont Corp",
       "cusip": "651639106",
-      "ticker": null,
+      "ticker": "NEM",
       "value": 43875,
       "shares": 380400,
       "share_type": "SH",
@@ -158,7 +158,7 @@
     {
       "name": "Barrick Mng Corp",
       "cusip": "06849F108",
-      "ticker": null,
+      "ticker": "B",
       "value": 42891,
       "shares": 1054600,
       "share_type": "SH",
@@ -167,7 +167,7 @@
     {
       "name": "Agnico Eagle Mines Ltd",
       "cusip": "008474108",
-      "ticker": null,
+      "ticker": "AEM",
       "value": 42345,
       "shares": 231050,
       "share_type": "SH",
@@ -185,7 +185,7 @@
     {
       "name": "Coupang Inc",
       "cusip": "22266T109",
-      "ticker": null,
+      "ticker": "CPNG",
       "value": 36998,
       "shares": 2667485,
       "share_type": "SH",
@@ -196,7 +196,7 @@
     "new": [
       {
         "cusip": "632307104",
-        "ticker": null,
+        "ticker": "NTRA",
         "name": "Natera Inc",
         "value": 1306335,
         "shares": 3160666,
@@ -212,7 +212,7 @@
       },
       {
         "cusip": "023135106",
-        "ticker": null,
+        "ticker": "AMZN",
         "name": "Amazon Com Inc",
         "value": 192493,
         "shares": 772600,
@@ -220,7 +220,7 @@
       },
       {
         "cusip": "35137L105",
-        "ticker": null,
+        "ticker": "FOXA",
         "name": "Fox Corp",
         "value": 190835,
         "shares": 3046050,
@@ -228,7 +228,7 @@
       },
       {
         "cusip": "984245100",
-        "ticker": null,
+        "ticker": "YPF",
         "name": "Ypf Sociedad Anonima",
         "value": 177555,
         "shares": 3541897,
@@ -236,7 +236,7 @@
       },
       {
         "cusip": "91332U101",
-        "ticker": null,
+        "ticker": "U",
         "name": "Unity Software Inc",
         "value": 161935,
         "shares": 3956385,
@@ -244,7 +244,7 @@
       },
       {
         "cusip": "81141R100",
-        "ticker": null,
+        "ticker": "SE",
         "name": "Sea Ltd",
         "value": 155072,
         "shares": 1592765,
@@ -252,7 +252,7 @@
       },
       {
         "cusip": "464286400",
-        "ticker": null,
+        "ticker": "EWZ",
         "name": "Ishares Inc",
         "value": 125814,
         "shares": 3377570,
@@ -260,7 +260,7 @@
       },
       {
         "cusip": "457669307",
-        "ticker": null,
+        "ticker": "INSM",
         "name": "Insmed Inc",
         "value": 124715,
         "shares": 1092650,
@@ -268,7 +268,7 @@
       },
       {
         "cusip": "76155X100",
-        "ticker": null,
+        "ticker": "RVMD",
         "name": "Revolution Medicines Inc",
         "value": 89552,
         "shares": 436287,
@@ -284,7 +284,7 @@
       },
       {
         "cusip": "861012102",
-        "ticker": null,
+        "ticker": "STM",
         "name": "Stmicroelectronics N V",
         "value": 86197,
         "shares": 1615380,
@@ -300,7 +300,7 @@
       },
       {
         "cusip": "12514G108",
-        "ticker": null,
+        "ticker": "CDW",
         "name": "Cdw Corp",
         "value": 73788,
         "shares": 575750,
@@ -308,7 +308,7 @@
       },
       {
         "cusip": "88023U101",
-        "ticker": null,
+        "ticker": "SGI",
         "name": "Somnigroup International Inc",
         "value": 61712,
         "shares": 993600,
@@ -316,7 +316,7 @@
       },
       {
         "cusip": "651639106",
-        "ticker": null,
+        "ticker": "NEM",
         "name": "Newmont Corp",
         "value": 43875,
         "shares": 380400,
@@ -324,7 +324,7 @@
       },
       {
         "cusip": "06849F108",
-        "ticker": null,
+        "ticker": "B",
         "name": "Barrick Mng Corp",
         "value": 42891,
         "shares": 1054600,
@@ -332,7 +332,7 @@
       },
       {
         "cusip": "008474108",
-        "ticker": null,
+        "ticker": "AEM",
         "name": "Agnico Eagle Mines Ltd",
         "value": 42345,
         "shares": 231050,
@@ -348,7 +348,7 @@
       },
       {
         "cusip": "22266T109",
-        "ticker": null,
+        "ticker": "CPNG",
         "name": "Coupang Inc",
         "value": 36998,
         "shares": 2667485,
@@ -356,7 +356,7 @@
       },
       {
         "cusip": "958102105",
-        "ticker": null,
+        "ticker": "WDC",
         "name": "Western Digital Corp",
         "value": 36793,
         "shares": 80960,
@@ -364,7 +364,7 @@
       },
       {
         "cusip": "44916Y106",
-        "ticker": null,
+        "ticker": "PURR",
         "name": "Hyperliquid Strategies Inc",
         "value": 36092,
         "shares": 2941500,
@@ -372,7 +372,7 @@
       },
       {
         "cusip": "35137L204",
-        "ticker": null,
+        "ticker": "FOX",
         "name": "Fox Corp",
         "value": 35615,
         "shares": 632600,
@@ -380,7 +380,7 @@
       },
       {
         "cusip": "343412102",
-        "ticker": null,
+        "ticker": "FLR",
         "name": "Fluor Corp",
         "value": 34617,
         "shares": 723000,
@@ -388,7 +388,7 @@
       },
       {
         "cusip": "830830105",
-        "ticker": null,
+        "ticker": "SKY",
         "name": "Champion Homes Inc",
         "value": 31812,
         "shares": 371200,
@@ -396,7 +396,7 @@
       },
       {
         "cusip": "03831W108",
-        "ticker": null,
+        "ticker": "APP",
         "name": "Applovin Corp",
         "value": 31790,
         "shares": 109460,
@@ -404,7 +404,7 @@
       },
       {
         "cusip": "149568107",
-        "ticker": null,
+        "ticker": "CVCO",
         "name": "Cavco Inds Inc Del",
         "value": 31722,
         "shares": 56620,
@@ -412,7 +412,7 @@
       },
       {
         "cusip": "234264109",
-        "ticker": null,
+        "ticker": "DAKT",
         "name": "Daktronics Inc",
         "value": 31198,
         "shares": 1794035,
@@ -420,7 +420,7 @@
       },
       {
         "cusip": "84615Q103",
-        "ticker": null,
+        "ticker": "SPCX",
         "name": "Space Exploration Techn Corp",
         "value": 30493,
         "shares": 202125,
@@ -428,7 +428,7 @@
       },
       {
         "cusip": "77543R102",
-        "ticker": null,
+        "ticker": "ROKU*",
         "name": "Roku Inc",
         "value": 28028,
         "shares": 184055,
@@ -436,7 +436,7 @@
       },
       {
         "cusip": "87305R109",
-        "ticker": null,
+        "ticker": "TTMI",
         "name": "Ttm Technologies Inc",
         "value": 27210,
         "shares": 221505,
@@ -444,7 +444,7 @@
       },
       {
         "cusip": "76243J105",
-        "ticker": null,
+        "ticker": "RYTM",
         "name": "Rhythm Pharmaceuticals Inc",
         "value": 25699,
         "shares": 269900,
@@ -452,7 +452,7 @@
       },
       {
         "cusip": "444859102",
-        "ticker": null,
+        "ticker": "HUM",
         "name": "Humana Inc",
         "value": 24886,
         "shares": 65220,
@@ -460,7 +460,7 @@
       },
       {
         "cusip": "000899104",
-        "ticker": null,
+        "ticker": "ADMA",
         "name": "Adma Biologics Inc",
         "value": 22194,
         "shares": 2212810,
@@ -468,7 +468,7 @@
       },
       {
         "cusip": "767292105",
-        "ticker": null,
+        "ticker": "RIOT",
         "name": "Riot Platforms Inc",
         "value": 18248,
         "shares": 905600,
@@ -476,7 +476,7 @@
       },
       {
         "cusip": "07782B104",
-        "ticker": null,
+        "ticker": "BLTE",
         "name": "Belite Bio Inc Sponsored",
         "value": 18018,
         "shares": 106100,
@@ -484,7 +484,7 @@
       },
       {
         "cusip": "07373V105",
-        "ticker": null,
+        "ticker": "BEAM",
         "name": "Beam Therapeutics Inc",
         "value": 17108,
         "shares": 699700,
@@ -500,7 +500,7 @@
       },
       {
         "cusip": "46137V357",
-        "ticker": null,
+        "ticker": "RSP",
         "name": "Invesco Exchange Traded Fd T",
         "value": 15477,
         "shares": 74400,
@@ -508,7 +508,7 @@
       },
       {
         "cusip": "75943R102",
-        "ticker": null,
+        "ticker": "RLAY",
         "name": "Relay Therapeutics Inc",
         "value": 15389,
         "shares": 852600,
@@ -516,7 +516,7 @@
       },
       {
         "cusip": "69608A108",
-        "ticker": null,
+        "ticker": "PLTR",
         "name": "Palantir Technologies Inc",
         "value": 14983,
         "shares": 80100,
@@ -524,7 +524,7 @@
       },
       {
         "cusip": "874039100",
-        "ticker": null,
+        "ticker": "TSM",
         "name": "Taiwan Semiconductor Manufac",
         "value": 14917,
         "shares": 32700,
@@ -532,7 +532,7 @@
       },
       {
         "cusip": "759916109",
-        "ticker": null,
+        "ticker": "RGEN",
         "name": "Repligen Corp",
         "value": 14879,
         "shares": 77400,
@@ -540,7 +540,7 @@
       },
       {
         "cusip": "87162W100",
-        "ticker": null,
+        "ticker": "SNX",
         "name": "Td Synnex Corporation",
         "value": 14512,
         "shares": 56500,
@@ -556,7 +556,7 @@
       },
       {
         "cusip": "67080N101",
-        "ticker": null,
+        "ticker": "NUVB",
         "name": "Nuvation Bio Inc",
         "value": 12711,
         "shares": 2269900,
@@ -564,7 +564,7 @@
       },
       {
         "cusip": "697435105",
-        "ticker": null,
+        "ticker": "PANW",
         "name": "Palo Alto Networks Inc",
         "value": 11919,
         "shares": 30000,
@@ -572,7 +572,7 @@
       },
       {
         "cusip": "74623V103",
-        "ticker": null,
+        "ticker": "PCT",
         "name": "Purecycle Technologies Inc",
         "value": 11825,
         "shares": 2681415,
@@ -580,7 +580,7 @@
       },
       {
         "cusip": "45765U103",
-        "ticker": null,
+        "ticker": "NSIT",
         "name": "Insight Enterprises Inc",
         "value": 10489,
         "shares": 67100,
@@ -588,7 +588,7 @@
       },
       {
         "cusip": "83056P715",
-        "ticker": null,
+        "ticker": "SKE",
         "name": "Skeena Res Ltd New",
         "value": 8925,
         "shares": 300200,
@@ -596,7 +596,7 @@
       },
       {
         "cusip": "23255M303",
-        "ticker": null,
+        "ticker": "KRSA",
         "name": "Korsana Biosciences Inc",
         "value": 8914,
         "shares": 278561,
@@ -604,7 +604,7 @@
       },
       {
         "cusip": "68062P106",
-        "ticker": null,
+        "ticker": "OLMA",
         "name": "Olema Pharmaceuticals Inc",
         "value": 8526,
         "shares": 986827,
@@ -612,7 +612,7 @@
       },
       {
         "cusip": "55306N104",
-        "ticker": null,
+        "ticker": "MKSI",
         "name": "Mks Inc.",
         "value": 8470,
         "shares": 31920,
@@ -620,7 +620,7 @@
       },
       {
         "cusip": "77311W101",
-        "ticker": null,
+        "ticker": "RKT",
         "name": "Rocket Cos Inc",
         "value": 7507,
         "shares": 652220,
@@ -628,7 +628,7 @@
       },
       {
         "cusip": "19240Q201",
-        "ticker": null,
+        "ticker": "COGT",
         "name": "Cogent Biosciences Inc",
         "value": 7080,
         "shares": 221112,
@@ -636,7 +636,7 @@
       },
       {
         "cusip": "61559X104",
-        "ticker": null,
+        "ticker": "MLTX",
         "name": "Moonlake Immunotherapeutics",
         "value": 5780,
         "shares": 494000,
@@ -644,7 +644,7 @@
       },
       {
         "cusip": "532457108",
-        "ticker": null,
+        "ticker": "LLY",
         "name": "Eli Lilly & Co",
         "value": 4397,
         "shares": 3800,
@@ -652,7 +652,7 @@
       },
       {
         "cusip": "051774107",
-        "ticker": null,
+        "ticker": "AUR",
         "name": "Aurora Innovation Inc",
         "value": 3511,
         "shares": 633700,
@@ -660,7 +660,7 @@
       },
       {
         "cusip": "23306J309",
-        "ticker": null,
+        "ticker": "DBVT",
         "name": "Dbv Technologies S A",
         "value": 2035,
         "shares": 173028,
@@ -668,7 +668,7 @@
       },
       {
         "cusip": "94352A104",
-        "ticker": null,
+        "ticker": "WVE",
         "name": "Wave Life Sciences Inc",
         "value": 640,
         "shares": 173000,
@@ -680,5 +680,5 @@
     "reduce": []
   },
   "options_count": 5,
-  "generated_at": "2026-12-05T13:36:23+00:00"
+  "generated_at": "2026-12-06T12:55:13+00:00"
 }

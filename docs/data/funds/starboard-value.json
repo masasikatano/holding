@@ -14,7 +14,7 @@
     {
       "name": "ISHARES TR",
       "cusip": "464287507",
-      "ticker": null,
+      "ticker": "IJH",
       "value": 877883607,
       "shares": 12201301,
       "share_type": "SH",
@@ -23,7 +23,7 @@
     {
       "name": "QORVO INC",
       "cusip": "74736K101",
-      "ticker": null,
+      "ticker": "QRVO*",
       "value": 642407496,
       "shares": 5611526,
       "share_type": "SH",
@@ -32,7 +32,7 @@
     {
       "name": "KENVUE INC",
       "cusip": "49177J102",
-      "ticker": null,
+      "ticker": "KVUE",
       "value": 482252781,
       "shares": 27307632,
       "share_type": "SH",
@@ -41,7 +41,7 @@
     {
       "name": "DYNATRACE INC",
       "cusip": "268150109",
-      "ticker": null,
+      "ticker": "DT",
       "value": 370932038,
       "shares": 6424178,
       "share_type": "SH",
@@ -50,7 +50,7 @@
     {
       "name": "BILL HOLDINGS INC",
       "cusip": "090043100",
-      "ticker": null,
+      "ticker": "BILL",
       "value": 298875320,
       "shares": 7025748,
       "share_type": "SH",
@@ -59,7 +59,7 @@
     {
       "name": "ALGONQUIN POWER & UTILITIES",
       "cusip": "015857105",
-      "ticker": null,
+      "ticker": "AQN",
       "value": 287662783,
       "shares": 57189420,
       "share_type": "SH",
@@ -68,7 +68,7 @@
     {
       "name": "ACACIA RESH CORP",
       "cusip": "003881307",
-      "ticker": null,
+      "ticker": "ACTG",
       "value": 263442694,
       "shares": 61123595,
       "share_type": "SH",
@@ -77,7 +77,7 @@
     {
       "name": "FLOWSERVE CORP",
       "cusip": "34354P105",
-      "ticker": null,
+      "ticker": "FLS",
       "value": 249532310,
       "shares": 3412641,
       "share_type": "SH",
@@ -86,7 +86,7 @@
     {
       "name": "MATCH GROUP INC NEW",
       "cusip": "57667L107",
-      "ticker": null,
+      "ticker": "MTCH",
       "value": 229332143,
       "shares": 5711884,
       "share_type": "SH",
@@ -95,7 +95,7 @@
     {
       "name": "RIOT PLATFORMS INC",
       "cusip": "767292105",
-      "ticker": null,
+      "ticker": "RIOT",
       "value": 211600248,
       "shares": 10501253,
       "share_type": "SH",
@@ -104,7 +104,7 @@
     {
       "name": "CARMAX INC",
       "cusip": "143130102",
-      "ticker": null,
+      "ticker": "KMX",
       "value": 159789461,
       "shares": 2899464,
       "share_type": "SH",
@@ -113,7 +113,7 @@
     {
       "name": "LAMB WESTON HLDGS INC",
       "cusip": "513272104",
-      "ticker": null,
+      "ticker": "LW",
       "value": 146381720,
       "shares": 3511195,
       "share_type": "SH",
@@ -122,7 +122,7 @@
     {
       "name": "KNIFE RIVER CORP",
       "cusip": "498894104",
-      "ticker": null,
+      "ticker": "KNF",
       "value": 125800673,
       "shares": 2495055,
       "share_type": "SH",
@@ -131,7 +131,7 @@
     {
       "name": "SHAKE SHACK INC",
       "cusip": "819047101",
-      "ticker": null,
+      "ticker": "SHAK",
       "value": 103858377,
       "shares": 1769911,
       "share_type": "SH",
@@ -140,7 +140,7 @@
     {
       "name": "NEWS CORP NEW",
       "cusip": "65249B208",
-      "ticker": null,
+      "ticker": "NWS",
       "value": 75288276,
       "shares": 2373527,
       "share_type": "SH",
@@ -149,7 +149,7 @@
     {
       "name": "FLUOR CORP",
       "cusip": "343412102",
-      "ticker": null,
+      "ticker": "FLR",
       "value": 67595595,
       "shares": 1411771,
       "share_type": "SH",
@@ -158,7 +158,7 @@
     {
       "name": "TRIPADVISOR INC",
       "cusip": "896945201",
-      "ticker": null,
+      "ticker": "TRIP",
       "value": 42661857,
       "shares": 5096996,
       "share_type": "SH",
@@ -167,7 +167,7 @@
     {
       "name": "BLOOMIN BRANDS INC",
       "cusip": "094235108",
-      "ticker": null,
+      "ticker": "BLMN",
       "value": 30109455,
       "shares": 3885091,
       "share_type": "SH",
@@ -185,7 +185,7 @@
     {
       "name": "NEWS CORP NEW",
       "cusip": "65249B109",
-      "ticker": null,
+      "ticker": "NWSA",
       "value": 1791255,
       "shares": 62522,
       "share_type": "SH",
@@ -196,7 +196,7 @@
     "new": [
       {
         "cusip": "464287507",
-        "ticker": null,
+        "ticker": "IJH",
         "name": "ISHARES TR",
         "value": 877883607,
         "shares": 12201301,
@@ -204,7 +204,7 @@
       },
       {
         "cusip": "74736K101",
-        "ticker": null,
+        "ticker": "QRVO*",
         "name": "QORVO INC",
         "value": 642407496,
         "shares": 5611526,
@@ -212,7 +212,7 @@
       },
       {
         "cusip": "49177J102",
-        "ticker": null,
+        "ticker": "KVUE",
         "name": "KENVUE INC",
         "value": 482252781,
         "shares": 27307632,
@@ -220,7 +220,7 @@
       },
       {
         "cusip": "268150109",
-        "ticker": null,
+        "ticker": "DT",
         "name": "DYNATRACE INC",
         "value": 370932038,
         "shares": 6424178,
@@ -228,7 +228,7 @@
       },
       {
         "cusip": "090043100",
-        "ticker": null,
+        "ticker": "BILL",
         "name": "BILL HOLDINGS INC",
         "value": 298875320,
         "shares": 7025748,
@@ -236,7 +236,7 @@
       },
       {
         "cusip": "015857105",
-        "ticker": null,
+        "ticker": "AQN",
         "name": "ALGONQUIN POWER & UTILITIES",
         "value": 287662783,
         "shares": 57189420,
@@ -244,7 +244,7 @@
       },
       {
         "cusip": "003881307",
-        "ticker": null,
+        "ticker": "ACTG",
         "name": "ACACIA RESH CORP",
         "value": 263442694,
         "shares": 61123595,
@@ -252,7 +252,7 @@
       },
       {
         "cusip": "34354P105",
-        "ticker": null,
+        "ticker": "FLS",
         "name": "FLOWSERVE CORP",
         "value": 249532310,
         "shares": 3412641,
@@ -260,7 +260,7 @@
       },
       {
         "cusip": "57667L107",
-        "ticker": null,
+        "ticker": "MTCH",
         "name": "MATCH GROUP INC NEW",
         "value": 229332143,
         "shares": 5711884,
@@ -268,7 +268,7 @@
       },
       {
         "cusip": "767292105",
-        "ticker": null,
+        "ticker": "RIOT",
         "name": "RIOT PLATFORMS INC",
         "value": 211600248,
         "shares": 10501253,
@@ -276,7 +276,7 @@
       },
       {
         "cusip": "143130102",
-        "ticker": null,
+        "ticker": "KMX",
         "name": "CARMAX INC",
         "value": 159789461,
         "shares": 2899464,
@@ -284,7 +284,7 @@
       },
       {
         "cusip": "513272104",
-        "ticker": null,
+        "ticker": "LW",
         "name": "LAMB WESTON HLDGS INC",
         "value": 146381720,
         "shares": 3511195,
@@ -292,7 +292,7 @@
       },
       {
         "cusip": "498894104",
-        "ticker": null,
+        "ticker": "KNF",
         "name": "KNIFE RIVER CORP",
         "value": 125800673,
         "shares": 2495055,
@@ -300,7 +300,7 @@
       },
       {
         "cusip": "819047101",
-        "ticker": null,
+        "ticker": "SHAK",
         "name": "SHAKE SHACK INC",
         "value": 103858377,
         "shares": 1769911,
@@ -308,7 +308,7 @@
       },
       {
         "cusip": "65249B208",
-        "ticker": null,
+        "ticker": "NWS",
         "name": "NEWS CORP NEW",
         "value": 75288276,
         "shares": 2373527,
@@ -316,7 +316,7 @@
       },
       {
         "cusip": "343412102",
-        "ticker": null,
+        "ticker": "FLR",
         "name": "FLUOR CORP",
         "value": 67595595,
         "shares": 1411771,
@@ -324,7 +324,7 @@
       },
       {
         "cusip": "896945201",
-        "ticker": null,
+        "ticker": "TRIP",
         "name": "TRIPADVISOR INC",
         "value": 42661857,
         "shares": 5096996,
@@ -332,7 +332,7 @@
       },
       {
         "cusip": "094235108",
-        "ticker": null,
+        "ticker": "BLMN",
         "name": "BLOOMIN BRANDS INC",
         "value": 30109455,
         "shares": 3885091,
@@ -348,7 +348,7 @@
       },
       {
         "cusip": "65249B109",
-        "ticker": null,
+        "ticker": "NWSA",
         "name": "NEWS CORP NEW",
         "value": 1791255,
         "shares": 62522,
@@ -368,5 +368,5 @@
     "reduce": []
   },
   "options_count": 1,
-  "generated_at": "2026-12-05T13:36:23+00:00"
+  "generated_at": "2026-12-06T12:55:01+00:00"
 }

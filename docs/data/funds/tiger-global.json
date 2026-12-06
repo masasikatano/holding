@@ -14,7 +14,7 @@
     {
       "name": "NVIDIA CORPORATION",
       "cusip": "67066G104",
-      "ticker": null,
+      "ticker": "NVDA",
       "value": 2740560000,
       "shares": 12000000,
       "share_type": "SH",
@@ -23,7 +23,7 @@
     {
       "name": "AMAZON COM INC",
       "cusip": "023135106",
-      "ticker": null,
+      "ticker": "AMZN",
       "value": 2311877799,
       "shares": 9279060,
       "share_type": "SH",
@@ -32,7 +32,7 @@
     {
       "name": "META PLATFORMS INC",
       "cusip": "30303M102",
-      "ticker": null,
+      "ticker": "META",
       "value": 1630449026,
       "shares": 2248337,
       "share_type": "SH",
@@ -41,7 +41,7 @@
     {
       "name": "TAIWAN SEMICONDUCTOR MANUFAC",
       "cusip": "874039100",
-      "ticker": null,
+      "ticker": "TSM",
       "value": 1429664790,
       "shares": 3133924,
       "share_type": "SH",
@@ -50,7 +50,7 @@
     {
       "name": "MICROSOFT CORP",
       "cusip": "594918104",
-      "ticker": null,
+      "ticker": "MSFT",
       "value": 1162699678,
       "shares": 2266913,
       "share_type": "SH",
@@ -59,7 +59,7 @@
     {
       "name": "ALPHABET INC",
       "cusip": "02079K305",
-      "ticker": null,
+      "ticker": "GOOGL",
       "value": 1152398929,
       "shares": 3349218,
       "share_type": "SH",
@@ -68,7 +68,7 @@
     {
       "name": "CORPAY INC",
       "cusip": "219948106",
-      "ticker": null,
+      "ticker": "CPAY",
       "value": 835442202,
       "shares": 2149877,
       "share_type": "SH",
@@ -77,7 +77,7 @@
     {
       "name": "CEREBRAS SYSTEMS INC",
       "cusip": "15675D103",
-      "ticker": null,
+      "ticker": "CBRS",
       "value": 789893545,
       "shares": 4446347,
       "share_type": "SH",
@@ -86,7 +86,7 @@
     {
       "name": "LAM RESEARCH CORP",
       "cusip": "512807306",
-      "ticker": null,
+      "ticker": "LRCX",
       "value": 720533795,
       "shares": 2193339,
       "share_type": "SH",
@@ -95,7 +95,7 @@
     {
       "name": "SEA LTD",
       "cusip": "81141R100",
-      "ticker": null,
+      "ticker": "SE",
       "value": 691997494,
       "shares": 7107616,
       "share_type": "SH",
@@ -104,7 +104,7 @@
     {
       "name": "INTEL CORP",
       "cusip": "458140100",
-      "ticker": null,
+      "ticker": "INTC",
       "value": 666599365,
       "shares": 5544368,
       "share_type": "SH",
@@ -113,7 +113,7 @@
     {
       "name": "BROADCOM INC",
       "cusip": "11135F101",
-      "ticker": null,
+      "ticker": "AVGO",
       "value": 616009034,
       "shares": 1754062,
       "share_type": "SH",
@@ -122,7 +122,7 @@
     {
       "name": "APPLIED MATLS INC",
       "cusip": "038222105",
-      "ticker": null,
+      "ticker": "AMAT",
       "value": 614353522,
       "shares": 1201364,
       "share_type": "SH",
@@ -131,7 +131,7 @@
     {
       "name": "GE VERNOVA INC",
       "cusip": "36828A101",
-      "ticker": null,
+      "ticker": "GEV",
       "value": 550613154,
       "shares": 579294,
       "share_type": "SH",
@@ -140,7 +140,7 @@
     {
       "name": "COUPANG INC",
       "cusip": "22266T109",
-      "ticker": null,
+      "ticker": "CPNG",
       "value": 487414810,
       "shares": 35141659,
       "share_type": "SH",
@@ -149,7 +149,7 @@
     {
       "name": "MERCADOLIBRE INC",
       "cusip": "58733R102",
-      "ticker": null,
+      "ticker": "MELI",
       "value": 422843380,
       "shares": 244626,
       "share_type": "SH",
@@ -158,7 +158,7 @@
     {
       "name": "ADVANCED MICRO DEVICES INC",
       "cusip": "007903107",
-      "ticker": null,
+      "ticker": "AMD",
       "value": 412770990,
       "shares": 674727,
       "share_type": "SH",
@@ -167,7 +167,7 @@
     {
       "name": "REDDIT INC",
       "cusip": "75734B100",
-      "ticker": null,
+      "ticker": "RDDT",
       "value": 323416857,
       "shares": 2270548,
       "share_type": "SH",
@@ -176,7 +176,7 @@
     {
       "name": "VISA INC",
       "cusip": "92826C839",
-      "ticker": null,
+      "ticker": "V",
       "value": 286995793,
       "shares": 798697,
       "share_type": "SH",
@@ -185,7 +185,7 @@
     {
       "name": "TAKE-TWO INTERACTIVE SOFTWAR",
       "cusip": "874054109",
-      "ticker": null,
+      "ticker": "TTWO",
       "value": 282493198,
       "shares": 1361413,
       "share_type": "SH",
@@ -196,7 +196,7 @@
     "new": [
       {
         "cusip": "67066G104",
-        "ticker": null,
+        "ticker": "NVDA",
         "name": "NVIDIA CORPORATION",
         "value": 2740560000,
         "shares": 12000000,
@@ -204,7 +204,7 @@
       },
       {
         "cusip": "023135106",
-        "ticker": null,
+        "ticker": "AMZN",
         "name": "AMAZON COM INC",
         "value": 2311877799,
         "shares": 9279060,
@@ -212,7 +212,7 @@
       },
       {
         "cusip": "30303M102",
-        "ticker": null,
+        "ticker": "META",
         "name": "META PLATFORMS INC",
         "value": 1630449026,
         "shares": 2248337,
@@ -220,7 +220,7 @@
       },
       {
         "cusip": "874039100",
-        "ticker": null,
+        "ticker": "TSM",
         "name": "TAIWAN SEMICONDUCTOR MANUFAC",
         "value": 1429664790,
         "shares": 3133924,
@@ -228,7 +228,7 @@
       },
       {
         "cusip": "594918104",
-        "ticker": null,
+        "ticker": "MSFT",
         "name": "MICROSOFT CORP",
         "value": 1162699678,
         "shares": 2266913,
@@ -236,7 +236,7 @@
       },
       {
         "cusip": "02079K305",
-        "ticker": null,
+        "ticker": "GOOGL",
         "name": "ALPHABET INC",
         "value": 1152398929,
         "shares": 3349218,
@@ -244,7 +244,7 @@
       },
       {
         "cusip": "219948106",
-        "ticker": null,
+        "ticker": "CPAY",
         "name": "CORPAY INC",
         "value": 835442202,
         "shares": 2149877,
@@ -252,7 +252,7 @@
       },
       {
         "cusip": "15675D103",
-        "ticker": null,
+        "ticker": "CBRS",
         "name": "CEREBRAS SYSTEMS INC",
         "value": 789893545,
         "shares": 4446347,
@@ -260,7 +260,7 @@
       },
       {
         "cusip": "512807306",
-        "ticker": null,
+        "ticker": "LRCX",
         "name": "LAM RESEARCH CORP",
         "value": 720533795,
         "shares": 2193339,
@@ -268,7 +268,7 @@
       },
       {
         "cusip": "81141R100",
-        "ticker": null,
+        "ticker": "SE",
         "name": "SEA LTD",
         "value": 691997494,
         "shares": 7107616,
@@ -276,7 +276,7 @@
       },
       {
         "cusip": "458140100",
-        "ticker": null,
+        "ticker": "INTC",
         "name": "INTEL CORP",
         "value": 666599365,
         "shares": 5544368,
@@ -284,7 +284,7 @@
       },
       {
         "cusip": "11135F101",
-        "ticker": null,
+        "ticker": "AVGO",
         "name": "BROADCOM INC",
         "value": 616009034,
         "shares": 1754062,
@@ -292,7 +292,7 @@
       },
       {
         "cusip": "038222105",
-        "ticker": null,
+        "ticker": "AMAT",
         "name": "APPLIED MATLS INC",
         "value": 614353522,
         "shares": 1201364,
@@ -300,7 +300,7 @@
       },
       {
         "cusip": "36828A101",
-        "ticker": null,
+        "ticker": "GEV",
         "name": "GE VERNOVA INC",
         "value": 550613154,
         "shares": 579294,
@@ -308,7 +308,7 @@
       },
       {
         "cusip": "22266T109",
-        "ticker": null,
+        "ticker": "CPNG",
         "name": "COUPANG INC",
         "value": 487414810,
         "shares": 35141659,
@@ -316,7 +316,7 @@
       },
       {
         "cusip": "58733R102",
-        "ticker": null,
+        "ticker": "MELI",
         "name": "MERCADOLIBRE INC",
         "value": 422843380,
         "shares": 244626,
@@ -324,7 +324,7 @@
       },
       {
         "cusip": "007903107",
-        "ticker": null,
+        "ticker": "AMD",
         "name": "ADVANCED MICRO DEVICES INC",
         "value": 412770990,
         "shares": 674727,
@@ -332,7 +332,7 @@
       },
       {
         "cusip": "75734B100",
-        "ticker": null,
+        "ticker": "RDDT",
         "name": "REDDIT INC",
         "value": 323416857,
         "shares": 2270548,
@@ -340,7 +340,7 @@
       },
       {
         "cusip": "92826C839",
-        "ticker": null,
+        "ticker": "V",
         "name": "VISA INC",
         "value": 286995793,
         "shares": 798697,
@@ -348,7 +348,7 @@
       },
       {
         "cusip": "874054109",
-        "ticker": null,
+        "ticker": "TTWO",
         "name": "TAKE-TWO INTERACTIVE SOFTWAR",
         "value": 282493198,
         "shares": 1361413,
@@ -356,7 +356,7 @@
       },
       {
         "cusip": "235851102",
-        "ticker": null,
+        "ticker": "DHR",
         "name": "DANAHER CORP DEL",
         "value": 281102640,
         "shares": 1268800,
@@ -364,7 +364,7 @@
       },
       {
         "cusip": "852234103",
-        "ticker": null,
+        "ticker": "XYZ",
         "name": "BLOCK INC",
         "value": 268938475,
         "shares": 3657534,
@@ -372,7 +372,7 @@
       },
       {
         "cusip": "N3167Y103",
-        "ticker": null,
+        "ticker": "RACE",
         "name": "FERRARI N V",
         "value": 236770695,
         "shares": 602700,
@@ -380,7 +380,7 @@
       },
       {
         "cusip": "03769M106",
-        "ticker": null,
+        "ticker": "APO",
         "name": "APOLLO GLOBAL MGMT INC",
         "value": 169364617,
         "shares": 1459285,
@@ -388,7 +388,7 @@
       },
       {
         "cusip": "947002101",
-        "ticker": null,
+        "ticker": "WLTH",
         "name": "WEALTHFRONT CORP",
         "value": 157328383,
         "shares": 15156877,
@@ -396,7 +396,7 @@
       },
       {
         "cusip": "G6683N103",
-        "ticker": null,
+        "ticker": "NU",
         "name": "NU HLDGS LTD",
         "value": 139672144,
         "shares": 11032555,
@@ -404,7 +404,7 @@
       },
       {
         "cusip": "531229755",
-        "ticker": null,
+        "ticker": "FWONK",
         "name": "LIBERTY MEDIA CORP DEL",
         "value": 126059102,
         "shares": 1364276,
@@ -412,7 +412,7 @@
       },
       {
         "cusip": "81762P102",
-        "ticker": null,
+        "ticker": "NOW",
         "name": "SERVICENOW INC",
         "value": 117055725,
         "shares": 873485,
@@ -420,7 +420,7 @@
       },
       {
         "cusip": "91324P102",
-        "ticker": null,
+        "ticker": "UNH",
         "name": "UNITEDHEALTH GROUP INC",
         "value": 109188679,
         "shares": 297452,
@@ -436,7 +436,7 @@
       },
       {
         "cusip": "824348106",
-        "ticker": null,
+        "ticker": "SHW",
         "name": "SHERWIN WILLIAMS CO",
         "value": 83107221,
         "shares": 257083,
@@ -444,7 +444,7 @@
       },
       {
         "cusip": "29445S100",
-        "ticker": null,
+        "ticker": "EQPT",
         "name": "EQUIPMENTSHARE COM INC",
         "value": 79548451,
         "shares": 4579646,
@@ -452,7 +452,7 @@
       },
       {
         "cusip": "84615Q103",
-        "ticker": null,
+        "ticker": "SPCX",
         "name": "SPACE EXPLORATION TECHN CORP",
         "value": 56572500,
         "shares": 375000,
@@ -460,7 +460,7 @@
       },
       {
         "cusip": "00138L108",
-        "ticker": null,
+        "ticker": "RERE",
         "name": "ATRENEW INC",
         "value": 36670443,
         "shares": 9831218,
@@ -484,7 +484,7 @@
       },
       {
         "cusip": "90353T100",
-        "ticker": null,
+        "ticker": "UBER",
         "name": "UBER TECHNOLOGIES INC",
         "value": 10357205,
         "shares": 151178,
@@ -492,7 +492,7 @@
       },
       {
         "cusip": "47215P106",
-        "ticker": null,
+        "ticker": "JD",
         "name": "JD.COM INC",
         "value": 5359900,
         "shares": 201500,
@@ -500,7 +500,7 @@
       },
       {
         "cusip": "25809K105",
-        "ticker": null,
+        "ticker": "DASH",
         "name": "DOORDASH INC",
         "value": 4650606,
         "shares": 25337,
@@ -508,7 +508,7 @@
       },
       {
         "cusip": "98390R102",
-        "ticker": null,
+        "ticker": "XNDU",
         "name": "XANADU QUANTUM TECHNOLO LTD",
         "value": 4534200,
         "shares": 990000,
@@ -516,7 +516,7 @@
       },
       {
         "cusip": "732908108",
-        "ticker": null,
+        "ticker": "PONY",
         "name": "PONY AI INC",
         "value": 2029277,
         "shares": 310287,
@@ -532,7 +532,7 @@
       },
       {
         "cusip": "L8681T102",
-        "ticker": null,
+        "ticker": "SPOT",
         "name": "SPOTIFY TECHNOLOGY S A",
         "value": 1248180,
         "shares": 2561,
@@ -540,7 +540,7 @@
       },
       {
         "cusip": "36866J105",
-        "ticker": null,
+        "ticker": "GEMI",
         "name": "GEMINI SPACE STA INC",
         "value": 361200,
         "shares": 70000,
@@ -548,7 +548,7 @@
       },
       {
         "cusip": "55318A108",
-        "ticker": null,
+        "ticker": "MNTN",
         "name": "MNTN INC",
         "value": 203400,
         "shares": 20000,
@@ -560,5 +560,5 @@
     "reduce": []
   },
   "options_count": 0,
-  "generated_at": "2026-12-05T13:36:23+00:00"
+  "generated_at": "2026-12-06T12:55:07+00:00"
 }

@@ -14,7 +14,7 @@
     {
       "name": "META PLATFORMS INC",
       "cusip": "30303M102",
-      "ticker": null,
+      "ticker": "META",
       "value": 474992900,
       "shares": 655000,
       "share_type": "SH",
@@ -23,7 +23,7 @@
     {
       "name": "UNUM GROUP",
       "cusip": "91529Y106",
-      "ticker": null,
+      "ticker": "UNM",
       "value": 438650000,
       "shares": 5000000,
       "share_type": "SH",
@@ -32,7 +32,7 @@
     {
       "name": "NVIDIA CORPORATION",
       "cusip": "67066G104",
-      "ticker": null,
+      "ticker": "NVDA",
       "value": 342570000,
       "shares": 1500000,
       "share_type": "SH",
@@ -50,7 +50,7 @@
     {
       "name": "BLOCK INC",
       "cusip": "852234103",
-      "ticker": null,
+      "ticker": "XYZ",
       "value": 233825400,
       "shares": 3180000,
       "share_type": "SH",
@@ -59,7 +59,7 @@
     {
       "name": "MICROSOFT CORP",
       "cusip": "594918104",
-      "ticker": null,
+      "ticker": "MSFT",
       "value": 230805000,
       "shares": 450000,
       "share_type": "SH",
@@ -77,7 +77,7 @@
     {
       "name": "CAPITAL ONE FINL CORP",
       "cusip": "14040H105",
-      "ticker": null,
+      "ticker": "COF",
       "value": 214307700,
       "shares": 1110000,
       "share_type": "SH",
@@ -86,7 +86,7 @@
     {
       "name": "KEYSIGHT TECHNOLOGIES INC",
       "cusip": "49338L103",
-      "ticker": null,
+      "ticker": "KEYS",
       "value": 207502800,
       "shares": 570000,
       "share_type": "SH",
@@ -95,7 +95,7 @@
     {
       "name": "LIVE NATION ENTERTAINMENT IN",
       "cusip": "538034109",
-      "ticker": null,
+      "ticker": "LYV",
       "value": 202313500,
       "shares": 1195000,
       "share_type": "SH",
@@ -104,7 +104,7 @@
     {
       "name": "API GROUP CORP",
       "cusip": "00187Y100",
-      "ticker": null,
+      "ticker": "APG",
       "value": 190491000,
       "shares": 4935000,
       "share_type": "SH",
@@ -113,7 +113,7 @@
     {
       "name": "TAIWAN SEMICONDUCTOR MANUFAC",
       "cusip": "874039100",
-      "ticker": null,
+      "ticker": "TSM",
       "value": 182476000,
       "shares": 400000,
       "share_type": "SH",
@@ -122,7 +122,7 @@
     {
       "name": "SPACE EXPLORATION TECHN CORP",
       "cusip": "84615Q103",
-      "ticker": null,
+      "ticker": "SPCX",
       "value": 147905407,
       "shares": 980415,
       "share_type": "SH",
@@ -131,7 +131,7 @@
     {
       "name": "TELEPHONE & DATA SYS INC",
       "cusip": "879433829",
-      "ticker": null,
+      "ticker": "TDS",
       "value": 145856000,
       "shares": 4300000,
       "share_type": "SH",
@@ -140,7 +140,7 @@
     {
       "name": "LIBERTY MEDIA CORP DEL",
       "cusip": "531229755",
-      "ticker": null,
+      "ticker": "FWONK",
       "value": 134904000,
       "shares": 1460000,
       "share_type": "SH",
@@ -149,7 +149,7 @@
     {
       "name": "ARES MANAGEMENT CORPORATION",
       "cusip": "03990B101",
-      "ticker": null,
+      "ticker": "ARES",
       "value": 134757200,
       "shares": 1160000,
       "share_type": "SH",
@@ -158,7 +158,7 @@
     {
       "name": "CASEYS GEN STORES INC",
       "cusip": "147528103",
-      "ticker": null,
+      "ticker": "CASY",
       "value": 112565100,
       "shares": 185000,
       "share_type": "SH",
@@ -167,7 +167,7 @@
     {
       "name": "SOMNIGROUP INTERNATIONAL INC",
       "cusip": "88023U101",
-      "ticker": null,
+      "ticker": "SGI",
       "value": 111798000,
       "shares": 1800000,
       "share_type": "SH",
@@ -176,7 +176,7 @@
     {
       "name": "BANK OF AMER CORP",
       "cusip": "060505104",
-      "ticker": null,
+      "ticker": "BAC",
       "value": 108860000,
       "shares": 2000000,
       "share_type": "SH",
@@ -185,7 +185,7 @@
     {
       "name": "MASTEC INC",
       "cusip": "576323109",
-      "ticker": null,
+      "ticker": "MTZ",
       "value": 107878100,
       "shares": 505000,
       "share_type": "SH",
@@ -196,7 +196,7 @@
     "new": [
       {
         "cusip": "30303M102",
-        "ticker": null,
+        "ticker": "META",
         "name": "META PLATFORMS INC",
         "value": 474992900,
         "shares": 655000,
@@ -204,7 +204,7 @@
       },
       {
         "cusip": "91529Y106",
-        "ticker": null,
+        "ticker": "UNM",
         "name": "UNUM GROUP",
         "value": 438650000,
         "shares": 5000000,
@@ -212,7 +212,7 @@
       },
       {
         "cusip": "67066G104",
-        "ticker": null,
+        "ticker": "NVDA",
         "name": "NVIDIA CORPORATION",
         "value": 342570000,
         "shares": 1500000,
@@ -228,7 +228,7 @@
       },
       {
         "cusip": "852234103",
-        "ticker": null,
+        "ticker": "XYZ",
         "name": "BLOCK INC",
         "value": 233825400,
         "shares": 3180000,
@@ -236,7 +236,7 @@
       },
       {
         "cusip": "594918104",
-        "ticker": null,
+        "ticker": "MSFT",
         "name": "MICROSOFT CORP",
         "value": 230805000,
         "shares": 450000,
@@ -252,7 +252,7 @@
       },
       {
         "cusip": "14040H105",
-        "ticker": null,
+        "ticker": "COF",
         "name": "CAPITAL ONE FINL CORP",
         "value": 214307700,
         "shares": 1110000,
@@ -260,7 +260,7 @@
       },
       {
         "cusip": "49338L103",
-        "ticker": null,
+        "ticker": "KEYS",
         "name": "KEYSIGHT TECHNOLOGIES INC",
         "value": 207502800,
         "shares": 570000,
@@ -268,7 +268,7 @@
       },
       {
         "cusip": "538034109",
-        "ticker": null,
+        "ticker": "LYV",
         "name": "LIVE NATION ENTERTAINMENT IN",
         "value": 202313500,
         "shares": 1195000,
@@ -276,7 +276,7 @@
       },
       {
         "cusip": "00187Y100",
-        "ticker": null,
+        "ticker": "APG",
         "name": "API GROUP CORP",
         "value": 190491000,
         "shares": 4935000,
@@ -284,7 +284,7 @@
       },
       {
         "cusip": "874039100",
-        "ticker": null,
+        "ticker": "TSM",
         "name": "TAIWAN SEMICONDUCTOR MANUFAC",
         "value": 182476000,
         "shares": 400000,
@@ -292,7 +292,7 @@
       },
       {
         "cusip": "84615Q103",
-        "ticker": null,
+        "ticker": "SPCX",
         "name": "SPACE EXPLORATION TECHN CORP",
         "value": 147905407,
         "shares": 980415,
@@ -300,7 +300,7 @@
       },
       {
         "cusip": "879433829",
-        "ticker": null,
+        "ticker": "TDS",
         "name": "TELEPHONE & DATA SYS INC",
         "value": 145856000,
         "shares": 4300000,
@@ -308,7 +308,7 @@
       },
       {
         "cusip": "531229755",
-        "ticker": null,
+        "ticker": "FWONK",
         "name": "LIBERTY MEDIA CORP DEL",
         "value": 134904000,
         "shares": 1460000,
@@ -316,7 +316,7 @@
       },
       {
         "cusip": "03990B101",
-        "ticker": null,
+        "ticker": "ARES",
         "name": "ARES MANAGEMENT CORPORATION",
         "value": 134757200,
         "shares": 1160000,
@@ -324,7 +324,7 @@
       },
       {
         "cusip": "147528103",
-        "ticker": null,
+        "ticker": "CASY",
         "name": "CASEYS GEN STORES INC",
         "value": 112565100,
         "shares": 185000,
@@ -332,7 +332,7 @@
       },
       {
         "cusip": "88023U101",
-        "ticker": null,
+        "ticker": "SGI",
         "name": "SOMNIGROUP INTERNATIONAL INC",
         "value": 111798000,
         "shares": 1800000,
@@ -340,7 +340,7 @@
       },
       {
         "cusip": "060505104",
-        "ticker": null,
+        "ticker": "BAC",
         "name": "BANK OF AMER CORP",
         "value": 108860000,
         "shares": 2000000,
@@ -348,7 +348,7 @@
       },
       {
         "cusip": "576323109",
-        "ticker": null,
+        "ticker": "MTZ",
         "name": "MASTEC INC",
         "value": 107878100,
         "shares": 505000,
@@ -356,7 +356,7 @@
       },
       {
         "cusip": "44812J104",
-        "ticker": null,
+        "ticker": "HUT",
         "name": "HUT 8 CORP",
         "value": 105429450,
         "shares": 1224500,
@@ -364,7 +364,7 @@
       },
       {
         "cusip": "02079K305",
-        "ticker": null,
+        "ticker": "GOOGL",
         "name": "ALPHABET INC",
         "value": 60214000,
         "shares": 175000,
@@ -372,7 +372,7 @@
       },
       {
         "cusip": "02079K404",
-        "ticker": null,
+        "ticker": "GOOGL 6.25 05/15/29 A",
         "name": "ALPHABET INC",
         "value": 53988000,
         "shares": 1100000,
@@ -380,7 +380,7 @@
       },
       {
         "cusip": "71377A103",
-        "ticker": null,
+        "ticker": "PFGC",
         "name": "PERFORMANCE FOOD GROUP CO",
         "value": 43307291,
         "shares": 473252,
@@ -388,7 +388,7 @@
       },
       {
         "cusip": "092667104",
-        "ticker": null,
+        "ticker": "SRTA",
         "name": "STRATA CRITICAL MEDICAL INC",
         "value": 25550000,
         "shares": 5000000,
@@ -396,7 +396,7 @@
       },
       {
         "cusip": "767292105",
-        "ticker": null,
+        "ticker": "RIOT",
         "name": "RIOT PLATFORMS INC",
         "value": 18576748,
         "shares": 921923,
@@ -404,7 +404,7 @@
       },
       {
         "cusip": "278768AB2",
-        "ticker": null,
+        "ticker": "ECHO 3.875 11/30/30",
         "name": "ECHOSTAR CORP",
         "value": 13995991,
         "shares": 5000000,
@@ -412,7 +412,7 @@
       },
       {
         "cusip": "02079K602",
-        "ticker": null,
+        "ticker": "GOOGL 6.25 05/15/29 B",
         "name": "ALPHABET INC",
         "value": 9698000,
         "shares": 200000,
@@ -420,7 +420,7 @@
       },
       {
         "cusip": "038169AB4",
-        "ticker": null,
+        "ticker": "APLD 2.75 06/01/30",
         "name": "APPLIED DIGITAL CORP",
         "value": 9292660,
         "shares": 3500000,
@@ -428,7 +428,7 @@
       },
       {
         "cusip": "278768106",
-        "ticker": null,
+        "ticker": "ECHO",
         "name": "ECHOSTAR CORP",
         "value": 8941000,
         "shares": 100000,
@@ -436,7 +436,7 @@
       },
       {
         "cusip": "051774107",
-        "ticker": null,
+        "ticker": "AUR",
         "name": "AURORA INNOVATION INC",
         "value": 5719845,
         "shares": 1032463,
@@ -444,7 +444,7 @@
       },
       {
         "cusip": "82835W108",
-        "ticker": null,
+        "ticker": "SPRY",
         "name": "ARS PHARMACEUTICALS INC",
         "value": 4310000,
         "shares": 1000000,
@@ -452,7 +452,7 @@
       },
       {
         "cusip": "42806J148",
-        "ticker": null,
+        "ticker": "HTZWW",
         "name": "HERTZ GLOBAL HLDGS INC",
         "value": 2896765,
         "shares": 3329615,
@@ -460,7 +460,7 @@
       },
       {
         "cusip": "071705107",
-        "ticker": null,
+        "ticker": "BLCO",
         "name": "BAUSCH PLUS LOMB CORP",
         "value": 1445000,
         "shares": 85000,
@@ -468,7 +468,7 @@
       },
       {
         "cusip": "343928107",
-        "ticker": null,
+        "ticker": "FLYX",
         "name": "FLYEXCLUSIVE INC",
         "value": 1246840,
         "shares": 1022000,
@@ -476,7 +476,7 @@
       },
       {
         "cusip": "97785W106",
-        "ticker": null,
+        "ticker": "WOLF",
         "name": "WOLFSPEED INC",
         "value": 281300,
         "shares": 10000,
@@ -492,7 +492,7 @@
       },
       {
         "cusip": "343928115",
-        "ticker": null,
+        "ticker": "FLYX/WS",
         "name": "FLYEXCLUSIVE INC",
         "value": 55051,
         "shares": 367499,
@@ -504,5 +504,5 @@
     "reduce": []
   },
   "options_count": 1,
-  "generated_at": "2026-12-05T13:36:23+00:00"
+  "generated_at": "2026-12-06T12:55:03+00:00"
 }
