@@ -35,6 +35,7 @@
 <body>
 <h1>米国ファンド保有開示トラッカー</h1>
 <p>SEC EDGAR の Schedule 13D / 13G と Form 13F から、有力ファンドの動きを整理します。13F は最大45日遅れの開示であり、エントリーの合図ではなく地合い・テーマの確認用です。13F に空売りは含まれません。</p>
+<p id="update-line">最終更新: 確認中…</p>
 
 <div class="notice" id="status-notice">Phase 1 準備中: 実データの収集は watchlist の CIK 確定後に始まります。</div>
 
@@ -88,6 +89,45 @@ async function loadJson(path) {
   const res = await fetch(path);
   if (!res.ok) throw new Error(path + ": " + res.status);
   return res.json();
+}
+
+// 更新表示: cron は火〜土 21:00 JST（`0 21 * * 2-6`）。最終更新はフィードの generated_at（JST 変換）、
+// 次回更新は JST での次の火〜土 21:00。
+function formatJp(d) {
+  const p = n => String(n).padStart(2, "0");
+  return d.getFullYear() + "年" + p(d.getMonth() + 1) + "月" + p(d.getDate()) + "日 " +
+    p(d.getHours()) + "時" + p(d.getMinutes()) + "分";
+}
+
+function toJstDate(iso) {
+  const d = new Date(iso);
+  if (isNaN(d)) return null;
+  return new Date(d.getTime() + (9 * 60 + d.getTimezoneOffset()) * 60000);
+}
+
+function nextUpdateJst(nowJst) {
+  const n = new Date(nowJst.getTime());
+  n.setSeconds(0, 0);
+  for (let i = 0; i < 8; i++) {
+    const c = new Date(n.getTime());
+    c.setDate(n.getDate() + i);
+    const dow = c.getDay(); // 0=日 … 6=土。cron 2-6 = 火〜土
+    if (dow < 2 || dow > 6) continue;
+    c.setHours(21, 0, 0, 0);
+    if (c > n) return c;
+  }
+  return null;
+}
+
+function renderUpdateLine(generatedAt) {
+  const el = document.getElementById("update-line");
+  if (!el) return;
+  const last = generatedAt ? toJstDate(generatedAt) : null;
+  const nowJst = toJstDate(new Date().toISOString());
+  const next = nextUpdateJst(nowJst);
+  const lastStr = last ? formatJp(last) : "—";
+  const nextStr = next ? formatJp(next) : "—";
+  el.textContent = "最終更新: " + lastStr + "（次回更新" + nextStr + "頃）";
 }
 
 function renderFeed(data) {
@@ -168,8 +208,10 @@ async function loadFundDetail(slug) {
     renderFeed(feed);
     if (feed.items && feed.items.length > 0) document.getElementById("status-notice").style.display = "none";
     if (feed.generated_at) document.getElementById("generated-at").textContent = feed.generated_at;
+    renderUpdateLine(feed.generated_at || null);
   } catch (e) {
     document.getElementById("feed-13d").innerHTML = '<p class="empty">読み込みに失敗しました。</p>';
+    renderUpdateLine(null);
   }
   try {
     renderFunds(await loadJson("data/funds.json"));
