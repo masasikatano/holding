@@ -1,6 +1,17 @@
 {
-  "generated_at": "2026-12-08T12:00:24+00:00",
+  "generated_at": "2026-12-09T12:00:22+00:00",
   "items": [
+    {
+      "filed_at": "2026-12-08",
+      "form": "SCHEDULE 13G",
+      "accession_number": "0000919574-26-008389",
+      "edgar_url": "https://www.sec.gov/Archives/edgar/data/1603466/000091957426008389/0000919574-26-008389-index.htm",
+      "fund": "Point72 Asset Management",
+      "fund_slug": "point72",
+      "subject_company": "Helus Pharma Inc.",
+      "subject_cik": "1833141",
+      "percent_of_class": 5.1
+    },
     {
       "filed_at": "2026-12-01",
       "form": "SCHEDULE 13G",
