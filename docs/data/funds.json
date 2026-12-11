@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T12:00:22+00:00",
+  "generated_at": "2026-12-11T12:00:24+00:00",
   "funds": [
     {
       "slug": "elliott",
@@ -7,7 +7,7 @@
       "category": "activist",
       "cik": "1791786",
       "note": "アクティビスト。Schedule 13D を優先して追う。",
-      "last_checked": "2026-12-10T12:00:03+00:00"
+      "last_checked": "2026-12-11T12:00:03+00:00"
     },
     {
       "slug": "pershing-square",
@@ -15,7 +15,7 @@
       "category": "activist",
       "cik": "1336528",
       "note": "Bill Ackman。集中投資のため保有銘柄数が少ない。",
-      "last_checked": "2026-12-10T12:00:04+00:00"
+      "last_checked": "2026-12-11T12:00:05+00:00"
     },
     {
       "slug": "starboard-value",
@@ -23,7 +23,7 @@
       "category": "activist",
       "cik": "1517137",
       "note": "アクティビスト。",
-      "last_checked": "2026-12-10T12:00:05+00:00"
+      "last_checked": "2026-12-11T12:00:05+00:00"
     },
     {
       "slug": "third-point",
@@ -31,7 +31,7 @@
       "category": "activist",
       "cik": "1040273",
       "note": "Daniel Loeb。アクティビスト + イベントドリブン。",
-      "last_checked": "2026-12-10T12:00:06+00:00"
+      "last_checked": "2026-12-11T12:00:07+00:00"
     },
     {
       "slug": "coatue",
@@ -39,7 +39,7 @@
       "category": "tiger-cub",
       "cik": "1135730",
       "note": "ハイテク・AI 関連の需給把握。",
-      "last_checked": "2026-12-10T12:00:07+00:00"
+      "last_checked": "2026-12-11T12:00:08+00:00"
     },
     {
       "slug": "tiger-global",
@@ -47,7 +47,7 @@
       "category": "tiger-cub",
       "cik": "1167483",
       "note": "ハイテク・成長株。",
-      "last_checked": "2026-12-10T12:00:09+00:00"
+      "last_checked": "2026-12-11T12:00:09+00:00"
     },
     {
       "slug": "viking-global",
@@ -55,7 +55,7 @@
       "category": "tiger-cub",
       "cik": "1103804",
       "note": "ロング/ショート株式。",
-      "last_checked": "2026-12-10T12:00:09+00:00"
+      "last_checked": "2026-12-11T12:00:10+00:00"
     },
     {
       "slug": "lone-pine",
@@ -63,7 +63,7 @@
       "category": "tiger-cub",
       "cik": "1061165",
       "note": "成長株ロング中心。",
-      "last_checked": "2026-12-10T12:00:12+00:00"
+      "last_checked": "2026-12-11T12:00:14+00:00"
     },
     {
       "slug": "duquesne",
@@ -71,7 +71,7 @@
       "category": "event-macro",
       "cik": "1536411",
       "note": "Stanley Druckenmiller。マクロ変化に合わせた大胆な入れ替え。",
-      "last_checked": "2026-12-10T12:00:13+00:00"
+      "last_checked": "2026-12-11T12:00:15+00:00"
     },
     {
       "slug": "appaloosa",
@@ -79,7 +79,7 @@
       "category": "event-macro",
       "cik": "1656456",
       "note": "David Tepper。イベントドリブン。",
-      "last_checked": "2026-12-10T12:00:14+00:00"
+      "last_checked": "2026-12-11T12:00:16+00:00"
     },
     {
       "slug": "point72",
@@ -87,7 +87,7 @@
       "category": "event-macro",
       "cik": "1603466",
       "note": "Steve Cohen。マルチストラテジー。",
-      "last_checked": "2026-12-10T12:00:14+00:00"
+      "last_checked": "2026-12-11T12:00:16+00:00"
     }
   ]
 }
