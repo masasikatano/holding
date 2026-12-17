@@ -1,6 +1,17 @@
 {
-  "generated_at": "2026-12-16T12:00:28+00:00",
+  "generated_at": "2026-12-17T12:00:28+00:00",
   "items": [
+    {
+      "filed_at": "2026-12-16",
+      "form": "SCHEDULE 13G",
+      "accession_number": "0000905148-26-005360",
+      "edgar_url": "https://www.sec.gov/Archives/edgar/data/1103804/000090514826005360/0000905148-26-005360-index.htm",
+      "fund": "Viking Global Investors",
+      "fund_slug": "viking-global",
+      "subject_company": "AZUL SA",
+      "subject_cik": "1432364",
+      "percent_of_class": 5.6
+    },
     {
       "filed_at": "2026-12-10",
       "form": "SCHEDULE 13D/A",
