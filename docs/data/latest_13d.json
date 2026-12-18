@@ -1,6 +1,17 @@
 {
-  "generated_at": "2026-12-17T12:00:28+00:00",
+  "generated_at": "2026-12-18T12:00:20+00:00",
   "items": [
+    {
+      "filed_at": "2026-12-17",
+      "form": "SCHEDULE 13G",
+      "accession_number": "0000905148-26-005390",
+      "edgar_url": "https://www.sec.gov/Archives/edgar/data/1103804/000090514826005390/0000905148-26-005390-index.htm",
+      "fund": "Viking Global Investors",
+      "fund_slug": "viking-global",
+      "subject_company": "On Holding AG",
+      "subject_cik": "1858985",
+      "percent_of_class": 6.0
+    },
     {
       "filed_at": "2026-12-16",
       "form": "SCHEDULE 13G",
@@ -462,17 +473,6 @@
       "subject_company": "Viridian Therapeutics, Inc.\\DE",
       "subject_cik": "1590750",
       "percent_of_class": 5.0
-    },
-    {
-      "filed_at": "2026-08-19",
-      "form": "SCHEDULE 13G",
-      "accession_number": "0000919574-26-005630",
-      "edgar_url": "https://www.sec.gov/Archives/edgar/data/1603466/000091957426005630/0000919574-26-005630-index.htm",
-      "fund": "Point72 Asset Management",
-      "fund_slug": "point72",
-      "subject_company": "RxSight, Inc.",
-      "subject_cik": "1111485",
-      "percent_of_class": 6.0
     }
   ]
 }
